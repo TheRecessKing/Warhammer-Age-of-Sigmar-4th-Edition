@@ -3,27 +3,3033 @@
     "name": "Idoneth Deepkin - Library",
     "id": "b1b7-bd13-b76b-ca9f",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "597a-84b1-01d1-12ac", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "0bcf-3040-2e61-4e1b", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}
+    ],
+    "sharedSelectionEntries": [
       {
-        "id": "597a-84b1-01d1-12ac",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Abyssal Tendril",
+        "id": "4d81-a98f-310d-3327",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "IDONETH DEEPKIN", "id": "b993-c738-2fc7-5b3b", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "9d0e-7594-3347-d216", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "59d6-7f6f-7f26-42e8", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "INCARNATE", "id": "e463-b519-92e2-53a6", "hidden": false, "primary": false, "targetId": "e4f1-dcd9-c3bb-688a"},
+          {"name": "MANIFESTATION", "id": "5b97-5d96-2645-4717", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "b4e0-50b5-460c-d0e7", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Abyssal Tendril",
+            "id": "c508-2366-1fc0-00ff",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "6", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Freezing Grasp",
+            "id": "ea78-50b4-5f0b-fc14",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Watery Clutch",
+            "id": "27c2-fe05-8a3b-54ae",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this MANIFESTATION to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll exceeds the target's Health characteristic, the target is ensnared for the rest of the turn.\n\nA unit cannot use commands while it is ensnared.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Crushing Coil",
+            "id": "1cf6-872a-9b12-ce67",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to hit rolls for attacks made by friendly IDONETH DEEPKIN MANIFESTATIONS that target an ensnared enemy unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "fac3-9d03-2c46-3d68",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 2\nBase Size: Abyssal Tendril: 50mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
       },
       {
-        "id": "0bcf-3040-2e61-4e1b",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Akhelian Allopex",
+        "id": "54f4-0686-2087-cabc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "8d17-4273-4534-c9e8", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "46f3-0c92-5104-2216", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "af10-7b07-6dd8-5071", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "2ece-359c-39d1-a792", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "3f71-259d-c8e3-e9a6", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "FLY", "id": "4ac5-dfd5-bdb9-7376", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Akhelian Allopex",
+            "id": "e341-f1e5-90e2-33ff",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Razorshell Harpoon",
+            "id": "c940-c370-c4ec-c3c5",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Retarius Net Launcher",
+            "id": "8676-a870-aea8-e30e",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Allopex's Ferocious Bite",
+            "id": "ac01-f48e-b035-ef96",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Barbed Hooks and Blades",
+            "id": "f134-fe4c-5b6a-fbe6",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Bloodthirsty Predators",
+            "id": "f1af-8ab7-df62-3cba",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to the Attacks characteristic of this unit's Allopex's Ferocious Bite while it is within 6\" of any damaged enemy units or while it is within 6\" of any enemy units that had any models slain in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Ensnared",
+            "id": "a179-a5f1-a8ce-ae98",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy MONSTER or CAVALRY unit that had any damage points allocated to it this turn by this unit's shooting attacks to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1339-7b37-5d9a-e52b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Akhelian Allopex: 90 × 52mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Akhelian Ishlaen Guard",
+        "id": "4757-3e59-e36f-b10b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "8b7f-d7c2-e7e4-cd6b", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "7714-f669-1bbb-c8fc", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "7db5-2323-ed8b-b80d", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "15c7-33aa-4247-84ee", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "24c0-0dfe-5a79-65fb", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "937a-7ed0-3300-b107", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "28af-0c91-ec7b-15e2", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MUSICIAN (1/3)", "id": "4d18-d349-bad8-410d", "hidden": false, "primary": false, "targetId": "c12e-470b-aa77-5a28"},
+          {"name": "STANDARD BEARER (1/3)", "id": "ecd4-c633-0603-076c", "hidden": false, "primary": false, "targetId": "4206-ea11-d2ca-dee0"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Akhelian Ishlaen Guard",
+            "id": "a1e3-5893-907c-8491",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "14\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Helsabre",
+            "id": "5232-4d65-d62b-77af",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fangmora's Fangs and Lashing Tail",
+            "id": "8b02-6c74-ccac-1636",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Galv-shields",
+            "id": "c2e8-4343-9fb8-32ae",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has WARD (5+) if it charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Biovoltaic Barrier",
+            "id": "63a9-4115-075b-39b7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, subtract 1 from the Attacks characteristic of the target unit's weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8ab8-4b8d-73d2-f69e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Akhelian Ishlaen Guard: 60 × 35mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "0e59-dce9-44b1-1bfa",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "d8e4-07df-2f09-287a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Akhelian King",
+        "id": "0163-f5bc-6862-9b15",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "ecce-cccd-fa7f-17d6", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "908d-94e0-0f59-bcdc", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "51a0-d35b-0ca9-320b", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "0166-1598-a1e6-8a1c", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "2187-06a9-6bce-6847", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "FLY", "id": "7cef-0136-c8b7-7148", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "a7ec-4a48-adc7-263f", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Akhelian King",
+            "id": "86b1-6958-0039-b45b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Akhelian Royal Weapons",
+            "id": "1fb8-a223-3f09-93e5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Deepmare's Fangs, Talons and Lashing Tails",
+            "id": "cb2c-0b7c-41b4-5895",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Wave Rider",
+            "id": "b45b-3fd7-0d9d-498f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nAdd 1 to the Rend characteristic of this unit's Akhelian Royal Weapons for attacks that target that enemy unit for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Crest of the Wave",
+            "id": "0753-9d41-3221-9b32",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit charged this turn, add 1 to the Rend characteristic of melee weapons used by other friendly IDONETH DEEPKIN units for attacks that target enemy units in combat with this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "291c-eab4-6248-0e7a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Akhelian King: 60mm\nRegiment Options: 0-1 %000013137Akhelian Raidmaster% or %000013138Isharann Emissary%, Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Akhelian Leviadon",
+        "id": "63d5-52a8-06bd-5e8d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "7d88-c3a4-b9b3-078f", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "6e42-9b0a-d016-157c", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "df4f-8b66-0e5c-4755", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "44f0-5753-bb3c-a0ac", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "4486-c386-69e5-015c", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MONSTER", "id": "9ab9-b007-2213-3f7d", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "WARD (5+)", "id": "abae-0869-974b-30a7", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 450}],
+        "profiles": [
+          {
+            "name": "Akhelian Leviadon",
+            "id": "1e6a-98d4-a7ab-a16c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "16", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Razorshell Harpoon Launchers",
+            "id": "bb62-71bf-bf75-6496",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Leviadon's Scythed Fins and Crushing Jaws",
+            "id": "2a8b-2449-c5c6-3008",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Crew's Spears and Harpoons",
+            "id": "7a8f-7dee-7958-a823",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Void Drum",
+            "id": "0a0d-166d-5d81-c0fe",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Friendly IDONETH DEEPKIN units have WARD (5+) while they are wholly within 6\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Crushing Charge",
+            "id": "1dbe-9fa4-259f-6eb3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy INFANTRY unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. Add 1 to the roll if the target unit has more than 10 models. On a 3+, inflict an amount of mortal damage on the target equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "07b2-36f2-68b8-dbb2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Leviadon's Scythed Fins and Crushing Jaws is 5.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0a48-6041-4aa9-8d84",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Akhelian Leviadon: 120 × 92mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Akhelian Morrsarr Guard",
+        "id": "81c6-a623-d619-df8d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "8297-d63a-fbec-dd46", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "a65f-d90a-9876-3c57", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "64c8-9318-2c7a-1727", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "45d6-2131-1c19-def7", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "894a-0179-165a-60ba", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "5722-f977-fc55-52c9", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "fa34-5e5c-3c27-a0ed", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MUSICIAN (1/3)", "id": "7c63-cfa5-abdb-9778", "hidden": false, "primary": false, "targetId": "c12e-470b-aa77-5a28"},
+          {"name": "STANDARD BEARER (1/3)", "id": "f1e2-e599-4d85-60ce", "hidden": false, "primary": false, "targetId": "4206-ea11-d2ca-dee0"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Akhelian Morrsarr Guard",
+            "id": "3698-2c0d-3590-10ee",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "14\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Voltspear",
+            "id": "b206-7e60-18d0-8200",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend), Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fangmora's Fangs and Lashing Tail",
+            "id": "4d27-3c50-7148-f995",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Biovoltaic Blast",
+            "id": "b1ed-2d22-2242-16d3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the number of models in this unit. Add 1 to each roll if there are more models in the target unit than this unit. For each 3+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a956-5519-0738-0bfe",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Akhelian Morrsarr Guard: 60 × 35mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "e17e-d141-2aec-aa80",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "bc25-4597-51a0-99ae",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}]
+          }
+        ]
+      },
+      {
+        "name": "Akhelian Thrallmaster",
+        "id": "d268-132b-83f8-22da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "c6ba-8b13-a6d0-9211", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "34eb-0a59-73de-dc67", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "e178-8f50-c901-f278", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "01e4-8580-f8c5-c36e", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "86c7-2e82-9117-71b2", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "a495-ea75-7856-873e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Akhelian Thrallmaster",
+            "id": "0dc2-761b-54c5-9f89",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Esoteric Weapons",
+            "id": "05da-f8af-8b66-551f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Akhelian Insights",
+            "id": "85ec-8903-f3fa-30e2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Melee weapons used by friendly NAMARTI units have Crit (2 Hits) while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Thrallmaster",
+            "id": "74d2-4553-6e4f-b9a6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870FIGHT ability% for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly Namarti Thralls unit that has not used a FIGHT ability this turn and is within this unit's combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6a52-ad08-308b-aeb4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Akhelian Thrallmaster: 32mm\nRegiment Options: Any %000004302IDONETH DEEPKIN%\nNotes: This HERO can join an eligible regiment as an Akhelian Raidmaster.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cyreni's Razors",
+        "id": "33db-cddb-d30e-c3a9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "e6f8-32a5-ba31-572f", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "7703-6822-b51b-d8fd", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "5843-2fe6-c410-a316", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "5dec-b04b-16ab-0ed1", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "e187-c0c0-1672-8021", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "INFANTRY", "id": "b56f-5464-1948-e4b4", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "12fd-9c6a-f508-cbd6", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "4105-e1a6-f73a-3125", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "80f0-1ae1-a9d8-543c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Cyreni's Razors",
+            "id": "9635-51f8-3e0c-a083",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Cephanyr's Tentacles",
+            "id": "f51e-172f-70ab-6079",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Lanmari Weapons",
+            "id": "d4ff-7505-49c5-2c40",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Cyreni of the Abyss",
+            "id": "e7ac-7e89-3950-afc0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "While this unit's Cyreni of the Abyss is on the battlefield, it has WIZARD (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Phase Ink",
+            "id": "1fe8-8ccd-90ec-0b50",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit's Cephanyr is on the battlefield, pick an enemy unit in combat with this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f65b-60b8-aa0e-cfa1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 4\nBase Size: Cephanyr: 40mm; Cyreni of the Abyss, Renglaith and Alathyrr: 32mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eidolon of Mathlann, Aspect of the Sea",
+        "id": "2a2d-2b67-ddc8-b09d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "1d81-d1ad-f0d2-db3d", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "EIDOLON", "id": "3d60-cbf9-b915-28a5", "hidden": false, "primary": false, "targetId": "10f9-5092-eb57-92c3"},
+          {"name": "IDONETH DEEPKIN", "id": "acc8-433a-e8a8-68ca", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "4c70-5301-ad03-413f", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "f277-3c5a-544a-50d1", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "e329-3566-cb13-f4e8", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "63c9-4969-ce08-f324", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "WARD (5+)", "id": "5aeb-7901-4114-45c2", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"},
+          {"name": "WIZARD (2)", "id": "5812-fa02-daad-935a", "hidden": false, "primary": false, "targetId": "b0f1-fc13-fcac-9dad"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 310}],
+        "profiles": [
+          {
+            "name": "Eidolon of Mathlann, Aspect of the Sea",
+            "id": "3246-487b-7c45-020b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Blasts of Abyssal Energy",
+            "id": "4a1e-ffb8-e187-d190",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Psi-trident and Deep‑sea Sceptre",
+            "id": "5b6c-7fcc-458d-be78",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Dormant Energies",
+            "id": "386b-7b41-997e-7b3b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to casting rolls for this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Tsunami of Terror",
+            "id": "266c-5bda-701d-3b7d",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 3 different visible enemy units within 12\" of this unit to be the targets, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from save rolls for combat attacks that target those units until the start of your next turn.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Vengeful Waves",
+            "id": "045b-230f-6c8a-d290",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit has not charged this turn, pick an enemy unit in combat with it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Tranquillity of the Abyss",
+            "id": "a63d-9367-82ea-b4bd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Ignore negative modifiers to the control scores of friendly IDONETH DEEPKIN units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6656-b473-d1fc-64a3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Eidolon of Mathlann, Aspect of the Sea: 100mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eidolon of Mathlann, Aspect of the Storm",
+        "id": "e689-3c61-e8da-96a6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "1534-7cdb-893d-b3ef", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "EIDOLON", "id": "33b1-6b44-fb53-90f5", "hidden": false, "primary": false, "targetId": "10f9-5092-eb57-92c3"},
+          {"name": "IDONETH DEEPKIN", "id": "e699-4e46-73c0-5f00", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "4468-05e1-b2bc-9de1", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "abf7-d840-de8f-8728", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "f9a4-44d7-ae79-7899", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "df40-79d6-05da-f945", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "WARD (5+)", "id": "e30d-a274-074b-ea70", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 280}],
+        "profiles": [
+          {
+            "name": "Eidolon of Mathlann, Aspect of the Storm",
+            "id": "4077-ff84-b45a-759e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Spear of Repressed Fury and Crulhook",
+            "id": "ecf9-53c3-da19-51e8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Crashing Upon The Foe",
+            "id": "71d1-438a-16c0-7823",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can use CHARGE abilities even if it used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on this unit by RETREAT abilities.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Pulled Into The Depths",
+            "id": "9856-f0e5-38b6-5ad3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Drench With Hate",
+            "id": "8fc4-59cc-94f2-043b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to wound rolls for combat attacks made by friendly IDONETH DEEPKIN units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ba36-ae27-53a7-3f78",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Eidolon of Mathlann, Aspect of the Storm: 100mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Elathain's Soulraid",
+        "id": "6783-cbfe-b95a-8072",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "023b-8c83-20cb-5e8b", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "7c76-d433-78f5-6cfe", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "1e52-df1b-bb54-98c1", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "e8a9-10c4-0080-a6ae", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "cb58-b0cf-3ab5-2563", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "0c15-88d8-7df1-d0ca", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "3fb1-9852-b1d0-7010", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "5b4f-87e1-3cce-3afb", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "a2fa-ab2a-40e4-edf4", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "c983-9439-763e-70a1",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "Elathain's Soulraid",
+            "id": "d590-9232-2878-00f2",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Riptide Harpoon",
+            "id": "16b4-d2b7-1996-16cf",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Soulraid Weapons",
+            "id": "2139-0de4-b332-d0aa",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Elathain's Lurelight",
+            "id": "8546-10bb-93e8-9b73",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, return a number of slain models to this unit equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Soulnet",
+            "id": "16c3-6686-2fbe-bef4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit's Elathain Ill-fated is on the battlefield, pick an enemy INFANTRY unit in combat with this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll equals or exceeds the target's Health characteristic, 1 model in the target unit is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9c8d-e4ca-9f0c-8859",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Elathain Ill-fated, Fuirann, Tammael and Duinclaw: 32mm; Spinefin: 25mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gloomtide Shipwreck",
+        "id": "7720-debf-a3ee-ef00",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "IDONETH DEEPKIN", "id": "0171-9d9a-5bca-5854", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "befb-7013-221a-51d1", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FACTION TERRAIN", "id": "c822-0ff4-7b5c-b8fe", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Gloomtide Shipwreck",
+            "id": "ad26-34f2-c7ef-e648",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "0", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Rise From The Depths",
+            "id": "ece6-d5a3-2052-9628",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "This ability must be used instead of the 'Deploy Faction Terrain' ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Set up this faction terrain either as 1 terrain feature consisting of 2 scenery pieces (that must be set up within 3\" of each other) or as 2 separate terrain features. Set up each terrain feature wholly within friendly territory and more than 3\" from all objectives and other terrain features. After you have done so, it has been deployed.\n\nIf this faction terrain is set up as 1 terrain feature consisting of 2 scenery pieces, it has a Health characteristic of 14 instead of 7.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Deploy Terrain", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Guardians of the Deep",
+            "id": "c1bd-2387-08ab-c47d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to save rolls for friendly IDONETH DEEPKIN INFANTRY and CAVALRY units while they are wholly within 6\" of this terrain feature.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Phantasmal Ruin",
+            "id": "1461-df6d-051d-ab78",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Models can pass through this terrain feature but cannot be set up on or end moves on any part of this terrain feature.\n\nEach time an enemy unit ends a move that passed through or across this terrain feature, roll a D3. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8076-d3f9-4722-fb93",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Faction Terrain", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 2\nBase Size: Gloomtide Shipwreck: Use model", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ikon of the Sea",
+        "id": "d1a9-3fe4-0a02-8916",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "1d76-293c-f900-41be", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "fa0c-5196-bc2c-4deb", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "8f70-4e28-8e46-9202", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "5083-bc48-bd32-97b3", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "053b-c64b-8117-59b8", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "ff73-ec1e-0fa6-2d1a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Ikon of the Sea",
+            "id": "7c8b-1a8f-9e56-8e63",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "7\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Tidal Glaive",
+            "id": "0627-d640-5a15-7751",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Rapid Approach",
+            "id": "0470-339a-a0d3-b78f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit can use a RUN ability and still use CHARGE abilities later in the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "The Surging Sea",
+            "id": "51fb-1aa3-110a-4762",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick this unit and up to 1 friendly IDONETH DEEPKIN unit within this unit's combat range to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the targets, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "db0a-65be-05b4-d199",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Ikon of the Sea: 40mm\nRegiment Options: Any %000004302IDONETH DEEPKIN%\nNotes: This HERO can join an eligible regiment as an Akhelian Raidmaster.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ikon of the Storm",
+        "id": "7f22-9f22-693d-0105",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "7876-ce4d-efa9-2471", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "ef97-8af7-c95e-e343", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "73be-294d-7a09-6ca0", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "8678-b823-b407-b68b", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "2957-43fd-89cc-f1ac", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "7974-0a2f-e13c-8fa8", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Ikon of the Storm",
+            "id": "f103-ae76-8641-dcfa",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "7\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Maelstrom Blades",
+            "id": "3f15-23de-406b-7498",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Whirlpool's Fury",
+            "id": "72cd-c111-278f-e69d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Enemy units cannot use RETREAT abilities while they are in combat with this unit.\n\nFriendly units that use a RETREAT ability while they are wholly within 12\" of this unit can still use SHOOT and/or CHARGE abilities later in the turn.\nNo mortal damage is inflicted on friendly IDONETH DEEPKIN units by RETREAT abilities while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Storm of Blades",
+            "id": "89cf-505d-ba1c-9562",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can use 2 FIGHT abilities this phase. After the first is used, however, this unit has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9e30-1b96-e6a9-139b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Ikon of the Storm: 40mm\nRegiment Options: Any %000004302IDONETH DEEPKIN%\nNotes: This HERO can join an eligible regiment as an Akhelian Raidmaster.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Incarnate of the Deep",
+        "id": "14e2-2862-a197-9738",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "IDONETH DEEPKIN", "id": "798e-c162-2273-7560", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "b84f-9320-acf4-bb86", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "f5bf-affd-81c6-0259", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "FLY", "id": "80d1-f8ba-c3b1-97d8", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INCARNATE", "id": "d870-b959-59ae-c624", "hidden": false, "primary": false, "targetId": "e4f1-dcd9-c3bb-688a"},
+          {"name": "MANIFESTATION", "id": "1352-e24c-c865-63ad", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "2ec4-cd6a-c4b1-da94", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Incarnate of the Deep",
+            "id": "d8cb-fa0b-9be8-380e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "9", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Crushing Maw and Scything Waves",
+            "id": "eb49-9de5-a219-3c8f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-FACTION TERRAIN (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Surrender to the Sea",
+            "id": "f8fe-9ce9-4690-cdf5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When this MANIFESTATION is removed from play, each friendly Abyssal Tendril on the battlefield is automatically removed from play.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Wild Form",
+            "id": "fa8b-1375-b996-1077",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this MANIFESTATION is targeted by the 'Banish Manifestation' ability, if it would be banished, it is not banished. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grasping Tendrils",
+            "id": "83c7-2483-83d9-b759",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. Add 1 to the roll if it is your turn. On a 4+:\nYou can remove 1 friendly Abyssal Tendril from the battlefield.\nIf there are fewer than 2 friendly Abyssal Tendrils on the battlefield, you can set up an Abyssal Tendril wholly within 9\" of this MANIFESTATION.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4ac5-bad5-d226-b393",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Incarnate of the Deep: 130mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isharann Soulrender",
+        "id": "47a0-a39d-3c23-82fc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "a438-7e90-0e28-21fd", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "275c-f0e8-a0fe-1e04", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "d67c-cfee-ea3f-ccb7", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "c53d-48ef-9568-e962", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "881f-372c-1cde-c5bb", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "cee8-4ce5-3824-bcd4", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Isharann Soulrender",
+            "id": "9e34-99e4-14f6-3ce0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Talúnhook",
+            "id": "9a40-615d-80fc-0417",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Rakerdart's Serrated Bill",
+            "id": "681d-ad84-e89b-17ca",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hangman's Knot",
+            "id": "39fd-3cf7-9f92-a475",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll 2D6. If the roll exceeds the target's Health characteristic, it is automatically destroyed.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Lurelight",
+            "id": "2402-2f74-6d28-33f5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 3 different friendly NAMARTI units wholly within 12\" of this unit to be the targets. You cannot pick the same unit to be the target of this ability more than once per turn.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a lurelight roll of D3 for each target unit. On a 2+, return a number of slain models to the target unit equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b079-3a79-46a1-f6fa",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Isharann Soulrender: 40mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000003624NAMARTI%\nNotes: This HERO can join an eligible regiment as an Isharann Emissary.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isharann Soulscryer",
+        "id": "ca7f-c700-6317-1e44",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "781f-0d08-8772-d471", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "f11c-12c4-e2f2-1ec3", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "14dd-00a1-d6be-641f", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "e674-4f8a-0170-7bd9", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "b354-31a0-c916-5b05", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "0718-2093-c9e1-b09e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "f370-6d33-a1e5-f4c2", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Isharann Soulscryer",
+            "id": "9e68-0505-e58e-d073",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Abyssal Touch",
+            "id": "04b5-450a-52c4-bcdc",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Finder of Ways",
+            "id": "d2f3-d22a-5363-104d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Reaction: You declared the '%000017205Unpredictable Tide%' ability or the '%000017221Steed of Tides%' ability - Hero Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Instead of setting up the targets as described in the ability used, set them up on the battlefield wholly within 12\" of this unit and more than 7\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5785-13b9-af55-7644",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Isharann Soulscryer: 32mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000003624NAMARTI%\nNotes: This HERO can join an eligible regiment as an Isharann Emissary.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Isharann Tidecaster",
+        "id": "844c-f1e1-9f4c-eb13",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "f70a-202b-0507-2fec", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "b36f-9a63-8ff4-08aa", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "941d-617f-2821-b009", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "5fbb-bb67-ecdd-b454", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "9b5c-db73-9d88-5c30", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "7104-ca43-9168-0dbf", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "5005-8ca5-b6f8-516f", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Isharann Tidecaster",
+            "id": "5421-a77c-c572-4606",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Pelagic Staff",
+            "id": "8b90-99cc-fed2-06ff",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Master of the Ethersea",
+            "id": "4920-9b90-f04e-863f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Make an Isharann ritual roll of D6.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "On a 3+, pick 1 of the following effects to apply until the start of your next turn:\n\nCreeping Mist: Friendly IDONETH DEEPKIN units cannot be targeted by shooting attacks unless the attacking model is within 12\" of them.\n\nSurging Stream: Add 1 to run rolls and charge rolls for friendly IDONETH DEEPKIN units.\n\nSpiteful Riptide: Each time an enemy unit uses a RETREAT ability, after the effect of that ability has been resolved, inflict D3 mortal damage on that unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "081e-8b8f-c1e5-6c10",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Isharann Tidecaster: 32mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000003624NAMARTI%\nNotes: This HERO can join an eligible regiment as an Isharann Emissary.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lotann, Warden of the Soul Ledgers",
+        "id": "b076-bee5-1f99-8c7e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "978b-f619-8897-4b58", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "e3a7-addd-7d79-3af6", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "5586-359a-fbe5-a19c", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "9558-9562-fa9b-599b", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "dfbd-ba11-8b10-f515", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "5e52-297d-ac18-ff41", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "20d0-a420-3b3b-1218", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WIZARD (1)", "id": "7ef8-66c6-0d3c-f118", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "constraints": [
+          {
+            "id": "be74-b453-74f7-59e3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Lotann, Warden of the Soul Ledgers",
+            "id": "b74f-c6d1-bde2-1be8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Meloch's Tentacles and Weapons",
+            "id": "bd9d-cb97-0434-9d38",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Catalogue of Souls",
+            "id": "964b-9998-06e8-48be",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Each time an enemy unit is destroyed, give this unit a soul-quota token.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Fount of Willpower",
+            "id": "54d5-9ace-3e4a-6792",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn, Reaction: You declared a SPELL ability for a friendly %000006435ISHARANN% unit wholly within 12\" of this unit - Hero Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Remove 1 of this unit's soul-quota tokens. Then, you can re-roll the casting roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Empowered By Memory",
+            "id": "3aae-353e-c836-7d47",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly IDONETH DEEPKIN unit wholly within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {"name": "Effect", "$text": "The target's melee weapons have Crit (Auto-wound) for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "10b2-ca70-072d-2557",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Lotann, Warden of the Soul Ledgers: 40mm\nRegiment Options: Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mathaela, Oracle of the Abyss",
+        "id": "1fed-d6a4-eacd-d974",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "f4ab-0f41-b7b2-414f", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "98b3-3d7f-bbd7-f9de", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "f388-ce9e-1196-dc11", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "f71c-bbd8-9814-44d9", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "0d56-67e2-5fa2-15a3", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "19a4-4d40-3f33-3f10", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "7448-a1b4-cf68-9fe8", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "5507-abaf-e71d-813f", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "11e6-87cf-ba9d-da02", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WIZARD (1)", "id": "b43d-32fd-3cd7-d58f", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "constraints": [
+          {
+            "id": "e4a5-f928-af3f-ead3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Mathaela, Oracle of the Abyss",
+            "id": "6dc6-c4c4-41d6-898d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Riptide Blast",
+            "id": "ff27-61d6-8c7c-a589",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Staff of the Abyss",
+            "id": "5e4c-b824-4677-b940",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Dark Shoal's Ferocious Bites",
+            "id": "1aa2-0e83-21d5-5891",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Crushing Pressure",
+            "id": "45ff-38e5-7b51-e907",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the target's Health characteristic, to a maximum of 10. For each 4+, inflict 1 mortal damage on the target.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Siren Song of the Abyss",
+            "id": "50dc-245a-08d6-e554",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick up to 3 friendly IDONETH DEEPKIN units wholly within 12\" of this unit to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "For the rest of the turn, add 1 to the Attacks characteristic of the targets' Companion weapons.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4327-a1ad-d06b-2879",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Mathaela, Oracle of the Abyss: 40mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namarti Reavers",
+        "id": "4032-80eb-cd9a-b69d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "5ebb-c3fb-67b7-5455", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "40ab-8a01-bb59-27d4", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "fd10-2806-9de6-9d1d", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "95c3-bebd-7bc0-29c6", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "3ecf-7a4b-385f-452b", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "87cd-30e4-dbe2-7423", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Namarti Reavers",
+            "id": "0361-ba5d-9b7d-ff4a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "7\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Whisperbow",
+            "id": "79b5-38e7-8cd7-c52e",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Keening Blade",
+            "id": "2236-8124-4054-d09c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Strike on the Move",
+            "id": "853e-f916-fe2f-3520",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit can use SHOOT abilities even if it used a RUN or RETREAT ability in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ddea-90af-825b-61a5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Namarti Reavers: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "5e42-0408-ab73-8057",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "960b-722c-ef34-bedf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}]
+          }
+        ]
+      },
+      {
+        "name": "Namarti Thralls",
+        "id": "b1d9-5e16-430b-03c8",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "00f1-a16d-acf8-17d2", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "af9f-7d3e-10a6-6cc1", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "98e0-f23d-8afe-7401", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "23a0-23ac-5eae-8ac3", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "971e-f6c5-ba69-164b", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "f78f-2ee6-51bd-c99f", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Namarti Thralls",
+            "id": "387e-4801-c57e-9841",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Lanmari",
+            "id": "e61e-4e63-9aff-3508",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend), Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Sweeping Blows",
+            "id": "db8c-187b-77c0-e6af",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870FIGHT ability% for this unit. - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any damage points inflicted by attacks made as part of that FIGHT ability are allocated to any enemy units, subtract 1 from wound rolls for attacks made by those enemy units for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3405-5706-9a5c-a343",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Namarti Thralls: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "ba4d-2614-7d95-9b05",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "eabb-5952-fa14-fa0f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Isharann Tidecaster",
+        "id": "2039-976b-7cef-ec09",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "0052-9f33-8b79-219d", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "a8e7-e247-a35a-b1f0", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ISHARANN", "id": "67dd-4572-37e6-796c", "hidden": false, "primary": false, "targetId": "6a6f-c37e-345f-ac75"},
+          {"name": "ORDER", "id": "d61c-7ea6-3352-2b69", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "14e8-df3d-5f88-0130", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "0039-b5fd-3bba-21be", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "1031-530c-955e-c028", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Isharann Tidecaster",
+            "id": "de53-9e65-3068-542e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Pelagic Staff",
+            "id": "3cf1-f4fa-4e49-4795",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Master of the Ethersea",
+            "id": "7c45-820b-618f-5f5b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a visible friendly IDONETH DEEPKIN unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If the target is NAMARTI, pick 1 of the following effects to apply until the start of your next turn. Otherwise, make an Isharann ritual roll of D6. On a 3+, pick 1 of the following effects to apply until the start of your next turn.\n\nTorrent of Blows: Pick 1 of the target's melee weapons. That weapon has Crit (2 Hits).\n\nProtection of the Waves: While this unit is within 3\" of and visible to the target, both units have WARD (5+<sp",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "30f7-f966-a190-ea68",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Aqshy Isharann Tidecaster: 32mm\nRegiment Options: 0-1 %000013138Isharann Emissary%, Any %000003624Namarti%\nNotes: This HERO can join an eligible regiment as an Isharann Emissary.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Namarti Reavers",
+        "id": "9c64-d2b9-0d72-132f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "477a-a300-b3d3-06d6", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "baf6-2e0f-cefe-a8e2", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "a057-a1b9-3c2d-4b42", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "74c1-cad0-3bc8-b497", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "f8f7-5587-3332-8bd2", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "1b9b-aaf6-3d0f-773e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Namarti Reavers",
+            "id": "4c6e-8038-50ec-7d0b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "7\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Whisperbow",
+            "id": "8163-e0d1-4838-a4a3",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Keening Blade",
+            "id": "8e50-24f7-7f85-881f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Merciless Hunters",
+            "id": "48b7-344f-4bed-4cfa",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Reaction: You declared a Shoot ability for this unit - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "After that SHOOT ability has been resolved, if all of this unit's attacks targeted the same enemy unit and any models in that unit were slain, pick 1 of the effects below to apply for the rest of the turn. If all of this unit's attacks targeted the same enemy unit and no models in that unit were slain, roll a dice. On a 3+, pick 1 of the effects below to apply for the rest of the turn:\nSubtract 1 from ward rolls for the target.\nIgnore positive modifiers to save rolls for the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "929e-b237-216d-f6f0",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Scourge of Aqshy Namarti Reavers: 32mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "9248-1b9e-14cc-f6bb",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "6994-71e9-37e5-d995",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Akhelian Thrallmaster",
+        "id": "35ed-d7db-4718-1ffe",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "3022-477c-1553-a3d3", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "ad2d-61aa-dc62-a17c", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "eac8-de58-3d31-c4e9", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "54e2-6ff8-b6d0-58f2", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "fc58-b0a6-f4c2-144e", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "6162-234d-5a26-8cb3", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Akhelian Thrallmaster",
+            "id": "5e36-a33d-022a-9713",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Esoteric Weapons",
+            "id": "16dd-717d-f770-56d3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Way of the Vortex",
+            "id": "f2d1-938f-5829-1308",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit and friendly NAMARTI units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Raider Captain",
+            "id": "4134-f13f-8043-d251",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick this unit and up to 3 friendly Namarti Thralls units wholly within 12\" of this unit to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Each target can use the 'Normal Move' ability as if it were your movement phase.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d0f8-7c5c-07bd-936b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Akhelian Thrallmaster: 32mm\nRegiment Options: Any %000003624NAMARTI%\nNotes: This HERO can join an eligible regiment as an Akhelian Raidmaster.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Namarti Thralls",
+        "id": "fe98-2920-e077-21d5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "adb7-1168-9710-851c", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "IDONETH DEEPKIN", "id": "5590-beb5-8761-1d1d", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "NAMARTI", "id": "63b2-8dab-fa74-b015", "hidden": false, "primary": false, "targetId": "6c57-b8a1-131c-b1d6"},
+          {"name": "ORDER", "id": "7dab-f085-31f5-b52f", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "206a-7f61-d773-f1a7", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "b6a4-9f8d-77b1-86d3", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Namarti Thralls",
+            "id": "47ad-8135-c361-6620",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Lanmari",
+            "id": "ea26-f9cd-4100-d1f2",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend), Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hit-and-Run Tactics",
+            "id": "4572-9893-e29c-4cc4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is in combat or charged this turn, this unit can make a pile-in move. Then, if this unit is in combat, you must pick 1 or more enemy units to be the target(s) of this unit's attacks.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Resolve combat attacks against the target unit(s). Then, if this unit is in combat, roll a dice. On a 3+, this unit can move a distance up to its Move characteristic. It can pass through the combat ranges of enemy units but can only end that move in combat with units it was in combat with at the start of that move. It does not have to end the move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Fight, Attack", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cba7-1377-31ea-923b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Scourge of Ghyran Namarti Thralls: 32mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "fa94-dee2-d5d4-92b3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "fcb9-0da9-0ea3-133a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}]
+          }
+        ]
+      },
+      {
+        "name": "Volturnos, High King of the Deep",
+        "id": "7093-24ff-3455-a68d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "fd81-6136-0f58-615e", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "AKHELIAN", "id": "8530-63f8-00b9-31fe", "hidden": false, "primary": false, "targetId": "7ce7-15de-58ed-5661"},
+          {"name": "IDONETH DEEPKIN", "id": "02d4-8c62-1a46-b9ca", "hidden": false, "primary": false, "targetId": "ea72-1d79-3b09-9275"},
+          {"name": "ORDER", "id": "abc7-6a3f-87b6-2418", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "dd8c-6268-afbb-df9b", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "FLY", "id": "fd4e-8d70-ed8c-6879", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "0d74-aeb5-d06c-dd7f", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "UNIQUE", "id": "b44f-1f8b-b9f9-0f08", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARMASTER", "id": "9091-1d99-f779-05e1", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "5c97-0e7c-c730-4a51",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 190}],
+        "profiles": [
+          {
+            "name": "Volturnos, High King of the Deep",
+            "id": "7a8c-3059-96b7-8911",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Uasall's Fangs, Talons and Lashing Tails",
+            "id": "31e2-a59b-02ad-2d22",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Astra Solus",
+            "id": "725f-b44c-1b8f-5576",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "2+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Cealith, the High King's Shield",
+            "id": "94a4-9c0b-e905-1001",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit has WARD (3+) against mortal damage inflicted by SPELL abilities, PRAYER abilities or abilities used by MANIFESTATIONS.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "First Among Akhelians",
+            "id": "c693-f2c1-061f-b914",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to hit rolls for combat attacks made by other friendly AKHELIAN units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Supreme Lord of Tides",
+            "id": "e253-2719-4b74-3cee",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 3 other friendly IDONETH DEEPKIN units wholly within 12\" of this unit to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Add 1 to the Attacks characteristic of the targets' melee weapons for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ca78-1e1f-0a92-8172",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Volturnos, High King of the Deep: 60mm\nRegiment Options: 0-1 %000013137Akhelian Raidmaster% or %000013138Isharann Emissary%, Any %000004302IDONETH DEEPKIN%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
       }
-    ],
-    "sharedSelectionEntries": []
+    ]
   }
 }

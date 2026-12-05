@@ -3,27 +3,3650 @@
     "name": "Daughters of Khaine - Library",
     "id": "be6b-2f7a-50be-862c",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "c753-4fd5-c314-6e1d", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "b608-f7bb-cef4-dc1d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}
+    ],
+    "sharedSelectionEntries": [
       {
-        "id": "c753-4fd5-c314-6e1d",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Avatar of Khaine",
+        "id": "39ac-846a-c487-2136",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "6189-bf5d-e902-21f5", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "a774-ee28-dcfe-2eb5", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "9bbc-add9-0235-93fc", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "a9bf-63e8-3a47-93c1", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "1d0d-c118-7a3b-dffd", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Avatar of Khaine",
+            "id": "cdff-3254-e703-82ab",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Blade of the Bloody‑Handed God",
+            "id": "70a5-b4b0-9cf3-bf24",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Lord of Murder Incarnate",
+            "id": "63c1-ad13-9e31-4db1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This MANIFESTATION is affected by the 'Blessings of Khaine' ability as if it were a unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Wrath of Khaine",
+            "id": "ed18-3fc0-ac64-226a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add X to the Attacks characteristic of this MANIFESTATION's melee weapons, where X is the number of times you have used the 'Blessings of Khaine' ability this battle, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cdb5-4272-cf42-d06a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Avatar of Khaine: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
       },
       {
-        "id": "b608-f7bb-cef4-dc1d",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Bladewind",
+        "id": "3615-c991-ac26-b6f5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "1480-a7c8-3071-78bf", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "9ac2-5b4e-6d08-7712", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "558d-1647-a730-c5f4", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "FLY", "id": "ec54-5739-6c85-6c24", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MANIFESTATION", "id": "e32d-0d24-772f-3e4c", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "e81f-0c84-4827-a0b3", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Bladewind",
+            "id": "a102-33e3-b8dc-e669",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bladed Vortex",
+            "id": "f608-18e6-e093-acfb",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "9", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Unnatural Edge",
+            "id": "a9d9-29ca-f736-e169",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this MANIFESTATION charged this turn, pick an enemy unit in combat with it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any damage points are allocated to the target this phase by this MANIFESTATION's combat attacks, ward rolls cannot be made for the target for the rest of the battle.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7a62-9ffa-3657-78c5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Bladewind: 50mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blood Hags",
+        "id": "4ddb-b8e1-bad1-449c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "f097-7ffd-e697-d959", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "8ef6-8b1f-e664-5672", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "48fb-39bf-7bf5-a70e", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION (1/10)", "id": "9420-fe1b-27c4-0f1c", "hidden": false, "primary": false, "targetId": "c8b2-75da-0012-681b"},
+          {"name": "INFANTRY", "id": "7551-6141-842f-dc75", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "STANDARD BEARER (1/10)", "id": "61b3-a9d5-c92f-63ff", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"},
+          {"name": "WARD (6+)", "id": "3783-45eb-3ac0-09ac", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Blood Hags",
+            "id": "4d1f-52e4-9d6b-def3",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Ki'raich",
+            "id": "1eda-dc4c-30f2-1b4c",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Valthrai",
+            "id": "7b4b-f8a6-3031-659b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Wicked Wardens",
+            "id": "55a3-3d18-1502-39eb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit is wholly within 12\" of a friendly Hag Queen on Cauldron of Blood, Slaughter Queen on Cauldron of Blood or Shrine of Dark Tribute, this unit's melee weapons have Anti-charge (+1 Rend).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Crimson Offerings",
+            "id": "6f25-b319-6311-0e52",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: You declared the '%000021998Blessings of Khaine%' ability - End of Turn",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If an enemy unit was destroyed by this unit's combat attacks this turn, when resolving that ability, you can pick 2 blessings instead of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e0c7-c896-c39e-3771",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Blood Hags: 28.5mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "943e-b965-1b79-e488",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "873e-82e1-c0b7-977c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}]
+          }
+        ]
+      },
+      {
+        "name": "Blood Sisters",
+        "id": "9da5-a9ec-f929-8831",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "aab6-8bb3-c6ca-7658", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "bfab-1bae-f536-8ae6", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "0482-e3b7-d3d2-c2ef", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "f623-db93-5940-e139", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "6d02-8183-54a3-f91f", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Blood Sisters",
+            "id": "bde0-c204-ee97-c88b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heartshard Glaive",
+            "id": "e652-2889-efaa-d7e3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Crystal Touch",
+            "id": "4cbf-4bb4-6a51-e725",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY or CAVALRY unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is equal to or less than the target's Health characteristic, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d39e-9b79-cdab-7ac0",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Blood Sisters: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "2efa-9624-f13f-61f4",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "c233-fccd-9fb5-e912",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Blood Stalkers",
+        "id": "6d81-35e4-a459-024c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "ec64-5137-dd06-6777", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "3a0f-d9d1-23b5-e2b9", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "d27b-d313-f39e-5ea5", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "5728-1cbe-4f15-343f", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "017c-d7c4-6c52-8699", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Blood Stalkers",
+            "id": "8389-cfc9-cf9c-13fb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heartseeker Bow",
+            "id": "a20a-b4f0-8b00-c10f",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Scianlar",
+            "id": "e0fe-2ed7-9afb-424a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Barbed Arrows",
+            "id": "d1ed-052f-9bc8-a727",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit - Shooting Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "After that SHOOT ability has been resolved, if all of this unit's attacks targeted the same enemy unit, roll a dice. Add 1 to the roll if any other friendly Blood Stalkers units picked that enemy unit to be the target of all of their shooting attacks this turn. On a 3+, until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b77b-af13-71b2-87ed",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Blood Stalkers: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "5307-dca5-09de-c71c",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "1877-95ed-e4ee-fffd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}]
+          }
+        ]
+      },
+      {
+        "name": "Bloodwrack Medusa",
+        "id": "8698-8238-9340-b401",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "33fb-96a3-9246-06de", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "2fba-08f5-7d09-f32d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "241d-88cc-612d-b2c9", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "a72c-d4c1-3a36-b37a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "a375-8423-ddaa-1fda", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WIZARD (1)", "id": "6892-bee7-b732-ee2c", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Bloodwrack Medusa",
+            "id": "70cb-7109-a222-03d5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bloodwrack Spear and Whisperclaw",
+            "id": "3c68-1472-0300-6024",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Exsanguinating Glare",
+            "id": "c39e-898e-dbe0-a735",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is in combat, pick an enemy unit in combat with it to be the target. If this unit is not in combat, pick a visible enemy unit within 12\" of it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, if any enemy models were slain by that mortal damage, inflict an amount of mortal damage on the target equal to its Health characteristic.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Arcane Resonance",
+            "id": "ef8e-8180-ab30-85e8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to casting rolls for this unit when it uses a SUMMON ability and add 1 to banishment rolls for this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "86f5-13ab-eb52-11bd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Bloodwrack Medusae: 40mm\nRegiment Options: Any %000022030non-AELF%", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodwrack Shrine",
+        "id": "9218-75d8-f6f9-eafa",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "d42d-de5c-adcb-a18c", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "e279-691e-87a9-d463", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "ad5e-c40e-0293-5450", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "WAR MACHINE", "id": "7236-6f9d-7c6b-dd19", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"},
+          {"name": "WARD (6+)", "id": "efad-a565-a16d-caa6", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WIZARD (2)", "id": "fed9-0b72-3869-3bfb", "hidden": false, "primary": false, "targetId": "b0f1-fc13-fcac-9dad"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 270}],
+        "profiles": [
+          {
+            "name": "Bloodwrack Shrine",
+            "id": "7c00-4917-9942-9b86",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bloodwrack Stare",
+            "id": "920b-6674-ba5f-be38",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Shrine Guardians' Blades",
+            "id": "7fc9-d3cb-5fa8-e54a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "9", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Born of Slaughter",
+            "id": "60b1-2fe4-e945-d8f5",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "If there are fewer friendly Avatars of Khaine on the battlefield than there are friendly Bloodwrack Shrines on the battlefield, make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up an Avatar of Khaine wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Summon, Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Aura of Agony",
+            "id": "d5f3-9c4a-c66e-92be",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn:\nEnemy MANIFESTATIONS cannot be set up within 12\" of this unit.\nThis unit has WARD (4+) against mortal damage inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Agonising Spasms",
+            "id": "bcd9-7ce5-2e34-b017",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a SHOOT ability for this unit - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "After that SHOOT ability has been resolved, if all of this unit's attacks made as part of that SHOOT ability targeted the same enemy unit and any enemy models were slain by those attacks, roll a dice. On a 3+, that enemy unit has a maximum control score of 1 for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4802-9331-474c-be57",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Bloodwrack Shrine: 120 × 92mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000022030non-AELF%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodwrack Viper",
+        "id": "e694-5e06-1011-0569",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "aa25-0505-f691-d783", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "bcd3-1437-5116-f85d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "145f-6f27-ae64-d07c", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "2bb2-dd5b-45a6-791b", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "d5d5-11d3-84d8-6c94", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Bloodwrack Viper",
+            "id": "b3e7-39cf-7868-e926",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "9\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Fanged Strikes",
+            "id": "3026-21b9-0879-ee93",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend), Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Crushing Coils",
+            "id": "e4da-fc77-ba03-fbdf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy HERO or MONSTER in combat with this MANIFESTATION to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Bind and Bite",
+            "id": "dd4a-5c79-fe76-0abd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit's combat attacks score critical hits on unmodified hit rolls of 4+ if the target of those attacks has STRIKE-LAST.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "01b1-9af2-99cc-ae9b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Bloodwrack Viper: 100mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Doomfire Warlocks",
+        "id": "30e9-768f-763f-c79b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "18d7-2b83-7539-ceea", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "3f05-13bd-3d3a-f3a5", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "59bf-db6b-0481-44da", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CAVALRY", "id": "5fb7-46db-e1bf-40b6", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "f372-be5b-05c9-8c7e", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "WARD (6+)", "id": "1c88-95d6-5e48-6328", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WIZARD (1)", "id": "f286-02a8-32a7-2ca2", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Doomfire Warlocks",
+            "id": "b4d0-903e-7a0c-c13b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "14\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Doomfire Crossbow",
+            "id": "7ce7-00ee-3309-25fd",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Cursed Scimitar",
+            "id": "417b-7273-7691-1624",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Dark Steed's Vicious Bite",
+            "id": "ba90-75ce-6bc8-6dcd",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Outmanoeuvre",
+            "id": "fa83-8a50-c9aa-bc8d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When this unit uses the 'Redeploy' command, if you roll a 1-3 when determining the distance this unit can move, you can use a value of 4 instead.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c501-0593-0002-a1ee",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Doomfire Warlocks: 60 × 35mm\nNotes: This unit will move to Warhammer Legends on 1 June 2027.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "fbfa-5af8-3afa-1f40",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "0875-3f4a-5880-5e9a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}]
+          }
+        ]
+      },
+      {
+        "name": "Gryselle's Arenai",
+        "id": "46cf-448b-8c58-e3b4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "9ee1-f76e-c615-360f", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "0fc3-cdd5-dc2b-94ac", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "e664-d093-bb6b-a26d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "f209-f40d-aef1-13cc", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "5437-4f45-443a-dd3a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "2d93-c3b1-bd52-d78b", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "b208-a04a-db13-3257", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "LEGENDS", "id": "6ef0-ec7a-d148-28b1", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "18b0-54b8-6e6f-e79b",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Gryselle's Arenai",
+            "id": "e5b7-037e-d174-1f56",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Gladiatorial Weapons",
+            "id": "208d-40a8-e4dc-a46c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Acrobatic Bloodshed",
+            "id": "cb8f-4054-7380-2485",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, while this unit is in combat with the target, its combat attacks must target that enemy unit. In addition, if any of this unit's attacks score a critical hit on the target this phase, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5ac7-23dc-d2b6-5d79",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Gryselle: 32mm; Kalexis, Retaria, Thrialla and Traxya: 28.5mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hag Queen",
+        "id": "0187-97fb-49c9-7508",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "413e-6343-d04f-dd94", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "a370-837a-77d0-8c15", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "7b27-492a-1b7e-cfb4", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "d1f4-fa1c-2b40-96a0", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "a217-2367-d3bb-4942", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "PRIEST (1)", "id": "5f23-662a-114a-4402", "hidden": false, "primary": false, "targetId": "d438-c2d1-2066-ed6d"},
+          {"name": "WARD (6+)", "id": "a229-be1b-85e2-d26a", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Hag Queen",
+            "id": "8db8-f5bc-8353-a122",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Blade of Khaine",
+            "id": "b2d1-6cf9-b712-4a0d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Catechisms of Violence",
+            "id": "af7c-7cfa-1a61-a0d6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, each time a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses a FIGHT ability, after that ability has been resolved, you can pick a visible friendly DAUGHTERS OF KHAINE PRIEST wholly within 12\" of this unit. That PRIEST gains 1 ritual point.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "248f-38df-76d9-16f2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Hag Queen: 25mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%\nNotes: This HERO can join an eligible regiment as a Coven Matriarch.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hag Queen on Cauldron of Blood",
+        "id": "8a74-848e-c9dd-17da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "f654-11c4-3908-8f2d", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "10c6-2176-5289-518f", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "d1f0-6868-7de8-5f53", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "f64f-881e-8963-856a", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "PRIEST (1)", "id": "f30d-c770-abe5-ebb9", "hidden": false, "primary": false, "targetId": "d438-c2d1-2066-ed6d"},
+          {"name": "WAR MACHINE", "id": "f603-07f3-e4c3-7cc1", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"},
+          {"name": "WARD (6+)", "id": "2556-b977-1593-1f0a", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 280}],
+        "profiles": [
+          {
+            "name": "Hag Queen on Cauldron of Blood",
+            "id": "83ec-c701-8333-3da9",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Shrine Guardians' Blades",
+            "id": "53c5-7427-3844-186e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "9", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Avatar's Sword",
+            "id": "211b-170b-6660-dad5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Wrathful Repulsion",
+            "id": "b435-1996-00d8-7021",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE unit that is wholly within 12\" of this unit and is in combat with an enemy unit that charged this turn to be the target. If there are any friendly Slaughter Queens on Cauldrons of Blood on the battlefield, you can pick another eligible unit to be a second target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "The targets have WARD (5+) for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Roaring Idol",
+            "id": "3f64-15f1-d920-7cb6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly DAUGHTERS OF KHAINE MANIFESTATION wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, the target cannot be picked to be the target of BANISH abilities used by enemy units until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3f07-3c6f-2b22-9225",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Hag Queen on Cauldron of Blood: 120 × 92mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heart of Fury",
+        "id": "8e16-639b-ed4d-a9b4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "3a0d-23bc-6c54-20e0", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "1535-748c-8e6b-4f60", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "ENDLESS SPELL", "id": "12fb-d304-0309-6148", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "cdab-de63-8199-06e6", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "9da3-5aee-8f9a-cdb2", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Heart of Fury",
+            "id": "9fac-46f1-fd6c-df29",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Locus of the Murder God",
+            "id": "09c6-dda0-0f8c-7578",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from wound rolls for attacks that target friendly DAUGHTERS OF KHAINE INFANTRY units while they are wholly within 12\" of this MANIFESTATION.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2969-ed2f-484c-9e1c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Manifestation", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Heart of Fury: 50mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "High Gladiatrix",
+        "id": "80c4-59eb-24a1-2074",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "65da-f17c-a0e9-6737", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "801f-aba7-7170-ee94", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "a52a-0921-339d-72cb", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "1556-d74c-eab8-2af7", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "08cf-88df-be28-3d75", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "5dec-4d05-373e-57e2", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "High Gladiatrix",
+            "id": "55c8-7f16-7055-0030",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Barbed Whip and Gladiatrix's Blade",
+            "id": "470e-48b9-6eff-a8ef",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Paragon of Slaughter",
+            "id": "21e4-856d-51ff-2cb5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "If this unit is in combat, add 1 to the Rend characteristic of the target's melee weapons for the rest of the turn.\n\nIf this unit is not in combat, roll a dice. On a 3+, add 1 to the Rend characteristic of the target's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "39c6-604c-f6aa-0b5d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: High Gladiatrix: 32mm\nRegiment Options: Any %000011508AELF%\nNotes: This HERO can join an eligible regiment as a Coven Matriarch.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khainite Shadowstalkers",
+        "id": "083d-7b10-9e58-3da7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "d448-a782-be9b-61e5", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "cba1-59dd-aab7-9e48", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "7b84-a716-1044-600d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION (1/9)", "id": "3078-cde6-e894-fb88", "hidden": false, "primary": false, "targetId": "e9cf-6bdb-29a8-a051"},
+          {"name": "INFANTRY", "id": "d1c8-5d49-04f0-cf1e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "617b-fe7b-d610-280d", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Khainite Shadowstalkers",
+            "id": "9d04-4309-db99-597f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Cursed Bolts and Missiles",
+            "id": "2839-af36-4ce7-c260",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Blades of Murder",
+            "id": "6f6b-1796-4d17-33ad",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Shadow Leap",
+            "id": "d702-25d1-3d7f-c152",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "bf5f-984a-dfb4-94b6",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 9\nBase Size: Shroud Queen: 40mm; 1x Slaughtershade, 2x Darkflame Warlocks, 5x Shroudblades: 28.5mm",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "eb4b-f2f1-6c2e-e2a9",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "c9c7-bb2a-dd13-6f3b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}]
+          }
+        ]
+      },
+      {
+        "name": "Khinerai Heartrenders",
+        "id": "ddcb-ecf4-0c6d-21a5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "5a02-07b8-51db-2c3f", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "1a54-ce9d-a73b-6052", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "2ba3-3b81-ad84-6ecf", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "80d9-78d4-8230-fa8c", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "81cb-5e5c-8642-d664", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "a184-5c9b-7451-cb76", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Khinerai Heartrenders",
+            "id": "8926-7cd6-7186-76b6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Barbed Javelin",
+            "id": "eaa6-5658-7a7a-0bbc",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Barbed Javelin",
+            "id": "7c9d-db59-df5c-c02c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fire and Flight",
+            "id": "e4bf-1b47-035c-a60b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: You declared a SHOOT ability for this unit - Shooting Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "After that SHOOT ability has been resolved, this unit can move 2D6\". It cannot move into combat during any part of that move.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c0bc-77fe-544d-ce98",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Khinerai Heartrenders: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "7f5c-c97d-6088-43b9",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "e63a-8bac-1793-8352",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}]
+          }
+        ]
+      },
+      {
+        "name": "Khinerai Lifetakers",
+        "id": "a7f7-9d1b-0ece-667a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "b82c-3092-b64e-1488", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "83ff-d196-df3b-be5b", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "a2ec-e9f8-05bc-7318", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "6396-2437-c82f-d2e2", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "1eae-1e9c-b435-8b7c", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "d5c0-7375-21f2-0f0d", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Khinerai Lifetakers",
+            "id": "a1cc-b96f-4be3-45c9",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Barbed Sickle",
+            "id": "dbec-2b0a-f4bc-f892",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fight and Flight",
+            "id": "cb49-617f-1d66-d43d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is in combat, it can move 12\". It can pass through the combat ranges of enemy units but cannot end that move in combat. Then, roll a D3 for each enemy unit that this unit passed across during that move. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Attack, Fight", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c85c-599b-cfb2-1ba4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Khinerai Lifetakers: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "b7e5-6118-3f1b-8a9d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "b99c-35c9-aab9-81a5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}]
+          }
+        ]
+      },
+      {
+        "name": "Knives of the Crone",
+        "id": "479d-5146-4149-faf0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "bc94-4be9-0642-28bf", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "dadd-bca0-2d33-3e0e", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "8e31-69d7-6845-358f", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "INFANTRY", "id": "c444-261d-99b6-5885", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "f0d9-faba-8c14-d1aa", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "bb83-6945-9576-fbc9", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "LEGENDS", "id": "06f5-d6ac-dfeb-e41f", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "a9e8-00ac-a694-419a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 220}],
+        "profiles": [
+          {
+            "name": "Knives of the Crone",
+            "id": "77e1-3fc2-9940-23e3",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aelven Crossbow",
+            "id": "5426-5fcd-1c28-ec10",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Haruspicy Blades",
+            "id": "0c05-0c34-c6bc-f0c3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Rituals of Prophecy",
+            "id": "ac44-21e7-983c-8a63",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 6 dice:\nFor each 1, add 1 to the Attacks characteristic of this unit's melee weapons until the start of your next turn.\nFor each 3, add 1\" to this unit's Move characteristic until the start of your next turn.\nIf any of the rolls are a 6, add 1 to save rolls for this unit until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c411-9fdd-05fe-59ee",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 4\nBase Size: Kaerna Vix: 32mm; Tazari, Krieta, Azphel: 28.5mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Krethusa the Croneseer",
+        "id": "ebc6-9091-fbd5-620f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "addf-7a77-0e71-4fdf", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "85fd-d301-2ac3-aa3a", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "3b23-9cac-8d81-5a16", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "2791-efde-a7a8-8274", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "ec87-a150-d8e8-5bf6", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "c58f-74a3-3d46-4a94", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "PRIEST (2)", "id": "684d-cd3d-11cd-4d80", "hidden": false, "primary": false, "targetId": "2b01-9993-452e-018c"},
+          {"name": "UNIQUE", "id": "cc84-f03a-394a-c577", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (5+)", "id": "1899-988b-57a1-0002", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
+        ],
+        "constraints": [
+          {
+            "id": "abb3-37f6-96e4-268f",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 220}],
+        "profiles": [
+          {
+            "name": "Krethusa the Croneseer",
+            "id": "a78a-ff43-2d80-6113",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Staff of Morai-Heg",
+            "id": "fc4b-a5d7-09a0-8156",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Croneseer",
+            "id": "4524-fd26-9399-57c2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time you perform a blood rite, immediately after the ability that destroyed a unit has been resolved, give this unit 1 prophecy token.\nWhile this unit has 2 or more prophecy tokens, this unit cannot be picked to be the target of shooting attacks or SPELL abilities used by enemy units.\nWhile this unit has 3 or more prophecy tokens, you can re-roll unmodified chanting rolls of 1 for this unit.\nWhile this unit has 4 or more prophecy tokens, if the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Omens of Doom",
+            "id": "fe23-a28c-0d27-46ee",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {"name": "Declare", "$text": "Make a chanting roll of D6.", "typeId": "58e3-fa3d-daae-4574"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects. If the chanting roll was 10+, pick up to 2 different effects instead.\n\nProphecy of Exile: Pick a visible enemy WIZARD or PRIEST within 18\" of this unit. Subtract 1 from that unit's power level until the start of your next turn.\n\nProphecy of Dark Wings: Pick a visible friendly DAUGHTERS OF KHAINE INFANTRY unit wholly within 12\" of this unit. That unit c",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c88a-9fa3-bcc9-bb50",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Krethusa the Croneseer: 60mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maleneth Witchblade",
+        "id": "7b77-2f0d-1944-57d4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "8e74-1055-2fce-5217", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "9991-8d54-6381-b27a", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "6f48-0280-76ab-aeba", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "bacc-7e18-010e-81bc", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "df70-7a7a-790d-57e5", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "5af7-e73a-97ee-5dde", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "86bd-6fe2-cda9-7a80", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "LEGENDS", "id": "bd12-ab02-6c81-9b1d", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "9dab-e787-3bc6-6b04",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Maleneth Witchblade",
+            "id": "a9fe-418f-6b78-c7cb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Poisoned Throwing Knives",
+            "id": "a0e4-1f3a-2ed9-b76f",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound), Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Deadly Blades",
+            "id": "a050-5d6c-1334-fb94",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "2+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Vial of Secrets",
+            "id": "84c2-9ee2-46fd-791e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If the unmodified hit roll for an attack that targets this unit is 1-4, the attack fails and the attack sequence ends.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Hidden Agent",
+            "id": "bf5b-387c-3408-43c7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit has not been deployed, set up this unit in reserve in hiding. It has now been deployed.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Strike From the Shadows",
+            "id": "99b2-8558-176b-ecc1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick this unit if it is in hiding. Then, pick a friendly INFANTRY unit that has 5 or more models to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, set up this unit anywhere on the battlefield wholly within 6\" of the target. If you do so, this unit must be set up in combat and has STRIKE-FIRST for the rest of the turn. On a failed roll, this unit remains in hiding but you automatically pass the roll the next time you use this ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "29d6-58c3-d877-d370",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Maleneth Witchblade: 32mm\nRegiment Options: Any %000004068DAUGHTERS OF KHAINE AELF%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Melusai Ironscale",
+        "id": "8845-c65a-e355-f07a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "1ef2-b92c-28a0-75ec", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "79e0-f017-7447-2ebf", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "c145-8891-c387-d846", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "e55e-8936-9f79-89f5", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "dfd3-4401-b368-14ec", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Melusai Ironscale",
+            "id": "62ac-79ea-2c15-1b8a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Keldrisaíth",
+            "id": "e052-b05b-2d96-5eb7",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Ironscale's Fury",
+            "id": "3819-5d9c-2a1f-464b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick each friendly DAUGHTERS OF KHAINE unit within this unit's combat range to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the phase, each time a model in a target unit is slain by a combat attack, roll a dice. If that unit is a Blood Sisters or Blood Stalkers unit, roll 2 dice instead. For each 5+, inflict 1 mortal damage on the attacking unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f096-74fb-3e04-fe61",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Melusai Ironscale: 40mm\nRegiment Options: Any %000022030non-AELF%\nNotes: This HERO can join an eligible regiment as a Coven Matriarch.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morathi-Khaine",
+        "id": "33c3-1d31-e6f8-6bc6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "0017-d60a-78c8-bab7", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "2581-eb8a-285c-4116", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "fb55-107d-99ed-254f", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "3e70-c221-8182-9701", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "4332-2511-1fd2-9ebb", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "257a-d3c1-ef78-f421", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (4+)", "id": "daf2-b08a-9856-7e7d", "hidden": false, "primary": false, "targetId": "b767-6a02-3af1-77c2"},
+          {"name": "WARMASTER", "id": "de62-f65e-f8a0-a3d1", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"},
+          {"name": "WIZARD (3)", "id": "e159-69f4-00ca-f5d9", "hidden": false, "primary": false, "targetId": "784f-28b7-344e-4ba8"}
+        ],
+        "constraints": [
+          {
+            "id": "54ce-1ceb-e636-9884",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 770}],
+        "profiles": [
+          {
+            "name": "Morathi-Khaine",
+            "id": "c42a-9463-f6b7-f7d5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heartrender and Bladed Wings",
+            "id": "f5df-bf40-ead8-cdd5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Iron Heart of Khaine",
+            "id": "43bc-03df-10be-42d8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time you perform a blood rite, immediately after the ability that destroyed a unit has been resolved, pick 1 of the following effects:\nUntil the start of your next turn, this unit is only visible to enemy units while those units are within its combat range.\nHeal (D6) this unit or a friendly Shadow Queen.\nA friendly Shadow Queen can immediately use the 'Normal Move' or 'Retreat' ability as if it was your movement phase even if it has already used that ability or another CORE ability this phase.\nDesigner's Note: If the Shadow Queen retreats with the 'Iron Heart of Khaine' ability,",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Divine Matriarch",
+            "id": "90d7-d01b-156e-bf1d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE PRIEST or WIZARD wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Add 1 to casting rolls and chanting rolls for the target until the start of your next turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Surge of Hatred",
+            "id": "c8f3-f82d-7f51-1d3b",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick either a friendly Shadow Queen wholly within 12\" of this unit and in combat or a visible friendly non-HERO DAUGHTERS OF KHAINE unit wholly within 12\" of this unit and in combat to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the target is a friendly Shadow Queen, it can immediately use a FIGHT ability as if it were your combat phase. Otherwise, inflict D3 <a href=\"/aos4/the-rules/",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6951-f9ee-2150-6a78",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Morathi-Khaine: 40mm\nRegiment Options: %000021953The Shadow Queen% (required), 0-1 %000011552Coven Matriarch%, Any %000004296DAUGHTERS OF KHAINE%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morgwaeth's Blade-coven",
+        "id": "a22c-46ac-59d4-0939",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "42de-bb8d-7bdf-f004", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "ae78-753a-9a35-2432", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "5acd-957a-ad9b-2819", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "d0bc-cbb1-4ee8-23a4", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "cf07-44d3-2726-a353", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "0a29-f40b-88f5-d20e", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "21ab-7db1-bf66-fc3a", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "LEGENDS", "id": "07c2-e106-5db0-270d", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "49ab-181a-7a89-d6d9",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Morgwaeth's Blade-coven",
+            "id": "a4c8-8050-52f7-7fbe",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heartseeker Bow",
+            "id": "8752-3b1d-8495-379e",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Sacrificial Weapons",
+            "id": "014e-9820-5b2e-2a35",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Witchbrew",
+            "id": "fca3-83ad-ba10-2ae2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target has WARD (5+) for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Morgwaeth the Bloodied",
+            "id": "a54f-6f89-90b1-93a4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "While this unit's Morgwaeth the Bloodied is on the battlefield, it has PRIEST (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "299e-901b-ff45-2eb9",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Kyrae: 40mm; Morgwaeth, Khamyss, Kyrssa, Lethyr: 32mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Khainite Shadowstalkers",
+        "id": "24ff-054a-de4a-3a64",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "d483-43fe-6643-4e19", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "ab9b-c30d-8851-2d22", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "e6da-f608-4ab8-d20d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION (1/9)", "id": "8943-1985-085f-a114", "hidden": false, "primary": false, "targetId": "e9cf-6bdb-29a8-a051"},
+          {"name": "INFANTRY", "id": "e411-dc24-0598-f3e3", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "5707-6671-8271-c3a6", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Khainite Shadowstalkers",
+            "id": "af64-3e83-e559-9df8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Cursed Bolts and Missiles",
+            "id": "d5a8-b759-367e-e193",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Blades of Murder",
+            "id": "914e-1a43-0bb1-32d3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Shadow Lariat",
+            "id": "a24f-4b9e-4fea-cc99",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is not in combat, pick a visible enemy INFANTRY or CAVALRY HERO that has no more than 1 model and is within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the target is more than 3\" from all other enemy units, apply the effect below. Otherwise, roll a dice. On a 3+, apply the effect below.\n\nYour opponent must remove the target from the battlefield and set it up again in combat with this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f97d-2146-9ef6-cfef",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 9\nBase Size: Shroud Queen: 40mm; 1x Slaughtershade, 2x Darkflame Warlocks, 5x Shroudblades: 28.5mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "dc2f-c0c9-7d88-fd81",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "8833-57c6-63ea-fb10",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Melusai Ironscale",
+        "id": "5e82-0958-5e17-126d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "cc8c-7fa2-cfed-b938", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "bf49-8467-b738-cb8e", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "ba63-8084-76e6-353f", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "8180-564d-171d-aab7", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (6+)", "id": "2a49-bc38-4fbb-c02b", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Melusai Ironscale",
+            "id": "767f-8296-670c-6f37",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Keldrisaíth",
+            "id": "1c20-fd69-cfa4-38ab",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Frenzied Slaughter",
+            "id": "bb72-33ef-dc64-26a0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If this unit is in combat, you can re-roll the dice. If the roll is lower than your fury level, add 1 to the Attacks characteristic of weapons used by this unit and the target until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0bcd-ff2b-4aae-a3d8",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Aqshy Melusai Ironscale: 40mm\nRegiment Options: Any %000022030non-Aelf%\nNotes: This HERO can join an eligible regiment as a Coven Matriarch.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Bloodwrack Shrine",
+        "id": "9e85-5486-e1d1-93da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "3ae0-20f0-63a9-d336", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "MELUSAI", "id": "f963-1c7a-24af-2fe3", "hidden": false, "primary": false, "targetId": "2bc3-05b3-981d-14b0"},
+          {"name": "ORDER", "id": "c9d6-2d17-9832-a0fc", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "3c39-e3c8-8702-c0d7", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "WAR MACHINE", "id": "7c2c-aac6-64aa-45be", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"},
+          {"name": "WARD (6+)", "id": "97f4-17d0-ccf2-d57c", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WIZARD (2)", "id": "2329-4acd-461b-3a8f", "hidden": false, "primary": false, "targetId": "b0f1-fc13-fcac-9dad"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Bloodwrack Shrine",
+            "id": "424c-6db1-8605-8668",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bloodwrack Gaze",
+            "id": "1c33-3e67-189c-6931",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Crit (2 Hits)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Medusa's Spear and Shrinekeeper's Goadstaves",
+            "id": "ee14-4c5e-a844-fd86",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Reflected Agony",
+            "id": "36fb-786a-0b2d-ec82",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "5", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {"name": "Declare", "$text": "Make a casting roll of 2D6.", "typeId": "2cec-272a-3f3b-8090"},
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, enemy units and enemy MANIFESTATIONS cannot be set up within 12\" of this unit.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Wracking Gaze",
+            "id": "838e-3b9d-a774-130d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a visible enemy unit within 15\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is equal to or less than that enemy unit's Health characteristic, for the rest of the phase, you can re-roll failed hit rolls for attacks made by this unit that target that enemy unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3441-302e-7083-c6ef",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Bloodwrack Shrine: 120 × 92mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000004296DAUGHTERS OF KHAINE%\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Krethusa the Croneseer",
+        "id": "7a01-1877-0ece-1d9f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "349b-bda9-946e-7757", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "cd7c-89f0-76d9-0e11", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "2147-3e2c-d15a-c4ea", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "ea72-ac6a-75e9-ca74", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "1b5a-4867-47eb-7272", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "5bec-96a2-77d6-8a76", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "PRIEST (2)", "id": "5058-4347-2ad1-cf22", "hidden": false, "primary": false, "targetId": "2b01-9993-452e-018c"},
+          {"name": "UNIQUE", "id": "00fb-41b6-6575-6b3b", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "3e3e-fc5f-9443-090e", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "constraints": [
+          {
+            "id": "850d-e191-7462-ce36",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 260}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Krethusa the Croneseer",
+            "id": "f33e-d7d2-7ffd-87bb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Staff of Morai-Heg",
+            "id": "0a7d-9c91-e678-9980",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Croneseer",
+            "id": "e201-36bf-9daf-0b24",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Give this unit D3 ritual points.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Blood Ritual",
+            "id": "c4ef-faaf-e815-762c",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE AELF INFANTRY or CAVALRY unit wholly within 12\" of this unit to be the target. Then, make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects to apply until the start of your next turn:\n\nProphecy of Tyranny: Enemy units cannot use commands while they are in combat with the target.\n\nProphecy of Shelter: O",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "Gift of Foresight",
+            "id": "2ddb-7f28-3170-a64f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Your Movement Phase - Movement Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly non-UNIQUE DAUGHTERS OF KHAINE AELF INFANTRY or CAVALRY unit that has been destroyed to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 9\" of a battlefield edge and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7c27-e775-f9e2-3a04",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Krethusa the Croneseer: 60mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shrine of Dark Tribute",
+        "id": "9fdb-c234-2550-e6c4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "d7ab-1424-a517-206a", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "0cc3-7783-8fc9-b00a", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FACTION TERRAIN", "id": "9ef7-6cec-fec0-ce26", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"},
+          {"name": "WARD (6+)", "id": "83d2-155f-eec3-d521", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 20}],
+        "profiles": [
+          {
+            "name": "Shrine of Dark Tribute",
+            "id": "65d1-4ef7-b877-c8b2",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Call to Murder",
+            "id": "90b9-efe1-5862-e8c3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a blessing from the 'Blessings of Khaine' ability that is active. That blessing is no longer active. Then, pick a blessing that is not active. That blessing is now active.\n\nDesigner's Note: When you use this ability, you are not using the 'Blessings of Khaine' ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "In Dark Communion",
+            "id": "5b5a-a727-5adc-f6f8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly DAUGHTERS OF KHAINE WIZARD or PRIEST within 3\" of this terrain feature to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "The target is in dark communion until this terrain feature uses this ability again or until this terrain feature is removed from the battlefield, whichever comes first. While the target is in dark communion, you can re-roll 1 casting roll or 1 chanting roll for the target each turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "aaee-2d9c-802b-aeb8",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Faction Terrain", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Shrine of Dark Tribute: 130mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sisters of Slaughter",
+        "id": "b834-cb65-237c-d3c8",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "9620-cbf2-35a3-6228", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "7340-d16d-a0eb-4b88", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "83bd-2768-0e06-e8ff", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "09fb-93d2-b835-9e34", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "bb9c-2481-40ef-f8fa", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/5)", "id": "5fe9-4532-8171-9035", "hidden": false, "primary": false, "targetId": "95df-b810-a708-e4ba"},
+          {"name": "STANDARD BEARER (1/5)", "id": "6010-8669-d521-915f", "hidden": false, "primary": false, "targetId": "8561-dd68-9421-52d1"},
+          {"name": "WARD (6+)", "id": "846b-70dc-23fd-e60a", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Sisters of Slaughter",
+            "id": "adbe-23bb-7080-0056",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Kruiplash",
+            "id": "c77a-ab57-f66e-99d0",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Dance of Death",
+            "id": "ab20-839f-0b3d-5fcf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from hit rolls and wound rolls for the target's combat attacks for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f357-332f-ba06-893a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Sisters of Slaughter: 25mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "d798-07fe-5b63-b75b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "3bd3-761d-c879-d1fc",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}]
+          }
+        ]
+      },
+      {
+        "name": "Slaughter Queen",
+        "id": "17c8-ff80-8dcb-b2a4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "cc52-d458-0ba7-53a6", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "a096-b37e-dc23-bace", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "f14b-10a4-6e7d-869a", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "6f8f-1089-901d-93ff", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "77dc-f06e-dd43-ea1a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "PRIEST (1)", "id": "4c52-685d-d17d-e35b", "hidden": false, "primary": false, "targetId": "d438-c2d1-2066-ed6d"},
+          {"name": "WARD (6+)", "id": "5671-d9f2-b2a0-09d0", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Slaughter Queen",
+            "id": "1f3c-afc7-a6d8-4f7a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Deathsword and Blade of Khaine",
+            "id": "2c64-8b25-7d0c-5e19",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fanatical Blademaster",
+            "id": "f547-8602-0813-4f22",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, pick a blessing from the 'Blessings of Khaine' ability that is not active. The effect of that blessing applies to the target until the start of your next turn as if it were active. If you have used the 'Blessings of Khaine' ability 3 or more times this battle, you can pick 2 blessings instead of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "210d-89f6-e558-1a3f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Slaughter Queen: 25mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%\nNotes: This HERO can join an eligible regiment as a Coven Matriarch.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Slaughter Queen on Cauldron of Blood",
+        "id": "68a0-087b-efdb-29c1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "d0b1-f809-0ba9-4271", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "36b5-588c-ad40-d2c9", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "ee14-52ad-f142-26ea", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "3d7a-8aa5-3301-8472", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "PRIEST (1)", "id": "a75f-d5f8-4321-afa8", "hidden": false, "primary": false, "targetId": "d438-c2d1-2066-ed6d"},
+          {"name": "WAR MACHINE", "id": "7161-a810-bd2a-6659", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"},
+          {"name": "WARD (6+)", "id": "bcae-dd0a-4d69-5f28", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 300}],
+        "profiles": [
+          {
+            "name": "Slaughter Queen on Cauldron of Blood",
+            "id": "6896-3bad-a59c-0f30",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Shrine Guardians' Blades",
+            "id": "f8f6-029b-551e-ebd4",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "9", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Avatar's Sword",
+            "id": "023f-f385-2cd1-22ea",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Consecrated Revulsion",
+            "id": "853f-b0fd-6bbb-d8ca",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to save rolls for visible friendly DAUGHTERS OF KHAINE INFANTRY units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Icon of Slaughter",
+            "id": "d6ec-9b3d-0991-e1f9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time a friendly DAUGHTERS OF KHAINE unit wholly within 12\" of this unit uses the 'Rally' command, you can make 3 additional rally rolls of D6. In addition, if there are any friendly Hag Queens on Cauldrons of Blood on the battlefield when that command is used, you receive D3 additional rally points.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Exalted", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0697-4366-3c90-dab2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Slaughter Queen on Cauldron of Blood: 120 × 92mm\nRegiment Options: 0-1 %000011552Coven Matriarch%, Any %000011508AELF%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Shadeborn",
+        "id": "2e70-d141-89a1-abae",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "db8e-d48d-58e1-023d", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "7360-d8bb-de81-f4eb", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "a4c5-de1c-1710-d8d6", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "df70-73e9-d001-149e", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "4fc3-d1ac-a8ee-c2a5", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "6ce3-4d73-98e2-2ccc", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "e2e9-297b-e12f-dbb2", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "LEGENDS", "id": "6a96-f8fe-7dbc-0d21", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "00db-0c5a-1e07-52ab",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "The Shadeborn",
+            "id": "2e28-9f51-1bb8-4962",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Cursed Missiles",
+            "id": "d3f7-93fa-fc6f-964b",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Shadowstalker Blades",
+            "id": "4d3d-9c6c-6fd4-a2a5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Shadow Leap",
+            "id": "6080-5d72-60a4-b74f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Remove this unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Mask of Shadowed Mirrors",
+            "id": "3d15-55a3-80bf-3764",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target cannot use commands for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2fbd-61e2-0778-035d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 4\nBase Size: Slythael Shadestalker: 40mm; Drusylla Vyserax, Sylarc Greyblood and Valyssa Umbrael: 28.5mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Shadow Queen",
+        "id": "2d52-de1f-b2be-a956",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DAUGHTERS OF KHAINE", "id": "d812-14f2-6b33-8820", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "0860-3e9f-8414-2db4", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FLY", "id": "c5a8-1ff3-70d2-7b22", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "70ba-eda3-bb2f-0c6d", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "ba17-493d-5d02-6ff8", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "eaaf-8d4b-70d4-6145", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "ad59-43ec-2835-5c7e", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "constraints": [
+          {
+            "id": "cb6a-4bdf-799c-0226",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Shadow Queen",
+            "id": "c8d9-5a75-b9de-0b6d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "10", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heartrender",
+            "id": "fac2-bc1e-1152-04ce",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Envenomed Tail",
+            "id": "d068-6e9d-d410-0b8a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "6", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "4852-58b9-175b-d428",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Heartrender is 5.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Two Bodies, One Soul",
+            "id": "92e8-b6ba-69cb-0e97",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "This unit can use this ability even if it has been destroyed. If you have used the Blessings of Khaine ability 3 or more times this battle, pick a friendly Morathi-Khaine or Shadow Queen that has been destroyed to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit identical to the target within 3\" of a friendly Morathi-Khaine or Shadow Queen.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Coils of the Shadow Queen",
+            "id": "1857-2fdf-9176-9ecd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If any enemy units are constricted, they are no longer constricted. Pick an enemy HERO or MONSTER in combat with this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, until the start of your next turn, the target is constricted while it is in combat with this unit.\n\nThis unit's combat attacks that target a constricted enemy unit score critical hits on unmodified hit rolls of 5+.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Crown of Serpents",
+            "id": "94e9-32e8-8974-3f60",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 5 dice. Add 2 to each roll if the target is constricted. For each 5+, pick 1 of the following effects. You cannot pick the same effect more than once per turn.\nSubtract 1 from hit rolls for the target's combat attacks for the rest of the turn.\nSubtract 1 from wound rolls for the target's combat attacks for the rest of the turn.\nRandom characteristic rolls for the Damage characteristic of the target's melee weapons are treated as unmodified rolls of 1 for the rest of the turn.\nInflict D3 mortal damage on the target.\nThe target cannot be healed or have slain models returned to it for the",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8c06-cdbb-7c5a-779a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: The Shadow Queen: 100mm\nRegiment Options: None\nNotes: This unit can only be taken in Morathi‐Khaine's regiment.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Witch Aelves",
+        "id": "178e-2dea-0c30-053a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "AELF", "id": "70b0-d434-9de6-91d4", "hidden": false, "primary": false, "targetId": "6952-e3d7-f512-7b1a"},
+          {"name": "DAUGHTERS OF KHAINE", "id": "28e8-61a0-896c-0de0", "hidden": false, "primary": false, "targetId": "971c-0b38-1965-92ea"},
+          {"name": "ORDER", "id": "a53c-ba2b-6661-028c", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "CHAMPION", "id": "2d0b-3715-fb7e-fd68", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "40dc-a4e0-f645-b8cc", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/5)", "id": "b7fc-4340-2bcf-e694", "hidden": false, "primary": false, "targetId": "95df-b810-a708-e4ba"},
+          {"name": "STANDARD BEARER (1/5)", "id": "ae82-33cb-cd5c-ebba", "hidden": false, "primary": false, "targetId": "8561-dd68-9421-52d1"},
+          {"name": "WARD (6+)", "id": "abeb-7ed8-6dd1-101f", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Witch Aelves",
+            "id": "d9bb-af68-c41e-1e59",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sciansá",
+            "id": "2930-3258-c572-fda5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Frenzied Fervour",
+            "id": "91ea-b739-c2af-692e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to the Rend characteristic of this unit's melee weapons if it charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5b18-1397-a095-9df2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Witch Aelves: 25mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "f0f4-660c-e4a5-308e",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "09c9-44aa-bae4-e8cd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}]
+          }
+        ]
       }
-    ],
-    "sharedSelectionEntries": []
+    ]
   }
 }

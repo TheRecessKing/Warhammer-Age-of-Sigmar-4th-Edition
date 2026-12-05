@@ -3,102 +3,895 @@
     "name": "Khazalite Holds - Throngankor Alliance",
     "id": "1c74-f02d-3e4c-bd1b",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "bdaa-edea-362d-bdd4", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "6c96-665f-6034-18e2", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Khazalite Holds - Library", "id": "964e-1490-85ae-4535", "importRootEntries": false, "targetId": "4ea6-3951-b0b7-ec8d", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "bdaa-edea-362d-bdd4",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Throngankor Alliance",
+        "id": "8cce-2a24-29de-f3f4",
+        "hidden": false,
+        "import": true,
+        "targetId": "99b8-96f9-4380-4076",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a8a4-9626-b964-bf44", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "6c96-665f-6034-18e2",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Throngankor Alliance Spell Lore",
+        "id": "40a4-b3d8-49e7-b2fd",
+        "hidden": false,
+        "import": true,
+        "targetId": "a2cc-82d8-ca0c-a254",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "22bc-6dbd-17f7-85da", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "964e-1490-85ae-4535",
-        "name": "Khazalite Holds - Library",
-        "targetId": "4ea6-3951-b0b7-ec8d",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Throngankor Alliance Prayer Lore",
+        "id": "0d09-de74-b9c0-6f6d",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e04-fd7c-91b5-49ce",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "a863-4c5b-8ab7-be0f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Auric Flamekeeper",
+        "id": "7b9a-5c5d-28d3-5cf4",
+        "hidden": false,
+        "import": true,
+        "targetId": "1b77-9b11-8cb2-6387",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3737-3d61-348e-1f55", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6112-63e2-751a-bc4d", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a166-a000-f36a-ea3d", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Hearthguard",
+        "id": "c271-14c6-4aca-195b",
+        "hidden": false,
+        "import": true,
+        "targetId": "fd0f-d067-f420-8d51",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f4c8-4fd6-bf87-e2b4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Auric Runefather",
+        "id": "033d-2d6d-8b95-7f92",
+        "hidden": false,
+        "import": true,
+        "targetId": "00ed-9b5c-dfbe-d996",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1f0d-cb8f-4341-ad42", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "66f7-f2bb-7da2-cea0", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5288-2fc0-250f-dfaa", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runefather on Magmadroth",
+        "id": "4690-5d6f-f0fe-59b7",
+        "hidden": false,
+        "import": true,
+        "targetId": "bbf8-159a-edd4-1a99",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6953-a5b7-3d27-8a0c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6a99-f122-56f7-6c43", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "85a4-47c8-dc03-e58d", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runemaster",
+        "id": "dba4-b9f3-fb21-3e0f",
+        "hidden": false,
+        "import": true,
+        "targetId": "1d23-86c1-4c64-1389",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c356-9d39-2e9d-0459", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "77a3-46ad-37c9-81c9", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1fd8-2911-d2ab-f1f5", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runesmiter",
+        "id": "d818-8dd7-ce4f-97f7",
+        "hidden": false,
+        "import": true,
+        "targetId": "d573-f675-cb0f-3e7b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c48e-01eb-f0da-f1f4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3a34-ffe7-5f98-dc16", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ddaf-52fb-c7e6-713b", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runesmiter on Magmadroth",
+        "id": "43df-4c26-7b55-cbf2",
+        "hidden": false,
+        "import": true,
+        "targetId": "82f8-6dc8-a8cd-ce11",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9345-306c-3305-2173", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7544-8635-58b0-d9c4", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f542-1725-dd95-54ae", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runeson",
+        "id": "d196-8e75-b07d-924b",
+        "hidden": false,
+        "import": true,
+        "targetId": "41a3-084d-6465-6d74",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "62f8-0934-de17-86be", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e05e-6395-e697-51f7", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2901-a8dc-05c8-f971", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Auric Runeson on Magmadroth",
+        "id": "57bd-2d92-ff6e-2765",
+        "hidden": false,
+        "import": true,
+        "targetId": "541a-baec-4967-a3e1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3efa-7d8d-3a68-6cd8", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6c61-3403-b862-0491", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4ef6-ace1-c2c0-9f4f", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Battlesmith",
+        "id": "1221-e416-af8e-4b88",
+        "hidden": false,
+        "import": true,
+        "targetId": "a46d-b86c-453a-44b9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4a06-38ef-f2eb-ad3d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "700c-c4c1-eb33-644d", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "26f5-3cb7-3863-4a9f", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Clangunners with Thrundok Rifles",
+        "id": "6e96-14a0-c6e2-8a44",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d32-22a2-8a68-5bee",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "19ef-313a-c74e-0f86", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Clangunners with Thrundrin Shotcannons",
+        "id": "eb2d-f758-ba7a-e574",
+        "hidden": false,
+        "import": true,
+        "targetId": "522a-f45f-436c-34ac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ec80-6c43-42c7-f61b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Clanshields",
+        "id": "c1fe-9b46-78ac-90b9",
+        "hidden": false,
+        "import": true,
+        "targetId": "490e-decc-8e3c-af9e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "628d-c2f7-58c0-37bc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Doomseeker",
+        "id": "9a20-5dc3-9224-ea85",
+        "hidden": false,
+        "import": true,
+        "targetId": "d433-155f-4db2-6401",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c3c4-2657-96c8-6dc9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "90e7-3f69-77d7-6397", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "10c0-2b57-1b09-1595", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Gholems of Gazul",
+        "id": "68e7-d363-3d3f-9cfe",
+        "hidden": false,
+        "import": true,
+        "targetId": "0f29-0312-09ad-689f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a296-3c04-cf73-3502", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gholems of Valaya",
+        "id": "31dd-9645-0e88-4f9d",
+        "hidden": false,
+        "import": true,
+        "targetId": "853e-93dc-93f4-0067",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f617-3597-8760-4939", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gotrek Gurnisson",
+        "id": "94ed-fc82-57a5-7651",
+        "hidden": false,
+        "import": true,
+        "targetId": "938c-4e63-d8e7-3fc6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "956e-6758-a30c-9d2d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Grimhold Exile",
+        "id": "c534-963f-7082-9894",
+        "hidden": false,
+        "import": true,
+        "targetId": "4cf8-6d8d-138f-c745",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e040-10cd-02a9-9a91", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5765-f3a3-205a-bb0a", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b698-1bd7-808d-1d81", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Grimwrath Berzerker",
+        "id": "1e5b-403e-35cc-64c0",
+        "hidden": false,
+        "import": true,
+        "targetId": "d277-1742-e873-97f3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fd5c-7d18-77e5-4d96", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c767-e40e-f7e1-cae0", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "04d3-33ab-63c5-2329", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hearthguard Berzerkers",
+        "id": "1723-6f13-6dee-286a",
+        "hidden": false,
+        "import": true,
+        "targetId": "e471-bdf2-db42-17ea",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a899-6094-6e02-285e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "High Kyng Valankrom",
+        "id": "4ac5-78ab-8d63-250f",
+        "hidden": false,
+        "import": true,
+        "targetId": "e15b-c3f7-b6f4-95e0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5291-cc15-5254-4521", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Hjulda Drakkblud",
+        "id": "0a82-9da5-4d1e-59fa",
+        "hidden": false,
+        "import": true,
+        "targetId": "9dfd-96b9-2619-8c4b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5edf-530f-823b-ecd3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Magmic Battleforge",
+        "id": "d459-1398-4620-b4b2",
+        "hidden": false,
+        "import": true,
+        "targetId": "af12-6beb-ceb9-f3d9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "ecc6-244d-17d2-2e30", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Molten Infernoth",
+        "id": "5d1f-6a71-497b-d9b7",
+        "hidden": false,
+        "import": true,
+        "targetId": "81dd-0524-fd7b-eef3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a837-eec7-c05d-4b23", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Oathkeeper Cannon",
+        "id": "e843-c47c-cc00-b28b",
+        "hidden": false,
+        "import": true,
+        "targetId": "773d-8df6-f631-9649",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "35eb-9fc8-e1ed-bc1b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ormyr and Ashtongue",
+        "id": "3742-5c00-2e6e-bc7d",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ec2-c333-37f8-bcf2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8cfd-927a-8f00-aa8c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Runewright",
+        "id": "6697-0e1f-5f45-21f4",
+        "hidden": false,
+        "import": true,
+        "targetId": "8bcb-d059-16e4-59ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2604-17c1-9a96-c318", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "62e4-ad35-d608-ff45", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8e3c-b653-0a7d-b676", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Runic Fyrewall",
+        "id": "9560-5bb3-510e-8b0c",
+        "hidden": false,
+        "import": true,
+        "targetId": "e2f2-c3eb-7ec0-1d40",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "b26c-8366-0d2a-7481", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Scourge of Aqshy Auric Runeson on Magmadroth",
+        "id": "7b5f-b849-ffc3-cbcf",
+        "hidden": false,
+        "import": true,
+        "targetId": "7188-36bd-206f-bc04",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "62fb-20d8-58af-aa04", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a24d-d078-ad77-03f9", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c34e-49de-3e5d-f6d9", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Vulkyn Flameseekers",
+        "id": "18f7-c271-9ebd-4239",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e5f-32c5-f2a5-c285",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b547-2739-e36d-8ca1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+        "id": "2279-2285-a887-aebe",
+        "hidden": false,
+        "import": true,
+        "targetId": "f770-9bee-2fde-7679",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e826-b9d9-2807-abad", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3150-1aab-ef7d-217a", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "d2c4-2c72-4c8c-5664", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Stonebreaker Mortar",
+        "id": "a006-8176-e4b6-ab6e",
+        "hidden": false,
+        "import": true,
+        "targetId": "0726-6da5-bbb6-e849",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0e88-928f-fd39-968a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thrynn",
+        "id": "3236-6cbb-05af-bfd2",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e12-478c-3437-55d5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2b9e-fe9e-eeaf-c313", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "68bd-da55-f937-f107", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b77b-6d0c-4aaf-e13d", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Thrynn On War Throne",
+        "id": "1e8f-1a23-031d-ad92",
+        "hidden": false,
+        "import": true,
+        "targetId": "e10d-7f26-3240-8401",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a573-9dbf-49b9-6813", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "44fd-4518-d52e-a394", "hidden": false, "import": true, "targetId": "7e0b-98d4-d3ac-6a81", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5aa5-623b-b712-0179", "hidden": false, "import": true, "targetId": "e5aa-f0c4-e1f3-e359", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Valayan Guardians with Rune Axe and Shields",
+        "id": "5d1d-b357-8de5-bcb3",
+        "hidden": false,
+        "import": true,
+        "targetId": "bfc7-cdab-a598-1545",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "42a1-191a-42ce-2b46", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Valayan Guardians with Runic Halberds",
+        "id": "1ff0-cc74-334c-bd0e",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffcd-f512-f800-b57b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1bdd-b1f1-cebd-28d7", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vulkite Berzerkers with Bladed Slingshields",
+        "id": "d5ac-7889-5add-26a0",
+        "hidden": false,
+        "import": true,
+        "targetId": "4ecb-9eef-6a7c-56ee",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "203d-7476-750a-856a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vulkite Berzerkers with Fyresteel Weapons",
+        "id": "ddb1-2db7-bf29-dfa9",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba73-ee11-e9b9-4fe3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0183-a5d6-0193-104a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vulkyn Flameseekers",
+        "id": "5810-2eb4-375e-35ba",
+        "hidden": false,
+        "import": true,
+        "targetId": "030c-86aa-d664-8530",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fcb4-9334-4b73-1302", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Zharrgron Flame-spitter",
+        "id": "2c46-8e84-6e8d-eaf1",
+        "hidden": false,
+        "import": true,
+        "targetId": "7710-ed1b-c25a-76fd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "12bb-5363-54f3-b9f4", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "585d-1a3c-f64f-cf60",
-        "name": "Battle Traits: Khazalite Holds - Throngankor Alliance",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Throngankor Alliance",
+        "id": "99b8-96f9-4380-4076",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "fdb9-b290-5128-c607",
-            "type": "min",
-            "value": 1,
+            "id": "7b8d-d173-8e03-d45c",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "0f4f-2e45-01f1-a982",
-            "type": "max",
-            "value": 1,
+            "id": "68df-bf8f-cf88-d3cf",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "c4fa-566c-f5b7-9e3b",
-            "name": "Khazalite Holds - Throngankor Alliance Battle Traits",
+            "name": "STONE AND SKY",
+            "id": "9100-ff65-a7d6-b0da",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "Pick a friendly non-HERO KHAZALITE HOLDS INFANTRY unit and a friendly non-HERO KHARADRON OVERLORDS INFANTRY unit that are within ½\" of each other to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Khazalite Holds - Throngankor Alliance."
-              }
+                "$text": "For the rest of the battle round, while the targets are within ½\" of each other:\nThe targets have the STONE AND SKY keyword.\nSubtract 1 from wo",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "TRANSPORT DUARDIN",
+            "id": "ceee-ba61-df78-ab0e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: You declared a MOVE ability for a friendly Skyvessel in your movement phase - Movement Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {
+                "name": "Declare",
+                "$text": "Pick a number of THRONGANKOR ALLIANCE INFANTRY units up to that SKYVESSEL'S Transport Capacity (see its warscroll) that are wholly within 6\" of it, visible to it and not in combat to be the targets. Units that have been transported this turn cannot be targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Remove the targets from the battlefield. After the SKYVESSEL ends its move, you must set up each target unit on the battlefield, wholly within 6\" of that SKY",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "DUARDIN PRIDE",
+            "id": "3362-49f6-f89f-190a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 10 to the control scores of friendly THRONGANKOR ALLIANCE units while they are wholly within 12\" of and visible to any friendly STONE AND SKY units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE VICE",
+            "id": "b9cf-d6e6-879b-b0ec",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly non-STONE AND SKY KHAZALITE HOLDS unit and a friendly non-STONE AND SKY KHARADRON OVERLORDS unit that are in combat with the same enemy unit to be the friendly targets. Then, pick an enemy unit in combat with both friendly targets to be the enemy target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, the friendly targets' melee weapons have Crit (Mortal) for combat attacks that target the enemy target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "HAMMER AND ANVIL",
+            "id": "74ce-d2a6-ece1-f662",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Declare: Pick a friendly non-STONE AND SKY THRONGANKOR ALLIANCE unit that is in combat to be the anvil. Then, pick an enemy unit in combat with the anvil to be the workpiece. Finally, pick a friendly THRONGANKOR ALLIANCE unit that is not in combat and does not have the same faction keyword (i.e. KHAZALITE HOLDS or <span class=\"tooltip00545\" data-tooltip-content=\"#",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ALLIED GRUDGEMENT",
+            "id": "334e-7cfe-a09f-66b1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Battle Round (Army), Reaction: Opponent declared a %000019764command% for a unit within 12\" of and %000010532visible% to a %000026463STONE AND SKY% unit in your army - Start of Turn",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Pick a friendly THRONGANKOR ALLIANCE unit and give it 1 grudge mark.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "a852-e52b-a01a-1294",
-        "name": "Battle Traits: Khazalite Holds - Throngankor Alliance",
+        "name": "Heroic Traits",
+        "id": "7e0b-98d4-d3ac-6a81",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "585d-1a3c-f64f-cf60",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "f34b-7ab4-71ce-6ee3",
-            "name": "Configuration",
+            "id": "fd9f-8ea2-f511-67e3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "f144-a493-c283-8cb6",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "STRONGER WHEN ALLOYED",
+            "id": "4175-cd87-0e33-cbbc",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "STRONGER WHEN ALLOYED",
+                "id": "2662-dcca-3864-cabf",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If this unit is a KHAZALITE HOLDS unit, add 2 to the Attacks characteristic of its melee weapons while it is within 3\" of any visible friendly KHARADRON OVERLORDS units.\n\nIf this unit is a KHARADRON OVERLORDS unit, add 2 to the Attacks characteristic of its melee weapons while it is within 3\" of any visible friendly KHAZALITE HOLDS units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "e5aa-f0c4-e1f3-e359",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "8369-6c90-03ea-6017",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "5d89-98a5-34e6-578c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "THRONGANKOR FLARE",
+            "id": "4ad7-3c46-3ee7-8b2e",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THRONGANKOR FLARE",
+                "id": "f8ee-fa7e-cf55-5cb4",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly non-UNIQUE THRONGANKOR ALLIANCE INFANTRY unit that has been destroyed to be the target.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of this unit and more than 3\" from all enemy units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Throngankor Alliance Spell Lore",
+        "id": "a2cc-82d8-ca0c-a254",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "7ae3-47b5-40df-3f2e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1300-e452-cc18-d6fc",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Throngankor Alliance Spell Lore (Throngankor Alliance)",
+            "id": "6414-08a6-dbfb-51be",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "RUNE OF SPIRIT",
+                "id": "0165-e024-0484-de9d",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly THRONGANKOR ALLIANCE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, while there is another visible friendly KHAZALITE HOLDS unit and a visible friendly KHARADRON OVERLORDS unit wholly within 12\" of the caster, add 2\" to the Move characteristic of friendly <span class=",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "RUNE OF DEFENCE",
+                "id": "f53e-cf69-c840-709d",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly THRONGANKOR ALLIANCE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, while there is another visible friendly KHAZALITE HOLDS unit and a visible friendly KHARADRON OVERLORDS unit wholly within 12\" of the caster, subtract 1 from hit rolls for attacks that",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Throngankor Alliance Prayer Lore",
+        "id": "5e04-fd7c-91b5-49ce",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "715b-4111-2cae-faed",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "6c28-6cb0-ec14-1ce4",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Throngankor Alliance Prayer Lore (Throngankor Alliance)",
+            "id": "8a0f-1438-a54e-4fde",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "REDECLARATION OF ALLIANCE",
+                "id": "f485-40bd-5f85-0dee",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly THRONGANKOR ALLIANCE PRIEST to chant this prayer, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, subtract 1 from the Attacks characteristic of weapons used by visible enemy units while they are within 9\" of this unit, in combat with any friendly KHAZALITE HOLDS units and in combat with any friendly <span class=\"tooltip00545\" data-tooltip-content=\"#tooltip_content00545\" data-tooltip-anchor=\"#tooltip_conten",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
           }
         ]
       }

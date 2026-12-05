@@ -3,34 +3,3086 @@
     "name": "Ironjawz - Library",
     "id": "7a76-10ff-b3b2-1dfb",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "4621-a6ba-e9be-6b01",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "47d1-54b0-b66b-62f0",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "a6d9-6ef9-38dc-83ce",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
+      {"name": "Rules", "id": "4621-a6ba-e9be-6b01", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "47d1-54b0-b66b-62f0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "a6d9-6ef9-38dc-83ce", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"}
     ],
-    "sharedSelectionEntries": []
+    "sharedSelectionEntries": [
+      {
+        "name": "Ardboy Big Boss",
+        "id": "312b-ffd5-c647-a5df",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "35f4-6f8f-b114-c111", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "e541-f738-d58e-dd5b", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "d92d-c5ea-42b4-62f9", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "1997-4a79-3e59-4658", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Ardboy Big Boss",
+            "id": "bf28-7f0d-32a8-33e6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-hacka and Choppa",
+            "id": "f76b-f21c-e8f1-d616",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Iron-fisted Commander",
+            "id": "02cd-b8e5-45bb-ba83",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If a friendly Ardboyz unit wholly within 12\" of this unit uses the 'Rally' command, you can make 3 additional rally rolls of D6.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Get Bashin'!",
+            "id": "1e06-0ef7-1300-d9ea",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to shield bash rolls for friendly Ardboyz units while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cbfe-e1e0-c515-7c21",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Ardboy Big Boss: 40mm\nRegiment Options: Any %000014975Infantry%\nNotes: This HERO can join an eligible regiment as a Headstompa.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ardboyz",
+        "id": "9596-e29f-efc4-eef5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "d23e-4cdc-0d21-d3ef", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "ff93-1dd1-767d-b908", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CHAMPION", "id": "2a72-2209-ecf4-cba3", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "0fb1-7eb8-1355-9722", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "STANDARD BEARER (1/10)", "id": "f0f7-d04d-c035-a742", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Ardboyz",
+            "id": "f314-af9b-0903-546b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Choppa or Stikka",
+            "id": "9cd7-2cbe-db1f-2f31",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-charge (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Shield Bash",
+            "id": "d77d-5dd9-fad8-1521",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit within 1\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Make a shield bash roll of D6 for each model in this unit that is within 3\" of the target. For each 6+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "67fd-6126-1d6b-4e6f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Ardboyz: 32mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "0d25-816b-67b6-733b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "ccca-bd90-a67d-b3b0",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}]
+          }
+        ]
+      },
+      {
+        "name": "Bossrokk Tower",
+        "id": "fa08-b61f-8911-3484",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "93b4-2f33-efa6-dc45", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "989f-a9fb-b76a-897c", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "FACTION TERRAIN", "id": "b273-59bc-2b1f-7c70", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Bossrokk Tower",
+            "id": "b648-c11f-3d03-e3ff",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "0", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Man Da Tower!",
+            "id": "20d7-ca6f-c12f-00ca",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this terrain feature has a Shouty Boss:\nThe Shouty Boss cannot use MOVE abilities.\nInstead of measuring range or visibility to and from the Shouty Boss, measure to and from this terrain feature instead.\nAll attacks that would target the Shouty Boss target this terrain feature instead.\nIf this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3\" of this terrain feature and not in combat.That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Up We Go!",
+            "id": "9cd2-426d-2c1b-ea80",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this terrain feature does not have a Shouty Boss, pick a friendly IRONJAWZ INFANTRY HERO that is not in combat and is within 3\" of it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Place the target on this terrain feature. The target is now a Shouty Boss (see 'Man da Tower!').", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "I'm Off!",
+            "id": "12fc-e05f-c8d0-d43e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this terrain feature has a Shouty Boss that was not placed on it this turn, set up the Shouty Boss on the battlefield wholly within 6\" of this terrain feature and not in combat. That unit is no longer a Shouty Boss.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Aggressively Bossy",
+            "id": "6ce9-9667-3b87-b12c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a visible enemy unit within 18\" of this terrain feature to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. Add 1 to the roll if this terrain feature has a Shouty Boss. On a 4+, pick 1 of the following effects to apply to the target until the start of your next turn:\n\nDat's Ours, Ya Git!: Subtract 3 from the target's control score.\n\nZog Off Wiv Ya Magic!: Subtract 1 from casting rolls and/or chanting rolls for the target.\n\nOi! Hold It!: Subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6437-28c6-3151-a13f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Faction Terrain", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Bossrokk Tower: 100mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brute Ragerz",
+        "id": "e551-f9cd-9b7e-5505",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "f50a-7b7b-8a40-fbf7", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "c2b8-7695-5b8b-0736", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "c120-5064-dd9b-d903", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "INFANTRY", "id": "5f5a-5b86-8f16-7716", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Brute Ragerz",
+            "id": "cc6b-1450-bfa8-3026",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Rager Weapons",
+            "id": "9f57-2c4b-36bd-d0e1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Unleashed Rage",
+            "id": "5fcb-2c84-d003-3910",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has STRIKE-FIRST if it charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Berserkers",
+            "id": "a25b-7530-8769-569a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit can use a RUN ability and still use CHARGE abilities later in the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2b0e-d35c-8216-4466",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Brute Ragerz: 40mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "9aa9-ea99-3873-0f06",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "7cab-0e2e-2074-51ef",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}]
+          }
+        ]
+      },
+      {
+        "name": "Brutes",
+        "id": "ee7b-3949-e910-5fe3",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "01ef-353e-445a-a324", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "08b5-6a7b-c98b-5cd9", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "a7cc-1253-7190-b6cc", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CHAMPION", "id": "a14f-8707-c00d-8557", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "8f02-21ab-bd11-ef56", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Brutes",
+            "id": "b50b-e0f8-9ae9-5076",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Brute Weapons",
+            "id": "028e-dc77-d8af-7583",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gore-choppa",
+            "id": "c5b0-2ab1-3fe1-d880",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "You Messin'?",
+            "id": "e0bb-cf6c-b5c5-9e5b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Enemy units with a Health characteristic of 1 or 2 cannot contest objectives while they are in combat with this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a6f0-99c7-1682-3c13",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Brutes: 40mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "395d-f7a2-1d58-2e86",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "e301-ba6c-94d5-482d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}]
+          }
+        ]
+      },
+      {
+        "name": "Dakkbad Grotkicker",
+        "id": "3bb0-ab8e-d4b4-a6cd",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "affd-a820-281d-cbf9", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "c954-9a2b-44aa-05b8", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "FLY", "id": "f226-daec-9f53-e735", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "844f-7792-721e-a0b2", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "IRONSUNZ", "id": "c941-5007-c1f0-4221", "hidden": false, "primary": false, "targetId": "5964-012b-1d27-d6c0"},
+          {"name": "MONSTER", "id": "f674-98d8-4040-5801", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "00c2-0b87-28eb-cb65", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARMASTER", "id": "1ed4-3349-cabc-5bc0", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "9914-b25e-566f-0adc",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 400}],
+        "profiles": [
+          {
+            "name": "Dakkbad Grotkicker",
+            "id": "5c10-1f7e-c453-72f5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "18", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bossbiter's Roar",
+            "id": "940c-b4f1-f310-7892",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Companion", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Overboss-choppa",
+            "id": "2e0b-032c-e57e-db51",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Bossbiter's Fists and Tail",
+            "id": "1060-b10c-16a0-66ea",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Wun of Da Boyz",
+            "id": "c3fe-c819-0e4a-d354",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly Brutes, Brute Ragerz or Weirdbrute Wrekkaz unit within this unit's combat range to be the cronies.\n\nEffect: While the cronies are within this unit's combat range,\nThis unit has WARD (5+).\nAdd 1 to hit rolls for the cronies' attacks.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "af05-3ccc-bdda-f679",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Bossbiter's Fists and Tail is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grotkicker",
+            "id": "129c-1296-b1f9-88e5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 6 dice. For each roll that is higher than the target's Health characteristic, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Show'em Who's Da Overboss",
+            "id": "eace-9658-5904-0ec3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy HERO or MONSTER in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, this unit has STRIKE-FIRST for the rest of the turn, but it can only pick that enemy unit to be the target of its combat attacks this turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0f36-a9a7-0889-f463",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Dakkbad Grotkicker: 160mm\nRegiment Options: Any %000018955IRONSUNZ%\nNotes: Legends Warscroll\nThis unit can only be included in an Ironsunz Army of Renown.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Foot of Gork",
+        "id": "05c6-e0a3-b7e8-ce80",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "281f-9ea9-e8fc-543e", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "5392-74a4-4522-64e3", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "5ae5-3750-692f-6248", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "b580-f843-6e4e-5f85", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "b6e8-4eaf-2232-03ba", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "a670-6de9-5f86-40f8", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Foot of Gork",
+            "id": "0acc-f90e-dd75-fb67",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Multiple Parts",
+            "id": "8634-078b-f54f-1ede",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When a number of damage points equal to this MANIFESTATION's Health characteristic are allocated to it, this MANIFESTATION is destroyed and all its parts are removed from play.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Wandering Destruction",
+            "id": "caa5-958d-5e7d-e645",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a part of this MANIFESTATION to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Remove the target from the battlefield and set it up again on the battlefield wholly within 9\" of the other part of this MANIFESTATION.\n\nThen, roll a D3 for each enemy unit within 3\" of the target. On a 2+:\nInflict an amount of mortal damage on that unit equal to the roll.\nThat unit has the STOMPED keyword until the start of your next turn.\nSubtract 1 from the number of dice rolled when making charge rolls for STOMPED units, to a minimum of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "63c6-e960-fbac-e86f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "Unit Size: 2", "typeId": "6966-e542-1f6d-1e32"}]
+          }
+        ]
+      },
+      {
+        "name": "Gordrakk, the Fist of Gork",
+        "id": "6cdf-1096-11f2-6e1f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "a658-1f4f-9c97-a121", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "7122-0f24-d20c-4314", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "MAW-KRUSHA", "id": "bd60-7e5e-d16e-8594", "hidden": false, "primary": false, "targetId": "1168-9f86-c6d1-28c6"},
+          {"name": "FLY", "id": "5b31-020b-8844-bad1", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "4c0a-9cf7-edb0-899b", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "e68d-7a2f-d96b-5737", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "23a9-5985-2e35-a7d1", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARMASTER", "id": "df8f-913a-9ade-6c15", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "a7d1-446c-3975-707e",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 320}],
+        "profiles": [
+          {
+            "name": "Gordrakk, the Fist of Gork",
+            "id": "47c4-ffd2-3d82-4ac5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "20", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bigteef's Roar",
+            "id": "60ce-690c-6683-22ee",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Companion", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Bigteef's Fists and Tail",
+            "id": "d21b-836c-37d3-1f7b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Smasha and Kunnin'",
+            "id": "eca8-f06a-c069-8e22",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "46e4-497b-3d88-1fc6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Bigteef's Fists and Tail is 6.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Strength From Victory",
+            "id": "1e98-38f7-20ab-995f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any damage points were allocated to an enemy unit by this unit's combat attacks this turn and that enemy unit has been destroyed, give this unit a Waaagh! token, to a maximum of 3.\n\nUntil the end of the next turn, add 1 to the Attacks characteristic of this unit's weapons for each Waaagh! token it has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Voice of Gork",
+            "id": "f09a-92f6-f88c-0595",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Once Per Battle, Reaction: You declared a WAAAGH! ability - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, add 1 to hit rolls for combat attacks made by friendly IRONJAWZ units while they are wholly within 18\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Monster Grapple",
+            "id": "44cb-ba8a-1fcb-5ad3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy MONSTER in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, pick 1 of the target's weapons. You must pick a Companion weapon if it has any. Halve the Attacks characteristic of that weapon (rounding up) for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "aa96-de75-a3ef-06a4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Gordrakk, the Fist of Gork: 160mm\nRegiment Options: 0-1 %000011660Headstompa%, 0-1 %000013869Tusk Wrangler%, Any %000001744Ironjawz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gore-gruntas",
+        "id": "71f2-c4e5-1de0-9e45",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "4b53-4426-b1ae-a219", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "069a-1c3e-e4c8-7793", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CAVALRY", "id": "6984-aa67-2956-b059", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "064d-c4ec-07ac-06fa", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Gore-gruntas",
+            "id": "0756-9911-c117-2dc6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "9\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Choppa or Hacka",
+            "id": "f158-ae63-6697-461e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Grunta's Tusks",
+            "id": "cda3-ed7b-54f6-8794",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gore-grunta Charge",
+            "id": "2dca-0fa3-9daf-3bfc",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Add 1 to the mortal damage inflicted (if any) if the target is CAVALRY.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c65d-ac9d-cbdc-7ffd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Gore-gruntas: 90 × 52mm\nRegiment Options: Cavalry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "8124-cfcd-2cd6-6979",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "f29b-ce8b-258b-2719",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}]
+          }
+        ]
+      },
+      {
+        "name": "Gork-Roara",
+        "id": "4508-103f-950c-cc2d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "2c46-2c4c-d98e-b5da", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "8565-a288-0aac-70a5", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "ead1-0e6f-ae5d-7389", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "d2df-4d17-ce7c-7920", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "11db-7b6c-ed40-da4f", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "5bdb-1812-c4c9-56e2", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Gork-Roara",
+            "id": "2065-b944-3c4e-606c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Toxic Gas",
+            "id": "39be-37e4-9149-a5b2",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "2+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Bellowing Waaagh!-Cries",
+            "id": "d460-bcf9-248c-9a33",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly IRONJAWZ or KRULEBOYZ WIZARD or PRIEST within 3\" of this MANIFESTATION to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Pick either 1 or 2 to add to casting rolls or chanting rolls for the target until the start of your next turn. Then, roll a number of dice equal to the number picked. For each 1-2, allocate 1 damage point to the target (ward rolls cannot be made for those damage points). For e",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b99f-658b-3cd0-2ccc",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Gork-Roara: 60mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ironskull's Boyz",
+        "id": "06fa-578d-bf67-cf9e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "4eed-fc53-e11c-67d0", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "d11d-9c5f-fb02-0ca9", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CHAMPION", "id": "515a-22d7-f205-e4ad", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "e384-1e25-fca9-87e9", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "40ee-36c8-e096-0617", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "27c9-4dab-edec-d606", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "71e0-7369-702b-b6c3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Ironskull's Boyz",
+            "id": "4fc5-918f-8bda-a32b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Ardboy Weapons",
+            "id": "97b0-1b7d-d4c0-4a7e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-charge (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Dead 'Ard",
+            "id": "e78f-fc57-fb03-f72c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Subtract 1 from wound rolls for attacks that target this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2548-4d39-e126-8c71",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 4\nBase Size: Ironskull's Boyz: 32mm\nNotes: This unit cannot be reinforced.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "a1bc-96f1-d68f-8372",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "b080-e9f4-59f1-1526", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "8dd9-2610-5cfc-bd2e", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "d91d-9c32-4355-fe7d", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "419c-dcb8-b9c1-1b86", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "b6d0-dc5d-a7c2-aa18", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "9d8b-0150-fa1a-858b", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (5+)", "id": "4063-06cf-01e8-1085", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"},
+          {"name": "WARMASTER", "id": "7434-b7bd-dab7-efdb", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "8559-59b3-eaa6-ec4b",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 580}],
+        "profiles": [
+          {
+            "name": "Kragnos, the End of Empires",
+            "id": "53a0-1032-d69e-61f4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "18", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "15", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Tuskbreaker",
+            "id": "d48b-7cfd-6790-7ccb",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hooves of Wrack and Ruin",
+            "id": "c7f1-b1b0-6e53-2f88",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Dread Mace",
+            "id": "c079-bd8a-ac71-fd0c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "3", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "4", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "bf41-79c2-6698-021e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of The Dread Mace is 4 and this unit has a Control characteristic of 10.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Rampaging Destruction",
+            "id": "3278-819f-3a27-9908",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit charged this phase, pick 1 of the following effects:\n\nRoll a dice for each enemy unit within 1\" of this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.\nPick an enemy MONSTER in combat with this unit and roll 2D6. On a 7, this ability has no effect. Otherwise, inflict an amount of mortal damage on that unit equal to the results on the dice used for the 2D6 roll multiplied together. For example, a 2D6 roll of 2 and 6 would inflict 12 mortal damage (2 × 6).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "The End of Empires",
+            "id": "e323-9776-df72-f665",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for friendly DESTRUCTION units while they are wholly within 12\" of this unit, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "The Shield Inviolate",
+            "id": "2fd1-155a-0dfe-d0bc",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: Opponent declared a SPELL ability - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit was picked to be the target of that spell, roll a dice. On a 3+, ignore the effect of that spell on this unit. This unit can use this ability more than once per phase but only once per SPELL ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Avatar of Destruction",
+            "id": "6428-3765-a869-cc39",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit would be automatically destroyed, it is not automatically destroyed. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "76db-bdca-2abc-b81b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Kragnos, the End of Empires: 130mm\nRegiment Options: 0-1 %000011660Headstompa%, 0-1 %000013869Tusk Wrangler%, Any %000001744Ironjawz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maw-grunta Gougers",
+        "id": "453e-ee78-5ca5-c868",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "90fe-343c-49c2-862f", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "603b-ea6e-bf3f-cc67", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "MAW‑GRUNTA", "id": "e17f-b093-dda9-2228", "hidden": false, "primary": false, "targetId": "794f-13b6-4759-3a06"},
+          {"name": "MONSTER", "id": "8a9e-36e2-5411-87fc", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}],
+        "profiles": [
+          {
+            "name": "Maw-grunta Gougers",
+            "id": "c6a8-b43b-1f92-99fd",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Trotters",
+            "id": "56dd-4104-e3fa-e2e9",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Tusks",
+            "id": "dc49-ef3c-624a-3d89",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Choppas",
+            "id": "18da-437f-cbfd-3649",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Unstoppable Momentum",
+            "id": "19e7-02e5-f0fc-8662",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit has charged as a result of using a CHARGE ability, it gains 1 momentum point.\n\nEach time it uses a RUN ability, it gains 2 momentum points. It can have a maximum of 3 momentum points at once.\n\nAdd the number of momentum points this unit has to the Damage characteristic of its Maw-grunta's Tusks. At the end of each battle round, subtract 1 from its momentum points, to a minimum of 0.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Flattened Into The Mud",
+            "id": "7f24-2ae0-94e1-163e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this turn, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice and add the number of momentum points this unit has to the roll. On a 5+, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0029-2778-b026-5e19",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Maw-grunta Gougers: 120 × 92mm\nRegiment Options: Monster", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maw-grunta with Hakkin' Krew",
+        "id": "d9ee-dd85-b459-56e0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "19e6-7b72-a6b4-2e09", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "bc68-5a24-7a10-211a", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "MAW‑GRUNTA", "id": "84e7-9966-4ff6-1f90", "hidden": false, "primary": false, "targetId": "794f-13b6-4759-3a06"},
+          {"name": "MONSTER", "id": "4ce2-4a2a-c5d8-3d8f", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}],
+        "profiles": [
+          {
+            "name": "Maw-grunta with Hakkin' Krew",
+            "id": "add8-90f9-bfb0-121f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Tusks",
+            "id": "fa3e-7b12-0ba7-b782",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Kill-choppas",
+            "id": "2add-9dc8-4875-bdd0",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Choppas",
+            "id": "16a3-5c03-f093-8f87",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Trotters",
+            "id": "748b-e648-1313-0069",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Carve a Path",
+            "id": "f15e-bef9-63cc-7b37",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is in combat, it can move a distance up to its Move characteristic. It can pass through models and the combat ranges of enemy units, but it cannot end that move in combat.\n\nThen, pick each enemy unit that this unit passed across during that move to be the targets. Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, this unit gains 2 momentum points.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Move, Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Unstoppable Momentum",
+            "id": "63a2-fa88-5d1a-1290",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit has charged as a result of using a CHARGE ability, it gains 1 momentum point.\n\nEach time it uses a RUN ability, it gains 2 momentum points. It can have a maximum of 3 momentum points at once.\n\nAdd the number of momentum points this unit has to the Damage characteristic of its Maw-grunta's Tusks. At the end of each battle round, subtract 1 from its momentum points, to a minimum of 0.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7448-1b06-68da-8b97",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Maw-grunta with Hakkin' Krew: 120 × 92mm\nRegiment Options: Monster", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Megaboss",
+        "id": "718e-9e85-fe70-b599",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "206f-7634-8aff-af70", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "9654-b640-5054-3d13", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "11e4-d15e-271b-c0ba", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "06a5-b066-f6af-e6c5", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Megaboss",
+            "id": "3222-a894-8aae-df7e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-choppa",
+            "id": "5a1d-a92b-fe92-01cc",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Strength From Victory",
+            "id": "a908-0a2f-e032-579b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any damage points were allocated to an enemy unit by this unit's combat attacks this turn and that enemy unit has been destroyed, give this unit a Waaagh! token, to a maximum of 3.\n\nUntil the end of the next turn, add 1 to the Attacks characteristic of this unit's weapons for each Waaagh! token it has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Lead Da Brutes",
+            "id": "6f42-936d-5654-5b80",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870FIGHT ability% for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly BRUTE unit that has not used a FIGHT ability this turn and is within this unit's combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. If it is picked to do so, add 1 to the Attacks characteristic of the target's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7f65-0643-79c1-49f5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Megaboss: 60mm\nRegiment Options: 0-1 %000011660Headstompa%, Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Headstompa.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Megaboss on Maw-Krusha",
+        "id": "d6b9-2263-c922-fdde",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "76d3-a70a-699a-3a33", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "2893-7504-80bf-3f26", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "MAW-KRUSHA", "id": "fe2a-1658-2a76-921e", "hidden": false, "primary": false, "targetId": "1168-9f86-c6d1-28c6"},
+          {"name": "FLY", "id": "ca25-a8a5-b3b8-8767", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "98aa-83e0-3f26-b8bd", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "3960-3454-2563-104b", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 310}],
+        "profiles": [
+          {
+            "name": "Megaboss on Maw-Krusha",
+            "id": "6b34-bcf2-d3f0-daee",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "18", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Maw-krusha's Roar",
+            "id": "2aab-600a-91b1-02cd",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Companion", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Boss-choppa or Boss-hacka",
+            "id": "cc1f-ae89-1fcc-72df",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Maw-krusha's Fists and Tail",
+            "id": "1653-16d1-efa6-3b84",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "a2b2-c8ed-8037-5fb5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Maw-krusha's Fists and Tail is 5.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Strength From Victory",
+            "id": "4004-4bf1-d2fe-cf53",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any damage points were allocated to an enemy unit by this unit's combat attacks this turn and that enemy unit has been destroyed, give this unit a Waaagh! token, to a maximum of 3.\n\nUntil the end of the next turn, add 1 to the Attacks characteristic of this unit's weapons for each Waaagh! token it has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Destructive Bulk",
+            "id": "41a3-8e9c-d639-bdd9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit charged this turn, roll a D3. On a 2+, this unit can move 2D6\". It can pass through the combat ranges of enemy units and can end that move in combat. Then, pick an enemy unit that this unit passed across during that move. Inflict an amount of mortal damage on the target equal to the D3 roll. If that enemy unit is INFANTRY, double the mortal damage inflicted.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3acc-d1b3-19a7-6e7c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Megaboss on Maw-krusha: 160mm\nRegiment Options: 0-1 %000011660Headstompa%, 0-1 %000013869Tusk Wrangler%, Any %000001744Ironjawz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morgok's Krushas",
+        "id": "dd56-4104-c63e-f5ff",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "4731-0a60-9594-100d", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "f1c0-c289-7ff2-f715", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "ea68-95d9-12a6-cf14", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CHAMPION", "id": "9063-a71e-86af-df50", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "5264-b262-9d25-9144", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "a2a0-7670-1da0-62f6", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "3308-84b5-61c8-9037", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "fc16-7263-18af-d05a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Morgok's Krushas",
+            "id": "8c99-b6e0-3e4c-3eab",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Krusha Weapons",
+            "id": "6c4e-49bb-5eb5-87e9",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "In Their Element",
+            "id": "c9cc-3e8d-8ec9-946e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "The first time an enemy MONSTER is destroyed by this unit, add 1 to wound rolls for this unit's attacks for the rest of the battle.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1433-89fd-48cc-ea16",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Morgok's Krushas: 40mm\nNotes: This unit cannot be reinforced.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Morkspit Marsh",
+        "id": "079a-7d8c-97c6-3a93",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "ce09-44a3-3b90-023d", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "03b7-1b12-9d84-271a", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "d7d2-5921-8fc1-81a9", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "4aba-6897-2407-82eb", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "a128-93a6-6dcb-b029", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "8367-4098-c108-ac1e", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Morkspit Marsh",
+            "id": "9c43-4748-7a5f-67c7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Tricksy Footing",
+            "id": "cf49-12ec-74b1-e00d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 3 from the control scores of enemy units while they are within 6\" of this MANIFESTATION.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grasping Gunge",
+            "id": "d698-c713-c556-25a2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Enemy units cannot use RUN abilities while they are within 6\" of this MANIFESTATION.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6ddf-9ba7-9ba8-1b7b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "Unit Size: 1", "typeId": "6966-e542-1f6d-1e32"}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Brutes",
+        "id": "0835-6a1b-c490-3d28",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "cfca-9ea1-57e8-3e2e", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "9ee0-e79d-af75-dde1", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "b406-be58-f2b9-dcf8", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CHAMPION", "id": "b2d5-586e-d19b-be76", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "60eb-aeb3-8c74-c8a0", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Brutes",
+            "id": "20a7-e5a5-c8ea-3ec6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Brute Weapons",
+            "id": "a190-b9b3-da82-b14d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gore-choppa",
+            "id": "9119-d186-e324-f52e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "You Call dat a Punch?",
+            "id": "a09c-81b0-c24e-817a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: Opponent declared an Attack ability that targeted this unit - Start of Turn",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to hit rolls and wound rolls for this unit's combat attacks that target that enemy unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ec4b-edf0-78cc-1874",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Scourge of Aqshy Brutes: 40mm\nRegiment Options: Infantry\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "cb70-3f1a-9cba-215d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "7df2-90ca-7fb1-a2c2",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Megaboss",
+        "id": "3054-7e4f-5a6c-83a4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "f72b-8d20-80e8-37d3", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "7287-5e25-c672-d69c", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "6111-19ee-2af9-62d1", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "0737-eb33-b678-ba38", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Megaboss",
+            "id": "f222-11be-0e41-02fa",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-choppa",
+            "id": "1980-9b80-5b24-59f1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Get in there and Wallop 'Em!",
+            "id": "c521-5cd8-1cd9-8d5a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle Round (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly IRONJAWZ unit wholly within 12\" of this unit and that was not set up this turn to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, when you use the 'Mighty Destroyers' ability, you can pick that friendly unit to be a second target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "You ain't Gonna Show me Up",
+            "id": "489c-0568-26a4-5da4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit used a FIGHT ability this turn, spend 1 rage dice. If your opponent's fury level is lower than yours, they must increase their fury level by 1, to a maximum of 7.\n\nThen, add 1 to the Damage characteristic of this unit's Boss-choppa for the rest of the battle. This unit can be affected by this ability multiple times and the effects are cumulative.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "948a-c074-cb7d-46a8",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Aqshy Megaboss: 60mm\nRegiment Options: 0-1 %000011660Headstompa%, Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Headstompa.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Gore-gruntas",
+        "id": "8381-5606-d7d0-9642",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "780c-db83-0ced-3a9b", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "99d3-60f6-c5c7-8e71", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "CAVALRY", "id": "605e-7e04-baec-d8e4", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "42eb-1306-eeda-7954", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Gore-gruntas",
+            "id": "da7d-b0a2-7572-cad2",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "9\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Choppa or Hacka",
+            "id": "e116-afa9-843b-a982",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Grunta's Tusks",
+            "id": "b474-1941-cca8-02e8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Barge Through",
+            "id": "d553-0d93-dac1-f25f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When this unit moves, it can pass through models in enemy INFANTRY units and can pass through the combat ranges of enemy INFANTRY units, but it cannot end the move in combat unless specified in the ability used.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e994-975d-0920-2282",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 3\nBase Size: Scourge of Ghyran Gore-gruntas: 90 × 52mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "23b5-9463-1198-cfc9",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "9b08-3a6c-8dae-8c6e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Weirdbrute Wrekkaz",
+        "id": "b3ae-541c-9b29-d27b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "ef8a-d013-ce2f-a618", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "dc7c-128d-4bc7-665e", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "cb74-fc18-082c-3616", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "INFANTRY", "id": "b30d-d229-43d0-3ad2", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (5+)", "id": "9cbe-2111-b1dd-bb59", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Weirdbrute Wrekkaz",
+            "id": "4e6d-ada0-675d-18f7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Chain-smasha",
+            "id": "eec7-55cb-4443-971b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Propa Wonky",
+            "id": "fd55-09eb-92ca-3916",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is in combat, pick a friendly IRONJAWZ unit wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Add 1 to hit rolls for the target's combat attacks for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b86a-1e74-a01b-e913",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 3\nBase Size: Scourge of Ghyran Weirdbrute Wrekkaz: 40mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "3804-79cb-ccf7-aa12",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "5df3-e7f0-5e00-fe2d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Tuskboss on Maw-grunta",
+        "id": "1aa4-d4b0-02cb-1935",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "6715-301a-e706-6853", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "7449-29df-fc61-1278", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "MAW‑GRUNTA", "id": "909e-6595-94bb-b97c", "hidden": false, "primary": false, "targetId": "794f-13b6-4759-3a06"},
+          {"name": "HERO", "id": "a1bc-bdfb-bdf3-bedb", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "4ecb-78ef-79d1-bb1f", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 270}],
+        "profiles": [
+          {
+            "name": "Tuskboss on Maw-grunta",
+            "id": "e554-a7de-08f5-6525",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Trotters",
+            "id": "abba-8af6-f521-c528",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Kill-choppas",
+            "id": "e776-afd5-d727-564b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Pig-hacka",
+            "id": "9b53-0440-c732-9174",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Maw-grunta's Tusks",
+            "id": "cf6c-07b5-606e-9612",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "a80f-3007-da1c-c3b0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Maw-grunta's Tusks is 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Head of the Stampede",
+            "id": "2e8e-5503-6fd2-7991",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit charged this phase, pick up to 3 friendly MAW-GRUNTA units wholly within 12\" of this unit that charged this turn to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Add 1 momentum point to each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Unstoppable Momentum",
+            "id": "d633-a170-55ee-9134",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit has charged as a result of using a CHARGE ability, it gains 1 momentum point.\n\nEach time it uses a RUN ability, it gains 2 momentum points. It can have a maximum of 3 momentum points at once.\n\nAdd the number of momentum points this unit has to the Damage characteristic of its Maw-grunta's Tusks. At the end of each battle round, subtract 1 from its momentum points, to a minimum of 0.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0aab-2ead-ac16-c100",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Tuskboss on Maw-grunta: 120 × 92mm\nRegiment Options: 0-1 %000011660Headstompa%, Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Tusk Wrangler.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Warchanter",
+        "id": "bf08-87f8-1887-1bf0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "7408-7fe8-77cc-3e5b", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "ec65-654f-4911-f6b9", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "2262-2be6-b1a8-8649", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "2129-c516-81e5-2d5d", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "PRIEST (1)", "id": "1c3a-f7f4-7868-a0ac", "hidden": false, "primary": false, "targetId": "d438-c2d1-2066-ed6d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Warchanter",
+            "id": "80d1-cacc-c533-a68c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Gorkstikk and Morkstikk",
+            "id": "b56d-551e-6fda-3e2b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Rhythm of Destruction",
+            "id": "ab2d-6ab5-7f37-5016",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If any enemy models were slain this turn by this unit's combat attacks, give this unit D3 ritual points.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f327-b01b-b792-ba0f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Warchanter: 40mm\nRegiment Options: Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Headstompa.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Weirdbrute Wrekkaz",
+        "id": "80e2-9599-b77f-41c4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BRUTE", "id": "d10f-6ae2-64b7-da5c", "hidden": false, "primary": false, "targetId": "61f8-f716-bdac-bb20"},
+          {"name": "DESTRUCTION", "id": "5c00-37e6-4765-c09a", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "9e46-f4f8-f236-b832", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "INFANTRY", "id": "0f39-c43b-bab1-ab91", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WARD (5+)", "id": "d08e-27d4-4b1a-9753", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Weirdbrute Wrekkaz",
+            "id": "56c1-0d0a-0fb9-d50a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Chain-smasha",
+            "id": "f16d-7c9a-34a3-5f38",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Berserkers",
+            "id": "caae-745a-7129-e8a0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit can use a RUN ability and still use CHARGE abilities later in the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a169-c8fb-d252-12fa",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Weirdbrute Wrekkaz: 40mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "126b-a7c4-3bf5-3cbd",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "8a07-8222-8f90-b071",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Weirdnob Shaman",
+        "id": "220d-f54d-ee4a-7bce",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "d30f-2122-ffc7-d344", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "fe1e-8c15-889e-008e", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "7200-71dd-78a3-440b", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "0c27-8360-934a-347e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "c69c-99bc-b58c-b1cc", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Weirdnob Shaman",
+            "id": "ff9f-334a-2d18-2b9e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Green Puke",
+            "id": "05eb-5d6e-5fb4-19da",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Waaagh! Staff",
+            "id": "c5ea-6221-031c-cc32",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Brutal Power",
+            "id": "e17c-eff1-38c4-129e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to this unit's power level while there are any friendly IRONJAWZ units that have 10 or more models wholly within 12\" of it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "203f-9e9a-1f2f-4994",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Weirdnob Shaman: 40mm\nRegiment Options: Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Headstompa.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zoggrok Anvilsmasha",
+        "id": "7a5b-c1a1-247d-5d4b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "ac37-e0c4-6c80-ca5d", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "dd8e-90ee-8830-22f9", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "HERO", "id": "3596-4086-5d87-3078", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "7972-1071-64de-086d", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "8b82-136c-d743-24ac", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"}
+        ],
+        "constraints": [
+          {
+            "id": "6c81-890c-bf45-cf40",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Zoggrok Anvilsmasha",
+            "id": "6e5b-2401-f41b-ba3c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Grunta-tongs",
+            "id": "025a-4c40-faba-4e5c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Ward-smashing Choppa",
+            "id": "9b6d-9340-2e68-42a7",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Skull-crushing Basha",
+            "id": "69d3-75d1-6e6c-5cd8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Power of Da Great Green God",
+            "id": "ee5d-4af8-502f-59c8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible friendly IRONJAWZ INFANTRY unit wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a forgin' roll of D6. Add 1 to the roll if this unit is armed with Grunta-tongs. On a 4+, the target's melee weapons have Crit (Mortal) until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Klonk",
+            "id": "38a0-e28c-9a09-2eb2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Klonk is a token. You can re-roll forgin' rolls for this unit while this unit's Klonk is on the battlefield. \n\nIf you make an unmodified save roll of 1 for this unit, remove this unit's Klonk from the battlefield after the ATTACK ability has been resolved (the damage point is still inflicted).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Ward-smashing Choppa",
+            "id": "7db9-0b07-6b66-3cfa",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If an attack made with this unit's Ward-smashing Choppa scores a hit, the target has the WARD-SMASHED keyword for the rest of the battle. Ward rolls cannot be made for a WARD-SMASHED unit even if this unit has been destroyed.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d7f8-e40e-aad2-23b4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Zoggrok Anvilsmasha: 50mm; Klonk: 25mm\nRegiment Options: Any %000001744Ironjawz%\nNotes: This HERO can join an eligible regiment as a Headstompa.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

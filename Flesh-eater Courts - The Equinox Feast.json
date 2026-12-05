@@ -3,102 +3,857 @@
     "name": "Flesh-eater Courts - The Equinox Feast",
     "id": "b437-1241-bd03-9464",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "70ac-e710-b98d-c237", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "eeb0-21a4-7ff1-ec36", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Flesh-eater Courts - Library", "id": "9e0b-8e92-6294-fd24", "importRootEntries": false, "targetId": "f0ea-2450-2bf9-962c", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "70ac-e710-b98d-c237",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Equinox Feast",
+        "id": "6619-880f-27ca-5006",
+        "hidden": false,
+        "import": true,
+        "targetId": "a4b5-ff5d-27dd-12f9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "2ea7-fd5a-a0a6-a84c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "eeb0-21a4-7ff1-ec36",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Prayer Lore",
+        "id": "fb5a-032b-2e42-f854",
+        "hidden": false,
+        "import": true,
+        "targetId": "9a37-10b3-4996-9ca9",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "fa9c-03e2-4a55-5655", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "9e0b-8e92-6294-fd24",
-        "name": "Flesh-eater Courts - Library",
-        "targetId": "f0ea-2450-2bf9-962c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "8566-1bc9-b705-531c",
+        "hidden": false,
+        "import": true,
+        "targetId": "6046-1682-6e53-397b",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "0a99-466c-e9f3-6cb0", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "94f9-2dba-235a-1f88",
+        "hidden": false,
+        "import": true,
+        "targetId": "83af-2b6a-7394-b7b7",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "b5f0-9142-de01-a95b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Abhorrant Archregent",
+        "id": "e9da-116d-efb6-c539",
+        "hidden": false,
+        "import": true,
+        "targetId": "2337-4570-3a0a-0705",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "72a2-bbb6-e924-f49d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "4380-59dc-d1d8-352c", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "794f-de45-995e-f42f", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Abhorrant Cardinal",
+        "id": "76cd-cd11-090a-549d",
+        "hidden": false,
+        "import": true,
+        "targetId": "79b2-0580-c8cf-1c26",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e510-f7c7-3885-6cb6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2277-01f2-606e-dfc9", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3c28-71b5-db3e-11dc", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King",
+        "id": "5e38-9c2d-31da-7a4d",
+        "hidden": false,
+        "import": true,
+        "targetId": "710f-0aec-2443-8891",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b1c9-da06-04c4-42ed", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b629-c36b-ef68-9feb", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7550-61f8-8545-a577", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Terrorgheist",
+        "id": "9706-890b-424f-cee1",
+        "hidden": false,
+        "import": true,
+        "targetId": "33cb-84ac-a3b1-4e01",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4323-0781-95d8-7d6c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "611e-f15a-f757-edb7", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5b40-9043-5590-1263", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Zombie Dragon",
+        "id": "3e1e-e9e2-bc03-ba37",
+        "hidden": false,
+        "import": true,
+        "targetId": "c549-c7d9-d81d-9925",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "30b7-127a-e460-b904", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "58cd-a0cd-568d-286a", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "236d-97a4-008c-e0a4", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Abhorrant Gorewarden",
+        "id": "7172-cd5f-77ba-e655",
+        "hidden": false,
+        "import": true,
+        "targetId": "03af-0901-be4d-50fc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "46da-adae-05e6-c6cd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "985b-5eae-ed6a-4a3a", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a0de-cf7b-6675-d3f6", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Cadaverous Barricade",
+        "id": "b365-7d6a-eab3-9867",
+        "hidden": false,
+        "import": true,
+        "targetId": "f3d0-4c8b-1c5b-7335",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "0a8a-7440-3c13-e66a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Chalice of Ushoran",
+        "id": "5323-a129-f0b3-e68f",
+        "hidden": false,
+        "import": true,
+        "targetId": "d30c-d856-b4b0-71cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "b3c5-0343-9504-53df", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Charnel Throne",
+        "id": "232a-bc0a-bea1-c708",
+        "hidden": false,
+        "import": true,
+        "targetId": "84f3-f87c-c8f5-66f2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "26ee-ede9-d928-4116", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Corpsemare Stampede",
+        "id": "8947-816e-9bd1-22ca",
+        "hidden": false,
+        "import": true,
+        "targetId": "7e92-71de-26f0-c58f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "1fd8-067a-dedd-f77d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Crypt Flayers",
+        "id": "67ae-0979-0dc3-d416",
+        "hidden": false,
+        "import": true,
+        "targetId": "c565-e848-ebc5-7876",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9117-db56-d129-d0aa", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Crypt Flayers (2 models)",
+        "id": "d2dc-92c7-37d1-733f",
+        "hidden": false,
+        "import": true,
+        "targetId": "0c5b-8790-5d1b-e5ae",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7448-00d4-96c5-83bc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Crypt Ghast Courtier",
+        "id": "9df8-2543-9e17-ae05",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e6c-3428-6203-c871",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "99af-dc81-e2bc-c291", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e7d7-8466-2a3d-fcfe", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "9dd5-11ae-10a6-e291", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Crypt Ghouls",
+        "id": "a7a9-0aec-abf8-31fe",
+        "hidden": false,
+        "import": true,
+        "targetId": "4006-5d8f-2437-4794",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dcc0-9584-a00f-e617", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Crypt Haunter Courtier",
+        "id": "7d8b-daea-7e3f-36b0",
+        "hidden": false,
+        "import": true,
+        "targetId": "81b7-abaa-51f6-fb59",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ab76-5e05-f01a-f4ec", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5e85-ac57-dd3e-83fd", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0a9d-672c-5157-4ba1", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Crypt Horrors",
+        "id": "2b89-93ab-3e57-bffa",
+        "hidden": false,
+        "import": true,
+        "targetId": "6d1e-1877-52a4-3597",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5ce8-c74d-1269-4ba3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Crypt Horrors (2 models)",
+        "id": "62e2-c77b-4d47-7ea7",
+        "hidden": false,
+        "import": true,
+        "targetId": "f8f3-f54c-a3e7-abb2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4a7d-1a6d-ccad-4bea", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Crypt Infernal Courtier",
+        "id": "c143-cb58-3263-278c",
+        "hidden": false,
+        "import": true,
+        "targetId": "a804-06fe-0880-2e5d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c30f-74ee-723f-8b7f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0dd0-43a9-b3bf-a71c", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f276-dc0c-9f36-49d0", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Cryptguard",
+        "id": "08f1-cab5-0ebb-85ed",
+        "hidden": false,
+        "import": true,
+        "targetId": "ecfa-3b17-66b5-cf4d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ea09-2747-7d48-0f60", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grand Justice Gormayne",
+        "id": "3fa8-622f-21c1-80d3",
+        "hidden": false,
+        "import": true,
+        "targetId": "8f21-301d-a1dd-f6db",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "31b1-a38a-a845-5d94", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "High Falconer Felgryn",
+        "id": "5458-3550-3b8d-c82f",
+        "hidden": false,
+        "import": true,
+        "targetId": "00dd-1145-0ee6-e191",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "63c8-4a10-e1e9-310d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Marrowscroll Herald",
+        "id": "1909-e74f-3bcc-a72b",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b42-f384-8c81-29bf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "342b-4e42-544d-c411", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5132-56d5-cd22-92d4", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0a25-0c0e-ad91-1abb", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Morbheg Knights",
+        "id": "1b3b-c047-a766-13ca",
+        "hidden": false,
+        "import": true,
+        "targetId": "34fc-641f-6f21-d1b0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6a0d-cf1f-db31-6189", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "0dfb-2401-8271-241a",
+        "hidden": false,
+        "import": true,
+        "targetId": "c471-8c7e-1f7f-f3a3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f4f4-c466-8ceb-6a71", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Royal Beastflayers",
+        "id": "cb10-3666-8b9a-7987",
+        "hidden": false,
+        "import": true,
+        "targetId": "79e1-e3df-5fe4-ce13",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f837-2682-1b7b-39e3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Royal Decapitator",
+        "id": "f6f1-2239-99e3-1a9e",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d1a-f44b-9e09-360f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e03d-a596-1888-b56c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "f183-ab3d-9e72-3eaf", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b76f-b91a-38f9-d59a", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Royal Terrorgheist",
+        "id": "7663-2d77-cecc-f77b",
+        "hidden": false,
+        "import": true,
+        "targetId": "c81c-bb63-1a0d-d6fa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "48c6-2d28-8954-7376", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Royal Zombie Dragon",
+        "id": "42b6-ca16-a0d4-f00f",
+        "hidden": false,
+        "import": true,
+        "targetId": "7ee4-a26a-4851-f079",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "71a0-b60e-7fc8-0a3a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Royal Decapitator",
+        "id": "1c15-8e75-fded-ffa2",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffab-e209-9160-233d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3e05-c871-85c4-8a18", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c9f4-b4a4-f9c9-a13b", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5575-4e3e-1d5c-d535", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Varghulf Courtier",
+        "id": "397f-7782-cd0a-ac9c",
+        "hidden": false,
+        "import": true,
+        "targetId": "278f-34a3-c5e9-d37b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ea55-cf40-90c5-5eca", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Abhorrant Ghoul King",
+        "id": "1481-34a0-712c-4089",
+        "hidden": false,
+        "import": true,
+        "targetId": "03cc-5469-1fc4-efc8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9157-2f5b-7e2a-be2a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ba1e-bf67-9e6c-dc0f", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "12ae-cce8-a36f-21f5", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Abhorrant Gorewarden",
+        "id": "9fa5-81a5-00c0-7512",
+        "hidden": false,
+        "import": true,
+        "targetId": "32eb-aa2b-9bb4-a1b8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fe38-db20-fe6c-8b4d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2f8f-3fa4-59eb-1ad6", "hidden": false, "import": true, "targetId": "80c1-c94d-037c-92c2", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f70f-f746-906f-7fd2", "hidden": false, "import": true, "targetId": "7503-c6a5-7bfa-376f", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Grymwatch",
+        "id": "384a-331d-f477-6140",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e99-2ca1-f8ca-535f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "38a3-97b0-071b-d0c5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Skinnerkin",
+        "id": "8c6c-9602-0a84-5c6b",
+        "hidden": false,
+        "import": true,
+        "targetId": "c52b-b664-11b8-00a8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "47c4-45b4-8114-75db", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ushoran, Mortarch of Delusion",
+        "id": "b039-9d05-3451-ba9d",
+        "hidden": false,
+        "import": true,
+        "targetId": "856b-8525-07c3-fc28",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1a48-637b-ad5d-95d9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Varghulf Courtier",
+        "id": "e5f8-a764-2552-5a1d",
+        "hidden": false,
+        "import": true,
+        "targetId": "cb64-8d4e-8d87-0ba8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1453-34f3-e47d-78ab", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "97a1-1013-7ec7-5ac5",
-        "name": "Battle Traits: Flesh-eater Courts - The Equinox Feast",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Equinox Feast",
+        "id": "a4b5-ff5d-27dd-12f9",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "5735-07f4-fd85-4f3e",
-            "type": "min",
-            "value": 1,
+            "id": "2642-1a45-c334-3915",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "9a15-3f23-0028-07ad",
-            "type": "max",
-            "value": 1,
+            "id": "1b2c-baed-a9ad-2073",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "9a35-1840-f82e-726a",
-            "name": "Flesh-eater Courts - The Equinox Feast Battle Traits",
+            "name": "THE EQUINOX PARADE",
+            "id": "be25-0280-c6e7-a4ee",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Flesh-eater Courts - The Equinox Feast."
-              }
+                "$text": "In the first battle round:\nAdd 1 to run rolls for friendly EQUINOX FEAST units for each other friendly EQUINOX FEAST unit that has used a RUN ability this phase.\nAdd D6\" to the distance friendly EQUINOX FEAST units can move when they use a RETREAT ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "A DISPLAY OF FALCONRY",
+            "id": "6d1f-01b8-0796-7cda",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can only use this ability in the second battle round. Pick each enemy unit that used a CHARGE ability this phase to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE RITUAL DANCE",
+            "id": "095c-81fd-7143-2ee9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "In the third battle round, while a friendly EQUINOX FEAST unit is in combat with an enemy unit that contains any champions, musicians or standard bearers, it can move 6\" instead of 3\" when it makes a pile-in move.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "EAT YOUR FILL!",
+            "id": "3dab-9b4a-9c18-7219",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "In the fourth battle round, each time a friendly EQUINOX FEAST unit uses a FIGHT ability, after that ability has been resolved:\nIf that unit is damaged, Heal (D3) that unit.\nIf that unit is not damaged, return up to 3 slain models to it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "MAKE MERRY 'TIL THE MORN",
+            "id": "06b7-0662-57c4-e7e4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "In the fifth battle round, friendly EQUINOX FEAST units have WARD (4+) while they are within 3\" of 2 or more other visible friendly EQUINOX FEAST units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "c84d-f436-6bf3-a6f2",
-        "name": "Battle Traits: Flesh-eater Courts - The Equinox Feast",
+        "name": "Heroic Traits",
+        "id": "80c1-c94d-037c-92c2",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "97a1-1013-7ec7-5ac5",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "78b5-92fd-fa76-3bdf",
-            "name": "Configuration",
+            "id": "7124-d597-8b6b-5f22",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "a6c4-a1f5-22b5-af9d",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "LORD OF REVELRIES",
+            "id": "0f40-b1ac-c2fd-0416",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "LORD OF REVELRIES",
+                "id": "acf8-6946-6baf-da4a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Ignore the first damage point that would be allocated to this unit in each phase.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "7503-c6a5-7bfa-376f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "e69f-b7ca-1af1-a402",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "8620-4b92-17a7-8cfb",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "BROKEN SCEPTRE OF THE SOLSTICE",
+            "id": "ef90-5ae7-c7ad-0471",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BROKEN SCEPTRE OF THE SOLSTICE",
+                "id": "dd86-5d4a-05f6-e70d",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly EQUINOX FEAST unit that has been destroyed to be the target. This unit can use this ability if it has been destroyed, but if it does, this unit must be the target.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a replacement unit identical to the target wholly within 6\" of a friendly EQUINOX FEAST unit and more than 9\" from all enemy units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "9a37-10b3-4996-9ca9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "2ba1-22c4-4184-fd5d",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "b35b-369b-b19a-141c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Prayer Lore (The Equinox Feast)",
+            "id": "c9ba-8e36-f39a-ad5e",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "A MIDSUMMER MANIA",
+                "id": "a57b-eff7-30fe-b93f",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly EQUINOX FEAST PRIEST to chant this prayer, pick a visible friendly unit wholly within 12\" of them that has not been picked to be the target of this prayer this turn to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Return D3 slain models to the target unit. If the chanting roll was 8+, return D3+3 slain models to the target unit instead.",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "6046-1682-6e53-397b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d269-9700-f3b0-d3ed",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3f37-c085-14e0-3d26",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (The Equinox Feast)",
+            "id": "2e3c-1ba5-9c6b-4e1b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SOLARITE FLARES",
+                "id": "f159-3950-6272-3efe",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly EQUINOX FEAST WIZARD to cast this spell, pick a point on the battlefield that is visible to them, then pick each unit (friendly and enemy) within 3\" of that point to be the targets. Then, make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice for each target. On a 3+, subtract 1 from hit rolls for the target's attacks until the start of your next turn.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "83af-2b6a-7394-b7b7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "55d1-aa27-336d-50c0",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1827-8745-811e-d8ba",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (The Equinox Feast)",
+            "id": "46c8-f197-33ea-f093",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON CHALICE OF USHORAN",
+                "id": "52e2-17d8-e040-03a1",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Chalice of Ushoran on the battlefield, pick a friendly EQUINOX FEAST WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Chalice of Ushoran wholly within 12\" of the caster and visible to them.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

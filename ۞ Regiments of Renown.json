@@ -3,217 +3,3885 @@
     "name": "۞ Regiments of Renown",
     "id": "8918-bd44-e80c-b168",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "dc01-bd34-0101-f1f9", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "dce4-1541-b2e4-32e3", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Blades of Khorne - Library", "id": "bc38-4785-d57f-82b3", "importRootEntries": false, "targetId": "42b0-d53f-2f61-15de", "type": "catalogue"},
+      {"name": "Cities of Sigmar - Library", "id": "b91b-4929-2ae6-c53b", "importRootEntries": false, "targetId": "5369-5164-6695-2939", "type": "catalogue"},
+      {"name": "Daughters of Khaine - Library", "id": "6a5a-cd4b-e743-262e", "importRootEntries": false, "targetId": "be6b-2f7a-50be-862c", "type": "catalogue"},
+      {"name": "Disciples of Tzeentch - Library", "id": "4c47-cef1-39f2-774e", "importRootEntries": false, "targetId": "ae50-0b3b-a8d3-d6c2", "type": "catalogue"},
+      {"name": "Flesh-eater Courts - Library", "id": "a081-19ba-cf95-ea66", "importRootEntries": false, "targetId": "f0ea-2450-2bf9-962c", "type": "catalogue"},
+      {"name": "Fyreslayers - Library", "id": "06a2-b301-0b84-1333", "importRootEntries": false, "targetId": "bb97-441c-54b6-43cb", "type": "catalogue"},
+      {"name": "Gloomspite Gitz - Library", "id": "4cfb-2627-6fca-5601", "importRootEntries": false, "targetId": "0e28-5114-fa66-770b", "type": "catalogue"},
+      {"name": "Hedonites of Slaanesh - Library", "id": "6cda-adaf-1e6e-b5b5", "importRootEntries": false, "targetId": "2711-ac69-10b5-6486", "type": "catalogue"},
+      {"name": "Helsmiths of Hashut - Library", "id": "93c2-712d-ff7b-21c9", "importRootEntries": false, "targetId": "4dbd-181b-aa41-95a8", "type": "catalogue"},
+      {"name": "Idoneth Deepkin - Library", "id": "cf4e-d1b0-6a59-9ca6", "importRootEntries": false, "targetId": "b1b7-bd13-b76b-ca9f", "type": "catalogue"},
+      {"name": "Ironjawz - Library", "id": "855b-a058-5090-11cc", "importRootEntries": false, "targetId": "7a76-10ff-b3b2-1dfb", "type": "catalogue"},
+      {"name": "Kharadron Overlords - Library", "id": "3a38-b274-508a-262a", "importRootEntries": false, "targetId": "0782-ad46-8649-8ca7", "type": "catalogue"},
+      {"name": "Khazalite Holds - Library", "id": "5537-a8a5-fb51-4520", "importRootEntries": false, "targetId": "4ea6-3951-b0b7-ec8d", "type": "catalogue"},
+      {"name": "Kruleboyz - Library", "id": "c924-d843-ba60-bc21", "importRootEntries": false, "targetId": "0380-505d-52cf-14ba", "type": "catalogue"},
+      {"name": "Lumineth Realm-lords - Library", "id": "7cd5-17e8-dad9-7b61", "importRootEntries": false, "targetId": "5d83-ebb6-b410-49b5", "type": "catalogue"},
+      {"name": "Maggotkin of Nurgle - Library", "id": "528b-aa30-7bbd-2876", "importRootEntries": false, "targetId": "9861-a3cd-d639-7ac7", "type": "catalogue"},
+      {"name": "Nighthaunt - Library", "id": "f77f-0359-1c55-7f84", "importRootEntries": false, "targetId": "1a00-0c68-0e2d-d776", "type": "catalogue"},
+      {"name": "Ogor Mawtribes - Library", "id": "35c5-d627-9c78-ae09", "importRootEntries": false, "targetId": "a20f-1950-a595-9bd5", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "1e95-d418-8d1d-c6d6", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"},
+      {"name": "Ossiarch Bonereapers - Library", "id": "37fe-32f3-5c7d-e238", "importRootEntries": false, "targetId": "d8f5-e658-7280-eeea", "type": "catalogue"},
+      {"name": "Seraphon - Library", "id": "afd7-f5d1-1452-c37b", "importRootEntries": false, "targetId": "5529-027e-9884-b3f7", "type": "catalogue"},
+      {"name": "Skaven - Library", "id": "39e1-25b2-92bf-c06e", "importRootEntries": false, "targetId": "2c7c-f658-39b7-8722", "type": "catalogue"},
+      {"name": "Slaves to Darkness - Library", "id": "8d99-aa86-e6ba-e0ba", "importRootEntries": false, "targetId": "789f-45ad-8759-6b9b", "type": "catalogue"},
+      {"name": "Sons of Behemat - Library", "id": "803b-8819-2008-b9c5", "importRootEntries": false, "targetId": "76f8-9a1d-a6be-343e", "type": "catalogue"},
+      {"name": "Soulblight Gravelords - Library", "id": "e180-ecf2-6772-0c23", "importRootEntries": false, "targetId": "f672-f1dd-5a81-7e71", "type": "catalogue"},
+      {"name": "Stormcast Eternals - Library", "id": "3bac-ea81-62a7-9845", "importRootEntries": false, "targetId": "2e5a-9241-b03b-c1fc", "type": "catalogue"},
+      {"name": "Sylvaneth - Library", "id": "3d05-dff1-114f-bf38", "importRootEntries": false, "targetId": "d431-4568-e5b1-1a48", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "dc01-bd34-0101-f1f9",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Big Drogg Fort-Kicka",
+        "id": "bb10-aeb3-21a4-0e0c",
+        "hidden": false,
+        "import": true,
+        "targetId": "b0bb-aad8-a6b5-f075",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "a3bf-2acb-2d95-4ad4", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "dce4-1541-b2e4-32e3",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Big Grikk's Kruleshots",
+        "id": "8fae-73ec-da6c-c610",
+        "hidden": false,
+        "import": true,
+        "targetId": "12d2-7342-8a0a-d4de",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "2eb7-79bb-604f-67a8", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "bc38-4785-d57f-82b3",
-        "name": "Blades of Khorne - Library",
-        "targetId": "42b0-d53f-2f61-15de",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Blades of the Hollow King",
+        "id": "e601-8117-44cd-db8d",
+        "hidden": false,
+        "import": true,
+        "targetId": "8773-86f8-830a-e604",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "deb6-1fbc-5150-7c9c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "b91b-4929-2ae6-c53b",
-        "name": "Cities of Sigmar - Library",
-        "targetId": "5369-5164-6695-2939",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Bloodthirsty Shiver",
+        "id": "efd6-339e-3973-514e",
+        "hidden": false,
+        "import": true,
+        "targetId": "19ce-89c8-35dd-9e32",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "1021-46ff-9869-edc8", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "6a5a-cd4b-e743-262e",
-        "name": "Daughters of Khaine - Library",
-        "targetId": "be6b-2f7a-50be-862c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Braggit's Bottle-Snatchaz",
+        "id": "6650-f3c2-db03-c4a6",
+        "hidden": false,
+        "import": true,
+        "targetId": "7286-2ee1-1550-45f7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "a2cc-e0cb-083a-67e2", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "4c47-cef1-39f2-774e",
-        "name": "Disciples of Tzeentch - Library",
-        "targetId": "ae50-0b3b-a8d3-d6c2",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Brand's Oathbound",
+        "id": "899e-87cc-763d-f78a",
+        "hidden": false,
+        "import": true,
+        "targetId": "da13-f70f-dcd7-5ce6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "0b2e-2e1c-1829-3fff", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "a081-19ba-cf95-ea66",
-        "name": "Flesh-eater Courts - Library",
-        "targetId": "f0ea-2450-2bf9-962c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Bundo Whalebiter",
+        "id": "f625-aaf2-2772-2715",
+        "hidden": false,
+        "import": true,
+        "targetId": "d76e-d07f-c8a1-728f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "8cf2-d42c-196f-e037", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "06a2-b301-0b84-1333",
-        "name": "Fyreslayers - Library",
-        "targetId": "bb97-441c-54b6-43cb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Casket of Resurrections",
+        "id": "a673-8f22-be0b-05ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "1aa2-6f2f-431e-7a77",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e326-5bdf-038a-4d14", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "4cfb-2627-6fca-5601",
-        "name": "Gloomspite Gitz - Library",
-        "targetId": "0e28-5114-fa66-770b",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Cogfort Raiders",
+        "id": "de7d-8186-e70a-90a1",
+        "hidden": false,
+        "import": true,
+        "targetId": "5dec-1ac1-af28-bd7a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e227-27f8-9e3b-f661", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "6cda-adaf-1e6e-b5b5",
-        "name": "Hedonites of Slaanesh - Library",
-        "targetId": "2711-ac69-10b5-6486",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Craventhrone Executioners",
+        "id": "8174-38ee-a550-4a6f",
+        "hidden": false,
+        "import": true,
+        "targetId": "b1c4-2a34-6ac8-92f5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "af54-c146-b889-f4da", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "93c2-712d-ff7b-21c9",
-        "name": "Helsmiths of Hashut - Library",
-        "targetId": "4dbd-181b-aa41-95a8",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Da Hurtlin' Hogz",
+        "id": "29ac-b64b-7447-db04",
+        "hidden": false,
+        "import": true,
+        "targetId": "241f-26e9-1a30-34fb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "98e0-bed0-e79d-920c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "cf4e-d1b0-6a59-9ca6",
-        "name": "Idoneth Deepkin - Library",
-        "targetId": "b1b7-bd13-b76b-ca9f",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Da Kountin' Krew",
+        "id": "b705-1f63-965d-fd01",
+        "hidden": false,
+        "import": true,
+        "targetId": "f041-4261-24ae-3c0a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "7c14-d2f4-145c-6dcd", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "855b-a058-5090-11cc",
-        "name": "Ironjawz - Library",
-        "targetId": "7a76-10ff-b3b2-1dfb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Dawnrider Lance",
+        "id": "6bad-6c8d-b0dc-1371",
+        "hidden": false,
+        "import": true,
+        "targetId": "65c5-6335-3c71-e059",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "8655-6060-e247-7bff", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "3a38-b274-508a-262a",
-        "name": "Kharadron Overlords - Library",
-        "targetId": "0782-ad46-8649-8ca7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Diseased Revellers",
+        "id": "661a-d409-8ee3-7b4a",
+        "hidden": false,
+        "import": true,
+        "targetId": "424f-a2c2-a34e-f9b0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "4229-c427-5593-f11f", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "5537-a8a5-fb51-4520",
-        "name": "Khazalite Holds - Library",
-        "targetId": "4ea6-3951-b0b7-ec8d",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Drekki's Privateers",
+        "id": "ac7c-99a3-1c1d-308f",
+        "hidden": false,
+        "import": true,
+        "targetId": "2ff3-122a-0c26-293b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "3f12-1684-8c2f-3609", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "c924-d843-ba60-bc21",
-        "name": "Kruleboyz - Library",
-        "targetId": "0380-505d-52cf-14ba",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Drycha's Talons",
+        "id": "6b7e-8f63-379d-ee62",
+        "hidden": false,
+        "import": true,
+        "targetId": "5dd8-653a-8eab-8e62",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "1f6c-80a0-799c-a4f5", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "7cd5-17e8-dad9-7b61",
-        "name": "Lumineth Realm-lords - Library",
-        "targetId": "5d83-ebb6-b410-49b5",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Elthwin's Thorns",
+        "id": "fd57-b533-f42b-25ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "424e-399f-6fdd-5897",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "880f-c482-a13d-7b7b", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "528b-aa30-7bbd-2876",
-        "name": "Maggotkin of Nurgle - Library",
-        "targetId": "9861-a3cd-d639-7ac7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Enforcers of the Tithe",
+        "id": "ca56-56c7-b794-066a",
+        "hidden": false,
+        "import": true,
+        "targetId": "006c-91e7-3d4d-14c1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "efea-2356-2642-8c87", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "f77f-0359-1c55-7f84",
-        "name": "Nighthaunt - Library",
-        "targetId": "1a00-0c68-0e2d-d776",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Exile Scavengers",
+        "id": "3e5e-8a28-9779-c85f",
+        "hidden": false,
+        "import": true,
+        "targetId": "b9de-8315-cbd3-bb7f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "3e87-beef-5a83-0f6c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "35c5-d627-9c78-ae09",
-        "name": "Ogor Mawtribes - Library",
-        "targetId": "a20f-1950-a595-9bd5",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Fjori's Flamebearers",
+        "id": "82fe-597a-aa07-9add",
+        "hidden": false,
+        "import": true,
+        "targetId": "7457-c280-71b1-5cdb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "1988-2785-17cc-6a8e", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "1e95-d418-8d1d-c6d6",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Fjori's Vengeance",
+        "id": "5437-504e-1b6c-9886",
+        "hidden": false,
+        "import": true,
+        "targetId": "66f5-155d-159b-c52e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "517a-0bcb-4d70-6786", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "37fe-32f3-5c7d-e238",
-        "name": "Ossiarch Bonereapers - Library",
-        "targetId": "d8f5-e658-7280-eeea",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Godmarked Ascendant",
+        "id": "6ea1-8ae3-8e37-dfe4",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e50-6a6e-0711-7bc5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "0eb4-978b-7bbc-972e", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "afd7-f5d1-1452-c37b",
-        "name": "Seraphon - Library",
-        "targetId": "5529-027e-9884-b3f7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Goroan Scions",
+        "id": "1533-a8e4-2589-51d0",
+        "hidden": false,
+        "import": true,
+        "targetId": "d1d3-4e34-fbc5-b83e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "c947-8d11-d488-ba61", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "39e1-25b2-92bf-c06e",
-        "name": "Skaven - Library",
-        "targetId": "2c7c-f658-39b7-8722",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Gotrek Gurnisson",
+        "id": "7eff-0172-05c0-c380",
+        "hidden": false,
+        "import": true,
+        "targetId": "a5f5-f8d2-10ac-448f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "aa80-5f10-a103-03b5", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "8d99-aa86-e6ba-e0ba",
-        "name": "Slaves to Darkness - Library",
-        "targetId": "789f-45ad-8759-6b9b",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Hargax's Pit-Beasts",
+        "id": "85c9-73ab-3ea5-dbb9",
+        "hidden": false,
+        "import": true,
+        "targetId": "81f2-16e4-0143-9c93",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "c77d-56d9-d69b-b086", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "803b-8819-2008-b9c5",
-        "name": "Sons of Behemat - Library",
-        "targetId": "76f8-9a1d-a6be-343e",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Heralds of the Bone-tithe",
+        "id": "145a-802b-6e92-ebaa",
+        "hidden": false,
+        "import": true,
+        "targetId": "3941-8a26-06b2-07e9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "ed24-e36f-0d81-4cb9", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "e180-ecf2-6772-0c23",
-        "name": "Soulblight Gravelords - Library",
-        "targetId": "f672-f1dd-5a81-7e71",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Heroes of The Jade Abbey",
+        "id": "a0fd-3297-7a27-4069",
+        "hidden": false,
+        "import": true,
+        "targetId": "998d-53f7-0f1b-9969",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "a5da-ca08-181e-4d35", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "3bac-ea81-62a7-9845",
-        "name": "Stormcast Eternals - Library",
-        "targetId": "2e5a-9241-b03b-c1fc",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Jerrion's Delegation",
+        "id": "f0a3-b729-fdf9-0d95",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8ef-ba1f-6dbe-eda6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e994-49f2-61a3-88b5", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       },
       {
-        "id": "3d05-dff1-114f-bf38",
-        "name": "Sylvaneth - Library",
-        "targetId": "d431-4568-e5b1-1a48",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Karahtet's Siege Breaker",
+        "id": "7540-3f98-16a9-2d9f",
+        "hidden": false,
+        "import": true,
+        "targetId": "87b2-0d15-5fd0-48dc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "d604-5a08-b794-8189", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Khinerai Death Flight",
+        "id": "72b6-e2df-715f-cd70",
+        "hidden": false,
+        "import": true,
+        "targetId": "fd67-a512-26e9-a08c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "d937-7276-1787-02cc", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Krittok's Clawpack",
+        "id": "6efb-05f8-7743-99f4",
+        "hidden": false,
+        "import": true,
+        "targetId": "a5b5-bbf2-56b5-4e4b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "7dca-38bc-4791-c091", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Krong The Club",
+        "id": "71cf-52fd-a78f-e632",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a93-600b-b3fc-f303",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "329a-804c-4a28-95f0", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Lord Skaldior's Chosen",
+        "id": "2850-a2a1-272e-22ff",
+        "hidden": false,
+        "import": true,
+        "targetId": "549c-703e-6dbd-92ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "6eaa-dae8-7e38-b1a2", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Mask of the Deceiver",
+        "id": "f43b-3734-74e2-599d",
+        "hidden": false,
+        "import": true,
+        "targetId": "f11d-642f-6eac-f27a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e9cd-5f42-c251-a428", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Mist-Clad Revellers",
+        "id": "2da8-cd86-e64c-b9c0",
+        "hidden": false,
+        "import": true,
+        "targetId": "b836-c71e-22bc-129f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "f09e-8b51-8abf-25d2", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Namarti Shore Raid",
+        "id": "d6bc-6d8f-9005-a399",
+        "hidden": false,
+        "import": true,
+        "targetId": "6ca2-1114-983e-674e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "83a0-6394-e72c-c904", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Neferata's Royal Echelon",
+        "id": "05bb-fefe-d196-a07b",
+        "hidden": false,
+        "import": true,
+        "targetId": "968e-6639-38d7-3c8e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "8d80-9894-bc11-ede9", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Norgrimm's Rune Throng",
+        "id": "4381-39a3-cc7a-dbcf",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ace-2d6c-5bb8-00c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "0b59-8f65-8303-a024", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Nurgle's Gift",
+        "id": "52cf-1e2c-1865-048c",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a27-441e-bc0f-fa3f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "46ad-40df-81f0-e3d8", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Odo Godswallow",
+        "id": "2d31-c177-edb6-dbe1",
+        "hidden": false,
+        "import": true,
+        "targetId": "19f3-affb-d17a-67d5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e968-3775-4502-63fe", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Okar's Torrbad",
+        "id": "365a-7d3c-b506-89a2",
+        "hidden": false,
+        "import": true,
+        "targetId": "4519-7165-a661-bc50",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "87e6-131a-b395-7c98", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "One-eyed Grunnock",
+        "id": "aa82-74af-983f-acba",
+        "hidden": false,
+        "import": true,
+        "targetId": "1648-a5ad-6049-6b1f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e5f7-a0e5-d267-ed1d", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Phulgoth's Shudderhood",
+        "id": "f1ba-592e-f438-78ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "54a3-2bbd-e83e-38ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "6c51-a1aa-25d3-79b7", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Reinholt's Sharpshooters",
+        "id": "cda0-4248-7cbb-0c71",
+        "hidden": false,
+        "import": true,
+        "targetId": "e287-c9dc-ed34-dd85",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "de41-bdd3-2eb2-4ce9", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Rogue Engine",
+        "id": "1f1c-a290-b3fb-998d",
+        "hidden": false,
+        "import": true,
+        "targetId": "f6cf-8628-a26b-5129",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "16fc-5a80-e20f-1da5", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Saviours of Cinderfall",
+        "id": "1868-f1cd-1f3e-b071",
+        "hidden": false,
+        "import": true,
+        "targetId": "bfa0-c467-a94a-2772",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "015a-ad5c-967c-7a43", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Scions of the Necropolis",
+        "id": "37ed-9b5f-b7fe-e6a2",
+        "hidden": false,
+        "import": true,
+        "targetId": "5081-0bc7-59cf-8b67",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "f6f3-7ac2-953b-10c2", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Seeker of the Dread Dirge",
+        "id": "af35-bf28-db8c-f4ad",
+        "hidden": false,
+        "import": true,
+        "targetId": "d2a6-51db-b240-8c98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "dce9-936d-2b4e-bebb", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Seekers of Silver",
+        "id": "fa71-3ea3-6861-2e93",
+        "hidden": false,
+        "import": true,
+        "targetId": "2aa5-8397-9781-e51c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e249-c4ac-200b-4a9b", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Sigil Convocation",
+        "id": "fb25-043c-a19a-71de",
+        "hidden": false,
+        "import": true,
+        "targetId": "a373-9c92-0c35-fea9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "692b-15b5-f9d5-e69e", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Skulkrik's Loonladz",
+        "id": "44f4-106e-ef9e-6d8c",
+        "hidden": false,
+        "import": true,
+        "targetId": "f342-31ff-fedc-180f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "31a7-45a5-c7ca-6e92", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Sky-Port Profiteers",
+        "id": "c8c4-72d1-1ac7-7203",
+        "hidden": false,
+        "import": true,
+        "targetId": "a468-2f2d-dfef-e7ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "b513-ac01-c3b8-b62b", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Snerk's Trogg-Fer-Hire",
+        "id": "e79c-6c64-4795-9584",
+        "hidden": false,
+        "import": true,
+        "targetId": "b857-b7f9-eaf3-5e24",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "d0a1-c1dd-bb59-a3f1", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Squires of the Everchosen",
+        "id": "e883-a169-58e4-a9df",
+        "hidden": false,
+        "import": true,
+        "targetId": "e32b-4346-1e09-c4fa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "7007-777c-9363-d760", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Stumblefoot Gargant",
+        "id": "93e3-dda5-b03d-016f",
+        "hidden": false,
+        "import": true,
+        "targetId": "553d-aa2e-650b-dbc7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "669f-d760-9374-6912", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Accursed Reflection",
+        "id": "8038-b721-25df-d6dc",
+        "hidden": false,
+        "import": true,
+        "targetId": "a901-4d47-c1b0-f0d1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "1330-5bb5-b164-4b01", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Beast of Castle Sternieste",
+        "id": "88cb-fd04-ec3e-3ab7",
+        "hidden": false,
+        "import": true,
+        "targetId": "3c7c-71c1-e538-f6d9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "e1f2-ef93-9e82-ab8c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Blacktalons",
+        "id": "8d53-df1c-1894-3188",
+        "hidden": false,
+        "import": true,
+        "targetId": "9538-0685-80ec-fb1a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "c0b0-16eb-3d3d-943c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Coven of Thryx",
+        "id": "6d0d-acfb-fbab-9f00",
+        "hidden": false,
+        "import": true,
+        "targetId": "6e14-942d-bcea-98f4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "8185-98e1-29e5-7892", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Crimson Lash",
+        "id": "2a7c-14f0-4828-b3d1",
+        "hidden": false,
+        "import": true,
+        "targetId": "c81b-7dc7-6111-fb8e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "7730-f19f-8bd8-43cc", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Curse-Steel Battery",
+        "id": "6bb5-e56f-22df-c0b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "0aec-7bfa-83ed-762c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "cc7d-22b2-b9fb-c7f0", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Exiled One",
+        "id": "d37e-cd92-6c32-a656",
+        "hidden": false,
+        "import": true,
+        "targetId": "6978-c713-2524-d9ca",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "fe8e-ddcd-7f11-db27", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Horizon Seekers",
+        "id": "2de6-3aac-06db-1248",
+        "hidden": false,
+        "import": true,
+        "targetId": "7710-09c4-e747-bd82",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "7612-f4ae-345d-c9b7", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Horror of Hallow's Watch",
+        "id": "4ef4-8071-b82b-0884",
+        "hidden": false,
+        "import": true,
+        "targetId": "68da-1123-5a07-1739",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "1556-0a05-5291-e333", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Liche's Hand",
+        "id": "83a0-c832-685d-e02b",
+        "hidden": false,
+        "import": true,
+        "targetId": "46ad-b92c-6607-de5c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "6043-9761-3976-2702", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Lost-Song Spirits",
+        "id": "ebb9-657e-2e66-b064",
+        "hidden": false,
+        "import": true,
+        "targetId": "1f81-9130-febd-4dc5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "3a22-e871-c8d5-59e5", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Pustules",
+        "id": "4582-ff99-3310-0493",
+        "hidden": false,
+        "import": true,
+        "targetId": "a40d-83b8-0b97-7a41",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "92e3-275d-b9ba-f765", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Red Revelation",
+        "id": "9ac7-7427-73ca-4ec5",
+        "hidden": false,
+        "import": true,
+        "targetId": "6c9b-a0e5-12a2-9714",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "49b5-137a-4e4f-7e3b", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Scarlet Jury",
+        "id": "5398-7a6f-338c-ed0e",
+        "hidden": false,
+        "import": true,
+        "targetId": "2fce-25f3-9a54-5678",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "83d2-8c16-fccb-0b39", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Shinestealaz",
+        "id": "77d9-867c-ee86-d4e3",
+        "hidden": false,
+        "import": true,
+        "targetId": "9502-9329-b3d7-457e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "aadd-2cf0-5fb3-cc93", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Sorrowmourn Choir",
+        "id": "f65b-e6c6-217e-4fdb",
+        "hidden": false,
+        "import": true,
+        "targetId": "c5ac-763c-9839-c72a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "46b5-fa6f-87c8-7698", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Sternieste Garrison",
+        "id": "78c7-c45b-0ebd-0f3c",
+        "hidden": false,
+        "import": true,
+        "targetId": "4fef-3662-d46b-ed86",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "0825-3838-02f3-c5b6", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Summerking's Entourage",
+        "id": "c5af-3037-f853-1477",
+        "hidden": false,
+        "import": true,
+        "targetId": "3f4e-0f01-50c4-a64d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "16b6-1163-9321-a34c", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "The Twisted Branch",
+        "id": "3659-4ad8-55d6-e3ba",
+        "hidden": false,
+        "import": true,
+        "targetId": "1444-9a9d-d293-499d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "92c2-49db-eae8-7d4e", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Thengin's Grudgesettlers",
+        "id": "5b25-36f4-0633-1074",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ea5-d015-89bb-75cd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "6e35-c34d-625d-8048", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Urrgar's Maulerguts",
+        "id": "8e6b-9d29-f4ee-1fd0",
+        "hidden": false,
+        "import": true,
+        "targetId": "5f23-e169-2e89-42f2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "2603-93f1-3cba-1998", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Valnir's Stormwing",
+        "id": "9dc0-3207-8dc4-f2d5",
+        "hidden": false,
+        "import": true,
+        "targetId": "f253-af3e-87b0-fc98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "4d60-2107-b5ff-cd5b", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Ven Denst's Hounds",
+        "id": "f677-f47d-0cdf-45fc",
+        "hidden": false,
+        "import": true,
+        "targetId": "61d3-ae6b-cda5-4c17",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "9488-ebd9-3326-59d7", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Veremord's Shamblers",
+        "id": "d39d-7344-38f3-c6bf",
+        "hidden": false,
+        "import": true,
+        "targetId": "e9a1-e6eb-fff2-9f52",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "289e-d451-895d-a597", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
+      },
+      {
+        "name": "Volt-Klaw's Enginecoven",
+        "id": "24f9-16d0-0871-9f18",
+        "hidden": false,
+        "import": true,
+        "targetId": "dbcb-a682-e2f6-f4e2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment of Renown", "id": "ffcd-4b24-b14e-11ef", "hidden": false, "primary": true, "targetId": "8a92-4ba8-18b5-8a87"}]
       }
     ],
-    "sharedSelectionEntries": [],
-    "entryLinks": []
+    "sharedSelectionEntries": [
+      {
+        "name": "Big Drogg Fort-Kicka",
+        "id": "b0bb-aad8-a6b5-f075",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Big Drogg Fort-Kicka",
+            "id": "b769-af0f-79fb-b2d0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "336b-dfdd-701c-366d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Gatebreaker Mega-Gargant\nEligible Factions: Bonesplitterz, Flesh-eater Courts, Gloomspite Gitz, Ironjawz, Kruleboyz, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Sons of Behemat, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Big Grikk's Kruleshots",
+        "id": "12d2-7342-8a0a-d4de",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Big Grikk's Kruleshots",
+            "id": "aa99-e04e-993d-d6c0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9349-61be-2780-c478",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Beast-skewer Killbow; 1x Man-skewer Boltboyz unit with 3 models; 1x Man-skewer Boltboyz unit with 3 models; The Beast-skewer Killbow in this Regiment of Renown has the HERO keyword.\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blades of the Hollow King",
+        "id": "8773-86f8-830a-e604",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Blades of the Hollow King",
+            "id": "2283-e505-c047-dc3b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0497-a30b-95be-32e6",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Blades of the Hollow King\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodthirsty Shiver",
+        "id": "19ce-89c8-35dd-9e32",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Bloodthirsty Shiver",
+            "id": "1c10-8fe3-996b-538f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "97c9-b50e-a0ec-3ba2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 2x Akhelian Allopex\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Braggit's Bottle-Snatchaz",
+        "id": "7286-2ee1-1550-45f7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Braggit's Bottle-Snatchaz",
+            "id": "0f60-e4ac-68b9-b953",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4edc-ec32-e6a9-f3da",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Rabble-Rowza; 1x Gobbapalooza; 1x Squig Herd unit with 12 models; 1x Squig Hoppers unit with 10 models\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brand's Oathbound",
+        "id": "da13-f70f-dcd7-5ce6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Brand's Oathbound",
+            "id": "6616-eb7a-866c-c56b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3338-36a7-14a8-1940",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Singri Brand; 1x Gunnar Brand; 1x The Oathsworn Kin\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bundo Whalebiter",
+        "id": "d76e-d07f-c8a1-728f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Bundo Whalebiter",
+            "id": "d49f-e00a-ec7a-99c1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b2cd-a74e-c497-bf46",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Kraken-eater Mega-Gargant\nEligible Factions: Bonesplitterz, Cities of Sigmar, Daughters of Khaine, Gloomspite Gitz, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Ogor Mawtribes, Seraphon, Sons of Behemat, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Casket of Resurrections",
+        "id": "1aa2-6f2f-431e-7a77",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Casket of Resurrections",
+            "id": "f507-04cf-ddde-b3f1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7818-1eb1-c3ca-9553",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Black Coach\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cogfort Raiders",
+        "id": "5dec-1ac1-af28-bd7a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Cogfort Raiders",
+            "id": "ecd5-28bd-960f-8fce",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4c48-4569-78dd-14ff",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Outlaw Conqueror Cogfort\nEligible Factions: Blades of Khorne, Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Flesh-eater Courts, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Craventhrone Executioners",
+        "id": "b1c4-2a34-6ac8-92f5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Craventhrone Executioners",
+            "id": "c1ec-9df4-183d-9a92",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "aed3-5422-fd6e-dbb1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Scriptor Mortis; 5x Craventhrone Guard; 5x Craventhrone Guard\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Da Hurtlin' Hogz",
+        "id": "241f-26e9-1a30-34fb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Da Hurtlin' Hogz",
+            "id": "c665-29e1-6ea9-3fe0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "684c-9c65-18f9-193c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Tuskboss on Maw-grunta; 1x Maw-grunta Gougers\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Da Kountin' Krew",
+        "id": "f041-4261-24ae-3c0a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Da Kountin' Krew",
+            "id": "a22f-b1e8-3404-f2dd",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e94b-79b9-5d74-aa0e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Swampboss Skumdrekk; 2x Hobgrot Slittaz units with 10 models\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dawnrider Lance",
+        "id": "65c5-6335-3c71-e059",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Dawnrider Lance",
+            "id": "98f5-c5d5-38fc-1340",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e00a-a5e9-25c6-4475",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Vanari Lord Regent on Lightcourser; 5x Vanari Dawnriders\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Diseased Revellers",
+        "id": "424f-a2c2-a34e-f9b0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Diseased Revellers",
+            "id": "0da8-891d-0bf8-770d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c5c7-4ee7-0b6c-4c10",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Sloppity Bilepiper, Herald of Nurgle; 2x Beast of Nurgle\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drekki's Privateers",
+        "id": "2ff3-122a-0c26-293b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Drekki's Privateers",
+            "id": "88e7-f8a1-bb5a-0e63",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f45e-7dfe-469b-1739",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Drekki Flynt; 1x Arkanaut Frigate (the Aelsling); 1x Arkanaut Company unit with 10 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Ogor Mawtribes, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drycha's Talons",
+        "id": "5dd8-653a-8eab-8e62",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Drycha's Talons",
+            "id": "7539-118e-14d6-4cad",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f9a5-7554-3fa1-6748",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Drycha Hamadreth; 2x Spite-Revenants with 5 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Elthwin's Thorns",
+        "id": "424e-399f-6fdd-5897",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Elthwin's Thorns",
+            "id": "8975-9110-3ad9-89cb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3b42-059d-c391-91be",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Arch-Revenant; 1x Gossamid Archers unit with 5 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Enforcers of the Tithe",
+        "id": "006c-91e7-3d4d-14c1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Enforcers of the Tithe",
+            "id": "af0a-ad87-c442-d026",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4ab0-77d4-2b42-7f3a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mortisan Ossifector; 10x Mortek Guard; 10x Mortek Guard; 1x Gothizzar Harvester\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Flesh-eater Courts, Gloomspite Gitz, Helsmiths of Hashut, Kharadron Overlords, Khazalite Holds, Kruleboyz, Ogor Mawtribes, Ossiarch Bonereapers, Skaven, Sons of Behemat, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Exile Scavengers",
+        "id": "b9de-8315-cbd3-bb7f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Exile Scavengers",
+            "id": "9d2b-49b9-c784-a006",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4472-6c11-3bbe-1381",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Endrinmaster with Dirigible Suit; 3x Skywardens; 1x Grundstok Gunhauler\nEligible Factions: Beasts of Chaos, Bonesplitterz, Cities of Sigmar, Daughters of Khaine, Gloomspite Gitz, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fjori's Flamebearers",
+        "id": "7457-c280-71b1-5cdb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Fjori's Flamebearers",
+            "id": "2457-61b9-cc96-0823",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "00be-9f51-7a57-b9c2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Auric Hearthguard; 1x Grimhold Exile; 1x Hearthguard Berzerkers; 1x Vulkite Berzerkers with Fyresteel Weapons\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fjori's Vengeance",
+        "id": "66f5-155d-159b-c52e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Fjori's Vengeance",
+            "id": "3a09-8e83-8709-54f4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "338b-0ec8-5f76-58df",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Grimhold Exile; 1x Auric Flamekeeper; 1x Hearthguard Berzerkers\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Godmarked Ascendant",
+        "id": "1e50-6a6e-0711-7bc5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Godmarked Ascendant",
+            "id": "360c-48d6-d398-1d29",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "51da-3762-7d34-a365",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Daemon Prince\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Goroan Scions",
+        "id": "d1d3-4e34-fbc5-b83e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Goroan Scions",
+            "id": "d294-9700-4b6c-256d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7f2d-b376-a455-d8cd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Ogroid Myrmidon; 1x Ogroid Thaumaturge; 3x Ogroid Theridons\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Slaves to Darkness, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gotrek Gurnisson",
+        "id": "a5f5-f8d2-10ac-448f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 270}],
+        "profiles": [
+          {
+            "name": "Gotrek Gurnisson",
+            "id": "9a9d-4fcb-2dd6-7b78",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0727-34a4-3bb2-8863",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Gotrek Gurnisson\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hargax's Pit-Beasts",
+        "id": "81f2-16e4-0143-9c93",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Hargax's Pit-Beasts",
+            "id": "ee57-156a-4640-e8ec",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a043-f98a-4f29-4185",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Fomoroid Crusher; 1x Ogroid Myrmidon; 1x Mindstealer Sphiranx\nEligible Factions: Beasts of Chaos, Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heralds of the Bone-tithe",
+        "id": "3941-8a26-06b2-07e9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Heralds of the Bone-tithe",
+            "id": "a5dd-d968-27aa-3d77",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e664-0177-ca5a-17fa",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Vokmortian, Master of the Bone-tithe; 3x Immortis Guard; 10x Mortek Guard\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heroes of The Jade Abbey",
+        "id": "998d-53f7-0f1b-9969",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Heroes of The Jade Abbey",
+            "id": "482c-4945-64f6-ae61",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d003-14fc-392b-ca6a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 0-1x Edmark Valoran the Manticore Knight; 0-1x Bren Tylis the Renegade Saint; 0-1x Inara Sion the Cleansing Blade; 0-1x Drolf Ironhead the Grizzled Explorer; 0-1x Kelthannor the Forest Prince; 0-1x Jacobus Vyne the Jade Wizard; 0-1x Drasher Vorn the Rampaging Beast; This Regiment of Renown is built during army composition. You must include at least 1 of the units opposite in this regiment and can include 1 of each of them. Add together the points values of each unit you include in this regiment to determine its points cost.; UnitPoints\nEdmark Valoran, the Manticore Knight+110\nBren Tylis, the Renegade Saint+120\nInara Sion, the Cleansing Blade+120\nDrolf Ironhead, the Grizzled Explorer+100\nKelthannor, the Forest Prince+150\nJacobus Vyne, the Jade Wizard+130\nDrasher Vorn, the Rampaging Beast+150\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jerrion's Delegation",
+        "id": "b8ef-ba1f-6dbe-eda6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Jerrion's Delegation",
+            "id": "eeb9-9bc2-9e6f-5a72",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2fce-13cb-5e68-0940",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Marrowscroll Herald; 1x Crypt Ghouls unit with 20 models; 1x Crypt Horrors unit with 3 models; 1x Crypt Flayers unit with 3 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Karahtet's Siege Breaker",
+        "id": "87b2-0d15-5fd0-48dc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Karahtet's Siege Breaker",
+            "id": "ecc3-16c3-afbd-3313",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d505-4405-28b9-e3b3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mortisan Ossifector; 1x Mortek Crawler\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khinerai Death Flight",
+        "id": "fd67-a512-26e9-a08c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Khinerai Death Flight",
+            "id": "532f-b448-ce66-5a2a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "98fa-4bdc-05ab-e61a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Khinerai Heartrenders unit with 5 models; 1x Khinerai Lifetakers unit with 5 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Krittok's Clawpack",
+        "id": "a5b5-bbf2-56b5-4e4b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Krittok's Clawpack",
+            "id": "64b4-d087-a8b7-108f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f4b0-6952-042b-ec7c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Krittok Foulblade; 1x Stormvermin unit with 10 models; 1x Doom-Flayers unit with 2 models; Each unit in this Regiment of Renown has the KRITTOK'S CLAWPACK keyword.\nEligible Factions: Beasts of Chaos, Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Krong The Club",
+        "id": "8a93-600b-b3fc-f303",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Krong The Club",
+            "id": "37e6-a8e0-dc20-0108",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "fc8c-77ba-038f-2c66",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mancrusher Gargant\nEligible Factions: Blades of Khorne, Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Flesh-eater Courts, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lord Skaldior's Chosen",
+        "id": "549c-703e-6dbd-92ef",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Lord Skaldior's Chosen",
+            "id": "b2c0-ab0d-4957-9221",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e27c-4079-22a2-ecfd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Chaos Lord on Daemonic Mount; 1x Chaos Knights unit with 5 models.; 1x Chaos Warriors unit with 10 models.\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mask of the Deceiver",
+        "id": "f11d-642f-6eac-f27a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Mask of the Deceiver",
+            "id": "4088-9616-c18f-a1e8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9c58-94e8-4d41-dcd9",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mask of the Deceiver\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Flesh-eater Courts, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mist-Clad Revellers",
+        "id": "b836-c71e-22bc-129f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Mist-Clad Revellers",
+            "id": "687e-a6ed-5af8-b473",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d0ef-10a2-7c09-0206",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Shardspeaker of Slaanesh; 1x Blissbarb Archers unit with 10 models\nEligible Factions: Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Namarti Shore Raid",
+        "id": "6ca2-1114-983e-674e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Namarti Shore Raid",
+            "id": "aa98-3433-6cf9-0c80",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c665-af66-c85b-5021",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Akhelian Thrallmaster; 1x Namarti Reavers with 10 models; 1x Namarti Thralls with 10 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Neferata's Royal Echelon",
+        "id": "968e-6639-38d7-3c8e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Neferata's Royal Echelon",
+            "id": "3da4-597b-5f03-237a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "737e-43aa-b2d0-d3b6",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Neferata, Mortarch of Blood; 1x Barrow Knights unit with 5 models; 1x Deathrattle Skeletons unit with 10 models; 1x Deathrattle Skeletons unit with 10 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Norgrimm's Rune Throng",
+        "id": "3ace-2d6c-5bb8-00c5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Norgrimm's Rune Throng",
+            "id": "ffc1-3c81-c487-6c00",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8ad5-88a7-f374-dd4d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Runelord; 1x Longbeards; 1x Irondrakes\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nurgle's Gift",
+        "id": "7a27-441e-bc0f-fa3f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Nurgle's Gift",
+            "id": "f0ad-5853-df37-bb29",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "34e6-9eed-91d2-f617",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Nurglings unit with 3 models; Nurglings unit with 3 models\nEligible Factions: Beasts of Chaos, Bonesplitterz, Cities of Sigmar, Daughters of Khaine, Flesh-eater Courts, Gloomspite Gitz, Helsmiths of Hashut, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Ogor Mawtribes, Skaven, Slaves to Darkness, Sons of Behemat, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Odo Godswallow",
+        "id": "19f3-affb-d17a-67d5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Odo Godswallow",
+            "id": "efc6-2907-df62-7252",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8682-d904-4c7d-4d64",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Beast-smasher Mega-Gargant\nEligible Factions: Bonesplitterz, Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Okar's Torrbad",
+        "id": "4519-7165-a661-bc50",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Okar's Torrbad",
+            "id": "da4f-fc88-5770-4d5b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "91f2-bd32-56ef-7612",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Huskard on Stonehorn; 1x Thundertusk Beastriders\nEligible Factions: Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "One-eyed Grunnock",
+        "id": "1648-a5ad-6049-6b1f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "One-eyed Grunnock",
+            "id": "312d-2d7b-2c8d-77f4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "87c2-2f52-5d0e-ad1e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Warstomper Mega-Gargant\nEligible Factions: Beasts of Chaos, Blades of Khorne, Bonesplitterz, Disciples of Tzeentch, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Ironjawz, Kruleboyz, Maggotkin of Nurgle, Ogor Mawtribes, Skaven, Slaves to Darkness, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Phulgoth's Shudderhood",
+        "id": "54a3-2bbd-e83e-38ef",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Phulgoth's Shudderhood",
+            "id": "d3d9-1bb1-ce91-bdc2",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8655-dbcd-4e9f-a934",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Harbinger of Decay; 1x Putrid Blightkings unit with 5 models; 1x Pusgoyle Blightlords unit with 2 models\nEligible Factions: Beasts of Chaos, Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Reinholt's Sharpshooters",
+        "id": "e287-c9dc-ed34-dd85",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Reinholt's Sharpshooters",
+            "id": "27a8-bed8-3557-d0f8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ce33-6967-1749-7ccf",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Fusil-Major on Ogor Warhulk; 1x Ironweld Great Cannon; 10x Freeguild Fusiliers\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rogue Engine",
+        "id": "f6cf-8628-a26b-5129",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Rogue Engine",
+            "id": "4caa-6106-91d1-997c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "fc26-30a2-a9f8-e84a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Outlaw Cannonade Cogfort\nEligible Factions: Blades of Khorne, Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Flesh-eater Courts, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Saviours of Cinderfall",
+        "id": "bfa0-c467-a94a-2772",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Saviours of Cinderfall",
+            "id": "46ec-2622-6a0e-b5db",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d7fa-41e3-4402-39f7",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Callis and Toll; 1x Toll's Companions\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scions of the Necropolis",
+        "id": "5081-0bc7-59cf-8b67",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Scions of the Necropolis",
+            "id": "776b-9b72-25cf-02b1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1167-f272-e3cc-d20c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Katakros, Mortarch of the Necropolis; 1x Immortis Guard unit with 3 models; 1x Immortis Guard unit with 3 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seeker of the Dread Dirge",
+        "id": "d2a6-51db-b240-8c98",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Seeker of the Dread Dirge",
+            "id": "0761-454e-05a5-4441",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "941b-1209-9419-9bf1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Ashen Elder; 1x Dominator Engine with Bane Maces\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seekers of Silver",
+        "id": "2aa5-8397-9781-e51c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Seekers of Silver",
+            "id": "b7ca-0628-08ec-7f96",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9820-6aff-933b-574e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Gaunt Summoner on Disc of Tzeentch; 1x Magister on Disc of Tzeentch; 3x Screamers of Tzeentch\nEligible Factions: Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sigil Convocation",
+        "id": "a373-9c92-0c35-fea9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Sigil Convocation",
+            "id": "5957-3a41-a194-75d0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9424-24e1-a8f7-95c7",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Scinari Calligrave; 1x Sanctum of Amyntok; 1x Hyshian Twinstones; 1x Rune of Petrification; Designer's Note: Including this Regiment of Renown in your army does not stop you from being able to pick a manifestation lore for your army\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skulkrik's Loonladz",
+        "id": "f342-31ff-fedc-180f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Skulkrik's Loonladz",
+            "id": "6f9d-76c9-d86b-f48b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b297-d967-f8ed-46e7",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Loonboss; 1x Moonclan Stabbas unit with 20 models; 1x Loonsmasha Fanatics unit with 5 models\nEligible Factions: Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sky-Port Profiteers",
+        "id": "a468-2f2d-dfef-e7ce",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Sky-Port Profiteers",
+            "id": "3649-5d29-2947-4a75",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "90da-5a51-7f76-4a5c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Codewright; 1x Grundstok Thunderers unit with 5 models; 1x Grundstok Thunderers unit with 5 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Snerk's Trogg-Fer-Hire",
+        "id": "b857-b7f9-eaf3-5e24",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Snerk's Trogg-Fer-Hire",
+            "id": "f740-4f0f-27e3-1f24",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e884-0c43-51a5-8529",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Loonboss; 1x Dankhold Troggoth\nEligible Factions: Beasts of Chaos, Blades of Khorne, Bonesplitterz, Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Gloomspite Gitz, Hedonites of Slaanesh, Idoneth Deepkin, Ironjawz, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Soulblight Gravelords, Stormcast Eternals",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Squires of the Everchosen",
+        "id": "e32b-4346-1e09-c4fa",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Squires of the Everchosen",
+            "id": "cb3b-ed7e-35a3-fdd9",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "64db-6ebe-a353-6ce5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Varghulf Courtier; 3x Morbheg Knights\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Flesh-eater Courts, Hedonites of Slaanesh, Maggotkin of Nurgle, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Stumblefoot Gargant",
+        "id": "553d-aa2e-650b-dbc7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Stumblefoot Gargant",
+            "id": "cf6b-2001-2bb9-dae0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "aa0a-3715-76b8-7f95",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mancrusher Gargant\nEligible Factions: Beasts of Chaos, Blades of Khorne, Bonesplitterz, Cities of Sigmar, Daughters of Khaine, Disciples of Tzeentch, Flesh-eater Courts, Gloomspite Gitz, Hedonites of Slaanesh, Helsmiths of Hashut, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Kruleboyz, Lumineth Realm-lords, Maggotkin of Nurgle, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Seraphon, Skaven, Slaves to Darkness, Soulblight Gravelords, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Accursed Reflection",
+        "id": "a901-4d47-c1b0-f0d1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Accursed Reflection",
+            "id": "8ce7-7b2b-5736-4318",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "df66-af9c-abf3-1f09",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Contorted Epitome; 1x Wheels of Excruciation; 1x Mesmerising Mirror; 1x Dreadful Visage\nEligible Factions: Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Beast of Castle Sternieste",
+        "id": "3c7c-71c1-e538-f6d9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Beast of Castle Sternieste",
+            "id": "802f-f315-0449-6951",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "351e-1df9-35b6-469e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Revenant Draconith\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Blacktalons",
+        "id": "9538-0685-80ec-fb1a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Blacktalons",
+            "id": "3b14-2823-2bbf-f18b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c9b3-2ec4-776e-81b8",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Neave Blacktalon; 1x Lorai, Child of the Abyss; 1x Neave's Companions\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Coven of Thryx",
+        "id": "6e14-942d-bcea-98f4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Coven of Thryx",
+            "id": "b1ce-2474-6854-b71a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "4133-706c-8883-58ee",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Magister; 1x Pink Horrors with 10 models; 1x Burning Sigil of Tzeentch; 1x Tome of Eyes; 1x Daemonic Simulacrum\nEligible Factions: Beasts of Chaos, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Crimson Lash",
+        "id": "c81b-7dc7-6111-fb8e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Crimson Lash",
+            "id": "2f59-ed6b-69cc-56b1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ad1e-6d5c-757b-c98f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x High Gladiatrix; 1x Sisters of Slaughter unit with 10 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Curse-Steel Battery",
+        "id": "0aec-7bfa-83ed-762c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Curse-Steel Battery",
+            "id": "f3f9-4d49-f0b8-1c76",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9af6-411e-276f-bdc1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Daemonsmith; 1x Tormentor Bombard; 1x Deathshrieker Rocket Battery\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Exiled One",
+        "id": "6978-c713-2524-d9ca",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Exiled One",
+            "id": "eb15-be35-d762-9ebb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "fdc9-af80-42b5-1e97",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Skarbrand\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Horizon Seekers",
+        "id": "7710-09c4-e747-bd82",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Horizon Seekers",
+            "id": "7090-0427-f9ac-9f79",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5bbb-af4c-6ede-2507",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Lord-Aquilor.; 1x Vanguard-Hunters.; 1x Vanguard-Palladors with Starstrike Javelins unit with 3 models.\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Horror of Hallow's Watch",
+        "id": "68da-1123-5a07-1739",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Horror of Hallow's Watch",
+            "id": "ed34-6055-b1ca-36fc",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1aa5-9a5f-9a0e-372a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Royal Terrorgheist\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Liche's Hand",
+        "id": "46ad-b92c-6607-de5c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Liche's Hand",
+            "id": "7dad-95c0-5132-30c7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2451-d952-bde2-51e3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Arkhan the Black, Mortarch of Sacrament; 1x Morghast Archai unit with 2 models; 1x Morghast Harbingers unit with 2 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Lost-Song Spirits",
+        "id": "1f81-9130-febd-4dc5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Lost-Song Spirits",
+            "id": "cb5b-e00b-ad12-dec1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7b3d-e5b8-6dec-0e4a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Treelord; 5x Spite-Revenants; 5x Spite-Revenants\nEligible Factions: Flesh-eater Courts, Idoneth Deepkin, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Pustules",
+        "id": "a40d-83b8-0b97-7a41",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Pustules",
+            "id": "e56c-c5e6-ded8-3331",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d807-5fc5-9df1-3787",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Spoilpox Scrivener, Herald of Nurgle; 1x Plaguebearers with 10 models; 1x Feculent Gnarlmaw\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Red Revelation",
+        "id": "6c9b-a0e5-12a2-9714",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Red Revelation",
+            "id": "33a2-e1e3-f890-5432",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9fcc-ca60-46f2-df03",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Slaughterpriest; 10x Bloodreavers; 5x Skullreapers\nEligible Factions: Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Helsmiths of Hashut, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Scarlet Jury",
+        "id": "2fce-25f3-9a54-5678",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Scarlet Jury",
+            "id": "c5be-9676-4079-3bd8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "47dc-553a-24ef-2722",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Grand Justice Gormayne; 1x Royal Decapitator; 10x Cryptguard\nEligible Factions: Cities of Sigmar, Flesh-eater Courts, Ironjawz, Kharadron Overlords, Kruleboyz, Nighthaunt, Ogor Mawtribes, Ossiarch Bonereapers, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Shinestealaz",
+        "id": "9502-9329-b3d7-457e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Shinestealaz",
+            "id": "dfc9-c721-6ee3-86e0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5ba6-9dd6-1ef8-6f4c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Snarlboss; 1x Wolfgit Retinue unit with 2 models; 1x Snarlpack Cavalry unit with 3 models; 1x Snarlpack Cavalry unit with 3 models; 1x Sunsteala Wheelas unit with 2 models\nEligible Factions: Gloomspite Gitz, Ironjawz, Kruleboyz, Ogor Mawtribes, Sons of Behemat",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Sorrowmourn Choir",
+        "id": "c5ac-763c-9839-c72a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Sorrowmourn Choir",
+            "id": "b41c-b7f7-1ed9-b28d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "74c3-d759-87e7-dea3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Lady Olynder, Mortarch of Grief; 1x Dreadscythe Harridans unit with 10 models; 1x Myrmourn Banshees unit with 4 models; 1x Myrmourn Banshees unit with 4 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Sternieste Garrison",
+        "id": "4fef-3662-d46b-ed86",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Sternieste Garrison",
+            "id": "6642-0dda-6341-6397",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "31a5-67ea-7544-90a9",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Mannfred von Carstein, Mortarch of Night; 1x Barrow Guard unit with 10 models; 2x Fell Bats units with 3 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Summerking's Entourage",
+        "id": "3f4e-0f01-50c4-a64d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Summerking's Entourage",
+            "id": "f3fd-f39c-73dc-8a80",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "961f-ed3a-c88e-e3fe",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: Ushoran, Mortarch of Delusion; 1x Cryptguard unit with 10 models; 1x Morbheg Knights unit with 3 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Twisted Branch",
+        "id": "1444-9a9d-d293-499d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "The Twisted Branch",
+            "id": "dca7-05e4-1fdf-4949",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e26e-77e9-fae8-1d73",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Branchwych; 1x The Twistweald unit with 8 models\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thengin's Grudgesettlers",
+        "id": "3ea5-d015-89bb-75cd",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Thengin's Grudgesettlers",
+            "id": "96d8-985b-dec1-13d9",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8994-9960-0649-e469",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Runewright; 1x Clanshields; 1x Oathkeeper Cannon; 1x Clangunners with Thrundok Rifles\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Urrgar's Maulerguts",
+        "id": "5f23-e169-2e89-42f2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Urrgar's Maulerguts",
+            "id": "e97c-d171-d423-3572",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "80de-d7bc-de28-68ac",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Tyrant on Glutthorn; 2x Maulbeast Cavalry\nEligible Factions: Cities of Sigmar, Flesh-eater Courts, Gloomspite Gitz, Helsmiths of Hashut, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Ogor Mawtribes, Ossiarch Bonereapers, Skaven, Slaves to Darkness, Soulblight Gravelords, Stormcast Eternals",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Valnir's Stormwing",
+        "id": "f253-af3e-87b0-fc98",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Valnir's Stormwing",
+            "id": "b138-43b4-109d-4794",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3b1e-f455-964d-be51",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Knight-Draconis; 1x Stormdrake Guard (1 model)\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ven Denst's Hounds",
+        "id": "61d3-ae6b-cda5-4c17",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Ven Denst's Hounds",
+            "id": "6b52-8779-bdaa-df52",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a8dc-c8f1-c2d3-56d4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Galen and Doralia ven Denst; 1x Wildercorps Hunters\nEligible Factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Seraphon, Stormcast Eternals, Sylvaneth",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veremord's Shamblers",
+        "id": "e9a1-e6eb-fff2-9f52",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Veremord's Shamblers",
+            "id": "8815-f734-653d-d643",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "293b-6771-0eca-70ed",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Corpse Cart; 1x Deadwalker Zombies unit with 20 models\nEligible Factions: Flesh-eater Courts, Nighthaunt, Ossiarch Bonereapers, Soulblight Gravelords",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Volt-Klaw's Enginecoven",
+        "id": "dbcb-a682-e2f6-f4e2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Volt-Klaw's Enginecoven",
+            "id": "87ec-2ffc-484a-31d7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0d32-a98c-f621-fcc3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Regiment of Renown", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Composition: 1x Warlock Galvaneer; 1x Warpvolt Scourgers unit with 3 models; 1x Ratling Warpblaster; Each unit in this Regiment of Renown has the VOLT-KLAW'S ENGINECOVEN keyword.\nEligible Factions: Beasts of Chaos, Blades of Khorne, Disciples of Tzeentch, Hedonites of Slaanesh, Maggotkin of Nurgle, Skaven, Slaves to Darkness",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

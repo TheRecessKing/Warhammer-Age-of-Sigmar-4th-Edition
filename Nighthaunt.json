@@ -3,223 +3,1485 @@
     "name": "Nighthaunt",
     "id": "1c38-f676-d403-f900",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "eed8-489a-2866-5e2b", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "506d-00a6-9c3f-4a97", "importRootEntries": true, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Nighthaunt - Library", "id": "ccc0-ac29-777b-3ebd", "importRootEntries": false, "targetId": "1a00-0c68-0e2d-d776", "type": "catalogue"},
+      {"name": "۞ Regiments of Renown", "id": "48dc-ed47-d534-586f", "importRootEntries": false, "targetId": "8918-bd44-e80c-b168", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ascension", "id": "8b68-c77a-ecb9-d3d7", "importRootEntries": false, "targetId": "d1b3-d1b4-0a83-0f2c", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Blighted Wilds", "id": "8691-e634-2047-86b7", "importRootEntries": false, "targetId": "04c7-c4c0-86ff-0e76", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ravaged Coast", "id": "289c-ab5e-12ba-682a", "importRootEntries": false, "targetId": "9449-158c-1315-ceb9", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "eed8-489a-2866-5e2b",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Nighthaunt",
+        "id": "2a97-3c44-09fc-4194",
+        "hidden": false,
+        "import": true,
+        "targetId": "fc15-71b7-58dd-20c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "1fe5-7687-0f0e-9c56", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "506d-00a6-9c3f-4a97",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Manifestation Lore",
+        "id": "bec7-8245-688e-9da4",
+        "hidden": false,
+        "import": true,
+        "targetId": "e3f2-ebfd-ea69-318d",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "bba2-961c-778c-04c3", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "ccc0-ac29-777b-3ebd",
-        "name": "Nighthaunt - Library",
-        "targetId": "1a00-0c68-0e2d-d776",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "7567-5a6a-5526-13f1",
+        "hidden": false,
+        "import": true,
+        "targetId": "39e3-7c29-4f66-fff1",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "6c76-3ddc-56ca-6845", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "48dc-ed47-d534-586f",
-        "name": "۞ Regiments of Renown",
-        "targetId": "8918-bd44-e80c-b168",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Battle Formations",
+        "id": "da16-e772-cb91-d3e5",
+        "hidden": false,
+        "import": true,
+        "targetId": "b893-78c6-5c3a-5c68",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "461b-2eeb-8a2b-c98a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "8b68-c77a-ecb9-d3d7",
-        "name": "✦ Path to Glory - Ascension",
-        "targetId": "d1b3-d1b4-0a83-0f2c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Crimes of the Condemned",
+        "id": "8e90-ea5f-159f-49f3",
+        "hidden": false,
+        "import": true,
+        "targetId": "6017-f046-e196-590a",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "993c-5850-ac48-4003", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "8691-e634-2047-86b7",
-        "name": "✦ Path to Glory - Blighted Wilds",
-        "targetId": "04c7-c4c0-86ff-0e76",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Awlrach the Drowner",
+        "id": "9987-7edd-e324-a0a5",
+        "hidden": false,
+        "import": true,
+        "targetId": "51ba-1787-21cf-4456",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bd4c-713d-16d4-f199", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
       },
       {
-        "id": "289c-ab5e-12ba-682a",
-        "name": "✦ Path to Glory - Ravaged Coast",
-        "targetId": "9449-158c-1315-ceb9",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Black Coach",
+        "id": "c677-76d1-8302-0d7c",
+        "hidden": false,
+        "import": true,
+        "targetId": "e0a9-b3bc-f85f-9c3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3e21-4b7b-e38b-c13c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bladegheist Revenants",
+        "id": "94b8-ab64-a470-6022",
+        "hidden": false,
+        "import": true,
+        "targetId": "201d-45af-2fa9-c7be",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2138-1b3a-a777-770f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cairn Wraith",
+        "id": "8b39-ae75-72de-a6bf",
+        "hidden": false,
+        "import": true,
+        "targetId": "d61e-92a4-9224-74f6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7ec3-8a32-4c3d-19eb", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "d6d0-b505-8ac8-b359", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1579-8b63-4d6b-b579", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Chainghasts",
+        "id": "a419-d388-301e-ac18",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a02-3d0d-4cd9-96b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e574-7f5a-9c43-5f42", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chainrasps",
+        "id": "f57b-fe88-41aa-4d48",
+        "hidden": false,
+        "import": true,
+        "targetId": "e54f-471b-5892-8e05",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "68f0-8804-2a79-4754", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Craventhrone Guard",
+        "id": "a728-3bdf-89b6-6d56",
+        "hidden": false,
+        "import": true,
+        "targetId": "c459-4a0a-2941-93a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "00eb-180c-3543-7096", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadblade Harrows",
+        "id": "4df0-296b-d00d-3f32",
+        "hidden": false,
+        "import": true,
+        "targetId": "500d-d44a-c432-7c32",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2ba8-250f-07c5-6ee9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadscythe Harridans",
+        "id": "0dc2-8279-f6e3-f180",
+        "hidden": false,
+        "import": true,
+        "targetId": "0e7b-1a83-80d6-c4af",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "aa5f-0cef-022b-d92b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Glaivewraith Stalkers",
+        "id": "ec67-1d1d-537b-4666",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fb5-bd91-de04-35ad",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "67f6-1ed2-f131-7650", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grimghast Reapers",
+        "id": "a38d-2843-a8e8-7613",
+        "hidden": false,
+        "import": true,
+        "targetId": "399e-07fd-c276-9969",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ef67-4d02-022d-ea5b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Guardian of Souls",
+        "id": "0a9a-1954-cfeb-30f5",
+        "hidden": false,
+        "import": true,
+        "targetId": "d631-fa19-3bd1-1105",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fe78-5251-3b8e-e627", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ef97-55f4-f8b9-3398", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "dc0e-68a3-b9b7-c1cb", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hexwraiths",
+        "id": "d27a-c556-4003-8e7e",
+        "hidden": false,
+        "import": true,
+        "targetId": "794c-886b-923b-8b3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ba0c-5a60-a61b-5737", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Knight of Shrouds",
+        "id": "aff4-624a-bdb8-6849",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b64-943b-4723-c0ec",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3a57-7f31-4eef-e577", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c42c-4fe7-daa0-6de9", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "9355-90b2-bff6-cdb5", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Knight of Shrouds on Ethereal Steed",
+        "id": "b309-d237-d5ab-74ee",
+        "hidden": false,
+        "import": true,
+        "targetId": "c272-624e-921e-356d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c112-3dbe-76fc-6c91", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "853e-a486-d77e-8f1e", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "71f0-a743-98d4-75af", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Krulghast Cruciator",
+        "id": "f62c-7d0e-d5e5-2849",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d4d-503a-a928-fc81",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d6c5-4a10-dc34-cf07", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b288-e3f7-870e-6eee", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b0d3-cf2e-e63b-6511", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Kurdoss Valentian, the Craven King",
+        "id": "756a-9ab3-3b1b-b36a",
+        "hidden": false,
+        "import": true,
+        "targetId": "a703-0996-9262-3c35",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "900e-c63d-7737-cd2f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lady Olynder, Mortarch of Grief",
+        "id": "9902-d004-1966-29ae",
+        "hidden": false,
+        "import": true,
+        "targetId": "38a2-8d68-3f33-5eea",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bca5-190b-c35a-a1ed", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lord Executioner",
+        "id": "f0df-3b3f-e172-fffc",
+        "hidden": false,
+        "import": true,
+        "targetId": "b533-bb29-83c9-0673",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e048-1246-ce14-bfd5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2765-c5ae-892c-a66d", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bbdd-033d-4141-2dfb", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord Vitriolic",
+        "id": "dcec-d4f5-b9f1-1412",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b2e-652c-684d-766b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "067b-36c1-3d7e-6e82", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7d74-5d89-b360-351a", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0186-f99b-bccd-1055", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Mortalis Terminexus",
+        "id": "e609-a8d2-739c-2f1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "b602-e49e-4fed-5390",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "bb26-e98a-f6d9-263e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "fd70-9353-c25e-a10b", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Myrmourn Banshees",
+        "id": "716c-c605-b620-3b55",
+        "hidden": false,
+        "import": true,
+        "targetId": "0744-4849-bd34-947f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7299-dee1-2d52-41bc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "3262-85a7-b9be-73f7",
+        "hidden": false,
+        "import": true,
+        "targetId": "02ee-e33c-3140-4733",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2134-3b40-b7f1-78fb", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Nexus of Grief",
+        "id": "4769-44d6-d0a7-8d23",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a16-2c63-e142-803d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "ecff-fb73-4a43-c310", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Pyregheists",
+        "id": "ed6f-a134-c409-5b0e",
+        "hidden": false,
+        "import": true,
+        "targetId": "552a-1e09-4a7c-ec8a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8b28-0838-bc9d-6b1e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Reikenor the Grimhailer",
+        "id": "edad-1c73-3318-fedf",
+        "hidden": false,
+        "import": true,
+        "targetId": "5664-2b51-9975-232a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "858a-f1ca-9dbc-6b0b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Black Coach",
+        "id": "3ed7-901b-9fe0-c0b7",
+        "hidden": false,
+        "import": true,
+        "targetId": "d3a0-2975-e9ea-6753",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e129-bef7-4177-8a3d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Spirit Hosts",
+        "id": "45b1-8565-b003-8def",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a59-2ea5-ef58-8f79",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0015-88a8-b50f-9d69", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Black Coach",
+        "id": "3ec6-bb57-5935-3f94",
+        "hidden": false,
+        "import": true,
+        "targetId": "64f1-22ee-b612-b621",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0d3f-1f1c-4347-a08c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Kurdoss Valentian, the Craven King",
+        "id": "d85c-05ae-2957-3752",
+        "hidden": false,
+        "import": true,
+        "targetId": "e1a6-56e0-4f3f-70c9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3b5a-da05-61ac-82f4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scriptor Mortis",
+        "id": "0cbf-dec3-29a9-69d6",
+        "hidden": false,
+        "import": true,
+        "targetId": "21f7-7355-c6c4-a541",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "401a-93f1-e34b-1ba2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "af1e-00ab-d162-f84b", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f05a-49cb-21de-9a69", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Shyish Reaper",
+        "id": "5eeb-2461-7a9a-9a96",
+        "hidden": false,
+        "import": true,
+        "targetId": "a600-b6ec-86d7-84ac",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "8dee-b8b0-99f9-5c97", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "37d8-df7a-967b-de38", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Spirit Hosts",
+        "id": "d251-d8ea-4d0e-1aa1",
+        "hidden": false,
+        "import": true,
+        "targetId": "f92a-473f-0cae-e126",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "89f3-80ee-ded9-e04e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spirit Torment",
+        "id": "988c-7b7a-c2c5-3a57",
+        "hidden": false,
+        "import": true,
+        "targetId": "7501-094c-65b5-39a0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cbdf-02c7-d783-e251", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0619-94c6-23ca-0225", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f72e-ab44-e6dd-31cb", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Headsmen's Curse",
+        "id": "6d78-24b5-4cf8-e7bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "d576-4c9c-29b4-8ad1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fb22-a0c5-c360-cda1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thorns of the Briar Queen",
+        "id": "22b6-669c-5292-5a1d",
+        "hidden": false,
+        "import": true,
+        "targetId": "c180-62b2-ac1c-b2f7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d7be-4001-248b-4617", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tomb Banshee",
+        "id": "0efb-be17-05c3-f839",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e16-c8ab-002b-7617",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6716-9b14-9dc7-c89f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7f25-011d-58a0-7c7c", "hidden": false, "import": true, "targetId": "6c4a-27e0-8f06-670c", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4f5b-a102-0547-5cc4", "hidden": false, "import": true, "targetId": "bfa3-c659-d6bf-255e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vault of Souls",
+        "id": "9952-5e32-d094-8ac0",
+        "hidden": false,
+        "import": true,
+        "targetId": "5bd1-e994-abcc-7933",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "9cc4-df4c-4d6e-8182", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "79c7-5427-2805-7f09", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "2efb-3c6b-96ff-c3bc",
         "name": "Battle Traits: Nighthaunt",
-        "type": "upgrade",
-        "hidden": false,
+        "id": "fc15-71b7-58dd-20c5",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "5b6b-fc8f-f2c8-1af1",
-            "type": "min",
-            "value": 1,
+            "id": "bf0a-b522-d152-c0d5",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "bb1c-e813-c429-e750",
-            "type": "max",
-            "value": 1,
+            "id": "e4e8-eefa-fd4f-f9dd",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "9f4f-801a-ce3b-6b85",
-            "name": "Nighthaunt Battle Traits",
+            "name": "ETHEREAL",
+            "id": "5521-69cb-33b6-a8d2",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Ignore negative modifiers to save rolls for friendly NIGHTHAUNT units, excluding Nagash.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ETHEREAL TRANSLOCATION",
+            "id": "9ea4-83ca-9856-12d8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly NIGHTHAUNT unit that is not in combat to use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Nighthaunt."
-              }
+                "$text": "Remove that unit from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
-          }
-        ]
-      }
-    ],
-    "entryLinks": [
-      {
-        "id": "4266-d9ac-8fd0-f560",
-        "name": "Battle Traits: Nighthaunt",
-        "hidden": false,
-        "import": true,
-        "targetId": "2efb-3c6b-96ff-c3bc",
-        "type": "selectionEntry",
-        "categoryLinks": [
+          },
           {
-            "id": "170d-5f96-a8e1-532d",
-            "name": "Configuration",
+            "name": "MOUNTING DREAD",
+            "id": "33ea-892d-2a55-b993",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
-          }
-        ]
-      },
-      {
-        "id": "05fe-6f40-7b23-03cc",
-        "name": "Battle Formation",
-        "hidden": false,
-        "import": true,
-        "targetId": "693b-6f43-2833-1512",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract the current battle round number from the control scores of enemy units while they are in combat with any friendly NIGHTHAUNT units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
           {
-            "id": "208b-e05c-a938-ed5a",
-            "name": "Configuration",
+            "name": "SEPULCHRAL APPARITIONS",
+            "id": "cb27-4084-6bb0-46df",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If there is a friendly Nexus of Grief on the battlefield, you can set up up to 2 additional Nexuses of Grief on the battlefield. Each must be set up wholly outside enemy territory, more than 3\" from all objectives and other terrain features, and more than 12\" from all other friendly Nexuses of Grief.\n\nDesigner's Note: The original Nexus of Grief is set up in Step 1 of the deployment phase using the 'Deploy Faction Terrain' ability. This ability allows you to set up a second and third such terrain feature and is used in Step 3 of the deployment phase, after armies have been deployed.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
           }
         ]
       }
     ],
     "sharedSelectionEntryGroups": [
       {
-        "id": "693b-6f43-2833-1512",
-        "name": "Battle Formation",
-        "hidden": false,
+        "name": "Manifestation Lore",
+        "id": "e3f2-ebfd-ea69-318d",
         "collective": false,
+        "hidden": false,
         "import": true,
         "constraints": [
           {
-            "id": "7655-fd1a-52a9-f227",
-            "type": "max",
-            "value": 1,
+            "id": "09ec-d2d4-b159-4857",
             "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "parent",
             "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
-          },
-          {
-            "id": "b757-976a-125f-5b31",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "parent",
-            "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
-          },
-          {
-            "id": "3609-eaa0-22ce-32dc",
             "type": "max",
-            "value": 1,
+            "value": 1
+          },
+          {
+            "id": "29fa-4020-6c33-cfc1",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "selectionEntries": [
           {
-            "id": "c8f6-10c4-d05f-0f8c",
-            "name": "Nighthaunt Battle Formation (Placeholder)",
-            "type": "upgrade",
-            "hidden": false,
+            "name": "Infernal Sorceries",
+            "id": "701e-cd43-7039-5c5a",
             "collective": false,
+            "hidden": false,
             "import": true,
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "df1c-9cfa-2ada-6b99",
-                "value": 0
-              }
-            ],
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
             "profiles": [
               {
-                "id": "4d79-6f13-2737-4b76",
-                "name": "Nighthaunt Battle Formation (Placeholder)",
+                "name": "SUMMON SHYISH REAPER",
+                "id": "c0aa-0b52-8f04-ee92",
                 "hidden": false,
-                "typeId": "0f83-b827-0d7c-0997",
-                "typeName": "Ability (Passive)",
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
                 "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
                   {
-                    "name": "Keywords",
-                    "typeId": "7d47-42fb-682d-b9a3",
-                    "$text": "-"
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Shyish Reaper on the battlefield, pick a friendly NIGHTHAUNT WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
                   },
                   {
                     "name": "Effect",
-                    "typeId": "6966-e542-1f6d-1e32",
-                    "$text": "Replace with Nighthaunt Battle Formations."
-                  }
+                    "$text": "Set up a Shyish Reaper wholly within 12\" of and visible to the caster and more than 9\" from all enemy units.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON MORTALIS TERMINEXUS",
+                "id": "2451-27fd-4131-2696",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Mortalis Terminexus on the battlefield, pick a friendly NIGHTHAUNT WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Mortalis Terminexus wholly within 18\" of the caster and visible to them.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON VAULT OF SOULS",
+                "id": "0e05-6ad4-a3d6-1371",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Vault of Souls on the battlefield, pick a friendly NIGHTHAUNT WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Vault of Souls wholly within 18\" of the caster and visible to them.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "39e3-7c29-4f66-fff1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "ba06-eae8-8bed-c498",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "cba9-6a7d-9525-85a5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Lore of the Underworlds",
+            "id": "7f83-dfcd-6496-235a",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "FELL BLADES",
+                "id": "b787-74c9-20ae-c96f",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly NIGHTHAUNT WIZARD to cast this spell, pick a visible friendly NIGHTHAUNT unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, each time the target uses a FIGHT ability, if all of its attacks targeted the same enemy unit, after that ability has been resolved, subtract 1 from save rolls for that enemy unit for the rest of the turn.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "WRENCH SOULS",
+                "id": "8d8f-200e-c3b7-69d2",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly NIGHTHAUNT WIZARD to cast this spell, pick a visible friendly non-HERO NIGHTHAUNT INFANTRY unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "The target can immediately use the 'Normal Move' or 'Retreat' ability as if it were your movement phase.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "CHAINS OF DEATH",
+                "id": "854d-345e-06af-4e50",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly NIGHTHAUNT WIZARD to cast this spell, pick a visible enemy HERO unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "The target has STRIKE-LAST for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battle Formations",
+        "id": "b893-78c6-5c3a-5c68",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "2d2c-1349-4fa8-fb58",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "b224-e2c0-bce1-0ac6",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "0895-7f20-8333-df77",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Hungry Nexus",
+            "id": "2492-920a-f434-835f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "GREEDY FOR SOULS",
+                "id": "f1c6-1426-f777-b84d",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), End of Enemy Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a friendly Nexus of Grief to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, the target has a Move characteristic of 3\". It can immediately move up to 3\" and can move into combat but cannot end that move on a terrain feature or within 3\" of an objective.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Deathrust Gheists",
+            "id": "8c39-f29b-6f46-57a0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BLADES OF ETERNAL RUST",
+                "id": "a4b9-4832-b528-df56",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an enemy unit that is in combat with any friendly NIGHTHAUNT units to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Subtract 1 from save rolls for the target for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Death Stalkers",
+            "id": "ef74-4cfb-4ddb-35fa",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THERE IS NO ESCAPE",
+                "id": "f0db-2f2b-83a0-e3b4",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "If there is not a condemned enemy unit on the battlefield, pick an enemy unit to be condemned.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the battle, add 1 to the Rend characteristic of melee weapons used for attacks made by friendly NIGHTHAUNT units that target the condemned enemy unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Shrieker Host",
+            "id": "206a-9d9a-d68a-cbf7",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "PETRIFY",
+                "id": "eb7a-b871-9a16-e92a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a friendly NIGHTHAUNT HERO to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, enemy units cannot use RETREAT abilities while they are in combat with the target.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Royal Procession",
+            "id": "7915-672a-1e41-6fe3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "LETHAL RANCOUR",
+                "id": "0012-4a37-53da-a8bc",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick up to 2 friendly NIGHTHAUNT units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "The targets' melee weapons have Anti-charge (+1 Rend) for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Quicksilver Gheists",
+            "id": "4aa5-e8bc-2014-4a31",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VANISH AND REAPPEAR",
+                "id": "5775-b469-949b-8027",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a friendly NIGHTHAUNT unit that is in combat to use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice. The unit using this ability can move a distance up to its Move characteristic added to the roll. It can pass through other models and the combat ranges of enemy units, and it can end that move in combat.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "Core, Move", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heroic Traits",
+        "id": "6c4a-27e0-8f06-670c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "3978-6106-3656-9657",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c0af-bfaa-32ff-583f",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "RULER OF THE SPECTRAL HOSTS",
+            "id": "21f3-de78-1584-f1e7",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "RULER OF THE SPECTRAL HOSTS",
+                "id": "3419-b9b5-434c-259b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick up to 3 friendly non-HERO NIGHTHAUNT units wholly within 12\" of this unit to be the targets.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a D3 for each target. On a 2+:\nIf the target is damaged, Heal (X) the target, where X is an amount equal to the roll.\nIf the target is not damaged, return a number of slain models to it with a combined Health characteristic of up to X, where X is an amount equal to the roll.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DEATHLY POSSESSOR",
+            "id": "0166-43e2-4de1-6e34",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DEATHLY POSSESSOR",
+                "id": "5474-4f3d-bec9-cc27",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick an enemy HERO in combat with this unit to be the target, then pick another enemy unit within the target's combat range to be the victim.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice. On a 3+, pick 1 of the target's melee weapons. Immediately resolve combat attacks for the target with that weapon against the victim.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "SHADOWY AURA",
+            "id": "8d36-f5d1-d8c6-8536",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SHADOWY AURA",
+                "id": "149e-b7a5-fd67-46f3",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "While they are wholly within 6\" of this unit, friendly NIGHTHAUNT INFANTRY and CAVALRY units are not visible to enemy units more than 9\" from them.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "bfa3-c659-d6bf-255e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "e14e-ece9-8dee-9702",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "21b6-55fd-e6f7-b0eb",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "STAVE OF SUFFERING",
+            "id": "4372-4407-2687-325c",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "STAVE OF SUFFERING",
+                "id": "432d-3940-0848-25c2",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "While this unit is within 12\" of any damaged enemy units or enemy units that have had any models slain, add 1 to casting rolls for friendly NIGHTHAUNT units while they are wholly within 12\" of this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TOMBSTONE OF THE PENITENT",
+            "id": "def1-daf9-80a6-f188",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TOMBSTONE OF THE PENITENT",
+                "id": "c4f4-7cca-d765-74e3",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to the Attacks characteristic of this unit's melee weapons for each non-FACTION TERRAIN terrain feature that is being contested by friendly units, to a maximum of 8.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "AMULET OF WAKING NIGHTMARES",
+            "id": "14bf-5698-da81-4b0d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "AMULET OF WAKING NIGHTMARES",
+                "id": "7854-9a42-9848-d77b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an enemy HERO within 18\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice. On a 3+, for the rest of the turn, the target cannot be affected by the 'Guarded Hero' ability or the 'Obscuring' terrain ability.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BRAZIER OF NAGASHIZZAR",
+            "id": "7016-6447-37f9-42dd",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BRAZIER OF NAGASHIZZAR",
+                "id": "4e63-098a-82b5-1baf",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Reaction: You declared the '%000009837Redeploy%' command for a friendly %000011651NIGHTHAUNT INFANTRY% unit wholly within 12\" of this unit - Movement Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "LIGHTSHARD OF THE HARVEST MOON",
+            "id": "b13b-b3eb-0828-e868",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "LIGHTSHARD OF THE HARVEST MOON",
+                "id": "92e4-22a1-c336-a8f7",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If this unit is in combat, add 1 to the Attacks characteristic of melee weapons used by friendly NIGHTHAUNT units while they are wholly within 12\" of this unit for the rest of the turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "MIRROR OF ECHOING FAILURES",
+            "id": "6890-7c30-0703-3569",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MIRROR OF ECHOING FAILURES",
+                "id": "005c-f59a-d820-df7c",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Reaction: Opponent declared a SPELL or PRAYER ability for a WIZARD or PRIEST within 12\" of this unit - Hero Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "Pick each enemy WIZARD and PRIEST within 12\" of this unit to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a D3. On a 2+, for the rest of the phase:\nSubtract 1 from casting rolls and chanting rolls for the targets.\nEach time any of the targets fails to cast a spell or chant a prayer, inflict 1 mortal damage on that target.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TOME OF THE RESTLESS CRYPTS",
+            "id": "999f-cab3-a738-16e8",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TOME OF THE RESTLESS CRYPTS",
+                "id": "4143-cf66-e02e-44be",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If there are fewer than 3 friendly Nexuses of Grief on the battlefield, set up a Nexus of Grief within 3\" of a friendly NIGHTHAUNT unit, more than 3\" from all objectives and enemy units, more than 1\" from all other terrain features, and more than 12\" from all other friendly Nexuses of Grief.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ETHEREAL FETTERS",
+            "id": "60c8-4ed0-1c7e-b81e",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ETHEREAL FETTERS",
+                "id": "89a0-a3b6-fb11-16f6",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, if possible, this unit must be picked to be the target of pile-in moves made by the target.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "URN OF DESPONDENCY",
+            "id": "fe2c-e48c-08ad-0b64",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "URN OF DESPONDENCY",
+                "id": "a62f-0180-8fe6-3f63",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Spend up to 3 rage dice. If your opponent's fury level is lower than yours, they must increase their fury level by 1, to a maximum of 7.\n\nThen, roll XD6, where X is the number of rage dice spent. This unit can move a distance in inches up to the roll but must end that move in combat with a damaged enemy unit and/or an enemy unit that has fewer models than its starting size.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Crimes of the Condemned",
+        "id": "6017-f046-e196-590a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "00e6-ca19-8156-1154",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d71d-0b1d-6e63-3d13",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "VOCIFEROUS DEFAMERS",
+            "id": "675d-ec46-c9a5-0df9",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VOCIFEROUS DEFAMERS",
+                "id": "65a2-8a1d-c4c6-507e",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to casting rolls for friendly NIGHTHAUNT WIZARDS while they are wholly within 12\" of and visible to this unit. Add 2 to casting rolls instead if this unit is also in combat with an enemy WIZARD or PRIEST.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BACKSTABBING BETRAYERS",
+            "id": "f1d7-5240-242e-8e77",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BACKSTABBING BETRAYERS",
+                "id": "1751-0ce4-4c30-c509",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to the Attacks characteristic of this unit's melee weapons while it is more than 12\" from all other friendly Nighthaunt units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "COWARDS AND DESERTERS",
+            "id": "e931-262c-80fc-fc46",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "COWARDS AND DESERTERS",
+                "id": "8594-658e-df2c-c2d6",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870Fight ability% for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "After that FIGHT ability has been resolved, roll a dice. You can spend 1 rage dice. If you do:\nAdd 1 to the roll.\nIf your opponent's fury level is lower than yours, they must increase their fury level by 1, to a maximum of 7\n.\nOn a 3+, this unit can move a distance up to its Move characteristic. It can move through the combat ranges of enemy units but cannot end that move in combat.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
                 ]
               }
             ]

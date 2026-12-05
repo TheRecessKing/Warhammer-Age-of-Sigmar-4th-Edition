@@ -3,109 +3,658 @@
     "name": "Kruleboyz - Murkvast Menagerie",
     "id": "43eb-56df-beec-38bc",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "3af7-928a-0f42-e187", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "8879-aab3-1a85-d5c8", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Kruleboyz - Library", "id": "5d1c-2a5d-72bd-63a4", "importRootEntries": false, "targetId": "0380-505d-52cf-14ba", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "3440-715c-392e-ee69", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "3af7-928a-0f42-e187",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Murkvast Menagerie",
+        "id": "b3a5-1949-96fe-28b3",
+        "hidden": false,
+        "import": true,
+        "targetId": "ebeb-b8be-1c89-5e71",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "bf6e-04f4-9ca5-6bf1", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "8879-aab3-1a85-d5c8",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "e817-af06-f6ff-6cc2",
+        "hidden": false,
+        "import": true,
+        "targetId": "c1dd-c51e-7b1b-5212",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "8720-71b9-3781-c40c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "5d1c-2a5d-72bd-63a4",
-        "name": "Kruleboyz - Library",
-        "targetId": "0380-505d-52cf-14ba",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "d82b-4f64-6439-cef2",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a94-470c-5073-06be",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "2b26-d16e-19d8-8dd0", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "3440-715c-392e-ee69",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Beast-skewer Killbow",
+        "id": "e4ff-16d3-25fa-2fe5",
+        "hidden": false,
+        "import": true,
+        "targetId": "a3f7-25b5-7473-3dac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9735-1f6d-a2b3-421f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Breaka-boss on Mirebrute Troggoth",
+        "id": "3254-7760-56da-2f0f",
+        "hidden": false,
+        "import": true,
+        "targetId": "c8cc-7b68-c949-2055",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8f2d-8fe3-fc56-eca0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3042-4f6c-90b7-89c9", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2ebe-9d7c-fe39-600d", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Da Kunnin' Krew",
+        "id": "dd40-edf1-9fad-53b7",
+        "hidden": false,
+        "import": true,
+        "targetId": "d2af-c345-a4f8-ebe2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7cc4-29aa-029b-0244", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Daggok's Stab-ladz",
+        "id": "f55b-f716-c670-d3fd",
+        "hidden": false,
+        "import": true,
+        "targetId": "1432-d5ff-bca3-3d5d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7033-c4d0-2004-b672", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Foot of Gork",
+        "id": "8481-3e18-adf6-ab0b",
+        "hidden": false,
+        "import": true,
+        "targetId": "d59c-3cf8-10e9-1f99",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "d0e2-3c88-026e-f84b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Gobsprakk, the Mouth of Mork",
+        "id": "9bfb-4851-93a2-9dc1",
+        "hidden": false,
+        "import": true,
+        "targetId": "6675-14ed-b35e-c7ee",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cee3-8286-89b2-f5ab", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gork-Roara",
+        "id": "74d8-fab5-8332-4d25",
+        "hidden": false,
+        "import": true,
+        "targetId": "dc02-3fea-e135-582a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "8ec1-22d7-40b6-1d17", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Gutrippaz",
+        "id": "4196-c2a4-6e7e-1985",
+        "hidden": false,
+        "import": true,
+        "targetId": "52a3-64f2-23b8-75cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0c84-d60a-1aaa-7e72", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hobgrot Slittaboss",
+        "id": "3e3d-0719-2dee-994f",
+        "hidden": false,
+        "import": true,
+        "targetId": "7faf-e4bb-b67f-26da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8e78-5db6-21b0-d6d4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5afa-6e0e-acbd-6d77", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8659-76e3-ebc6-8005", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hobgrot Slittaz",
+        "id": "d552-f6db-f0eb-2fa8",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e8b-5d86-9bf3-ddd3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "65b0-c222-354e-36fc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Killaboss on Corpse-rippa Vulcha",
+        "id": "4036-5164-2840-575e",
+        "hidden": false,
+        "import": true,
+        "targetId": "2310-2090-5cd2-df85",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5a5a-1757-2f63-c620", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "9d48-b640-3102-fa30", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "9de3-0409-5eea-1118", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Killaboss on Great Gnashtoof",
+        "id": "668a-fafa-b4e6-8d40",
+        "hidden": false,
+        "import": true,
+        "targetId": "0856-2167-ba7c-b98a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "69d4-f3c3-ee00-ea84", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6b4c-e5b9-ce77-414f", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0b15-fda6-6c07-e55b", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Killaboss with Stab-grot",
+        "id": "0774-38b4-2188-c43b",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d8a-5c57-fb76-00fe",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7209-aab9-1f1a-10a6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "4029-1f6e-7a27-b36b", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "02b1-bbb7-a43e-b373", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "b1ad-c73d-0d3e-07ff",
+        "hidden": false,
+        "import": true,
+        "targetId": "4163-3281-52b2-56f2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "abd8-4d75-32bc-8916", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Man-skewer Boltboyz",
+        "id": "a9c1-64ec-f4cc-bffd",
+        "hidden": false,
+        "import": true,
+        "targetId": "7d7f-73ec-c50c-964f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0562-cb11-dbac-d1cc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Marshcrawla Sloggoth",
+        "id": "9568-932c-4721-1ce4",
+        "hidden": false,
+        "import": true,
+        "targetId": "6cec-b6d2-6dbf-c598",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8b2a-913b-9816-745b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Monsta-killaz",
+        "id": "b732-8a25-c472-e2e7",
+        "hidden": false,
+        "import": true,
+        "targetId": "07b8-4502-8554-16e8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3667-b56a-161c-de29", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Morkspit Marsh",
+        "id": "8b78-9a5c-7401-6bb9",
+        "hidden": false,
+        "import": true,
+        "targetId": "2232-30f5-05c8-05d6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "b1ac-02a3-114b-dd26", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Murknob with Belcha-banna",
+        "id": "1d03-53f0-3a16-16ef",
+        "hidden": false,
+        "import": true,
+        "targetId": "840b-beb0-af54-7478",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d9e8-8da1-b2c7-688f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "9300-4451-c7a9-0d82", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "e49c-6a8f-68b4-0cc4", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Killaboss on Great Gnashtoof",
+        "id": "9773-6d0c-88dd-d810",
+        "hidden": false,
+        "import": true,
+        "targetId": "fb65-2f89-2965-0e2e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b302-2bd3-069e-eb1e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "4472-beb8-d40b-6918", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "55e9-ee75-140b-3721", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Killaboss with Stab-grot",
+        "id": "1236-7df6-21c1-d629",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a57-ab5b-347c-4d49",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "82d1-188d-243f-d469", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "82bf-ec3b-da29-91a6", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c64c-38f4-786b-dc9e", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Killaboss on Great Gnashtoof",
+        "id": "fb5f-880c-6dff-54ee",
+        "hidden": false,
+        "import": true,
+        "targetId": "295c-44a4-ab17-1de7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ba07-d2d0-d0e8-6909", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a8e2-b4fc-63b5-aef0", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ffc1-0fa6-6d29-dfdb", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Swampboss Skumdrekk",
+        "id": "ffce-71b8-6a18-6bd3",
+        "hidden": false,
+        "import": true,
+        "targetId": "c0e0-db9c-c293-7096",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "40eb-0252-91fb-e4ee", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Skaregob Totem",
+        "id": "133b-5e21-1a34-288e",
+        "hidden": false,
+        "import": true,
+        "targetId": "49c0-a428-7adf-47c7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "8f6f-52ce-4191-d663", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Snatchaboss on Sludgeraker Beast",
+        "id": "3b89-92e4-8218-dafb",
+        "hidden": false,
+        "import": true,
+        "targetId": "6a2a-cee4-1006-64a6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b9ea-e0ee-64ab-0d1e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "9df4-7a65-e18c-c0bd", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8cf8-4700-ae49-94b3", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Swampboss Skumdrekk",
+        "id": "19ec-3dd8-b172-c488",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e8a-467d-41a2-8d38",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fcff-c19e-660c-3e31", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Swampcalla Shaman with Pot-grot",
+        "id": "a1b5-f0a1-4e37-36ed",
+        "hidden": false,
+        "import": true,
+        "targetId": "a332-2190-ed8d-585d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "601d-cbb1-074b-9b81", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "463e-8f27-c7b3-f81e", "hidden": false, "import": true, "targetId": "2fdf-acfc-be41-cefd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4988-7d66-2938-adde", "hidden": false, "import": true, "targetId": "a775-0561-f9b1-f750", "type": "selectionEntryGroup"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "b45a-256f-2fdd-e2f6",
-        "name": "Battle Traits: Kruleboyz - Murkvast Menagerie",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Murkvast Menagerie",
+        "id": "ebeb-b8be-1c89-5e71",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "b4cc-b1c2-5891-3837",
-            "type": "min",
-            "value": 1,
+            "id": "1d01-3050-44c7-6db9",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "b750-7245-e6aa-544b",
-            "type": "max",
-            "value": 1,
+            "id": "66c2-0cbe-bce3-fbb8",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "0893-0e9a-e4fe-bee5",
-            "name": "Kruleboyz - Murkvast Menagerie Battle Traits",
+            "name": "CRAWLY SWARM",
+            "id": "3280-db18-633c-85b3",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "Subtract 1 from hit rolls for combat attacks that target friendly MURKVAST MENAGERIE units while they are wholly within 12\" of a friendly MURKVAST MENAGERIE MONSTER that has not charged this turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PROPA GRISLY",
+            "id": "3844-0d57-32a4-2473",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly MURKVAST MENAGERIE MONSTER unit that has not used any RAMPAGE abilities this turn to use this ability. Then, pick an enemy unit in combat with it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Kruleboyz - Murkvast Menagerie."
-              }
+                "$text": "Roll a number of dice equal to the Health characteristic of that MURKVAST MENAGERIE MONSTER. For each 6+, inflict 1 mortal damage on the target.\n\nAfter this ability has been resolved, this unit cannot use any other RAMPAGE abilities for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "AFTER IT, LADZ!",
+            "id": "4d22-064b-012c-e5db",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly MURKVAST MENAGERIE MONSTER unit that was not set up this turn to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "The target can move up to 3\". It can move into combat. If it was in combat at the start of the move, it must end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "2788-408e-34d8-5a91",
-        "name": "Battle Traits: Kruleboyz - Murkvast Menagerie",
+        "name": "Heroic Traits",
+        "id": "2fdf-acfc-be41-cefd",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "b45a-256f-2fdd-e2f6",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "547a-214d-fec3-74af",
-            "name": "Configuration",
+            "id": "3e01-3173-ba23-be87",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d11a-925b-ea5b-6145",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "GRIM DIET",
+            "id": "31e0-69c4-74bc-8382",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "GRIM DIET",
+                "id": "4c5e-e242-848f-8d46",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "This unit has WARD (5+).", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "a775-0561-f9b1-f750",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "830c-ed5e-2879-ccbc",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c264-421b-a629-d43c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "SKINWRIGGLA LARVAE",
+            "id": "fa07-af87-098f-40c1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SKINWRIGGLA LARVAE",
+                "id": "2fed-b9eb-6bd3-b3ef",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an objective within 6\" of this unit to be infested with bugs for the rest of the battle.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "While an enemy unit is contesting an objective that is infested with bugs:\nSubtract 3 from that unit's control score.\nIgnore positive modifiers to that unit's control score.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "c1dd-c51e-7b1b-5212",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "dc47-9288-780c-ea4c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "ce4f-6bc7-b357-6906",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Murkvast Menagerie)",
+            "id": "e695-a243-cb93-c3d3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MORKISH MIST",
+                "id": "37b6-b34a-83f5-4932",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly MURKVAST MENAGERIE WIZARD to cast this spell, pick a visible friendly MURKVAST MENAGERIE INFANTRY unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Until the start of your next turn, the target has WARD (5+).", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "7a94-470c-5073-06be",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "a17f-6592-effb-33df",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d525-0d46-922d-6bff",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Murkvast Menagerie)",
+            "id": "7d4e-1dd5-bfac-2154",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON FOOT OF GORK",
+                "id": "0f86-0b49-bf45-2dd6",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Foot of Gork on the battlefield, pick a friendly MURKVAST MENAGERIE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Foot of Gork wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units. A Foot of Gork has 2 parts that must be set up within 9\" of each other.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

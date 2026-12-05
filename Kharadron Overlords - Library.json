@@ -3,27 +3,3324 @@
     "name": "Kharadron Overlords - Library",
     "id": "0782-ad46-8649-8ca7",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "cc3c-9b04-8e4c-3aa3", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "cc78-c555-a1bd-e4c0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}
+    ],
+    "sharedSelectionEntries": [
       {
-        "id": "cc3c-9b04-8e4c-3aa3",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aether-Khemist",
+        "id": "a80f-d0d3-04d1-871a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "7cd4-b712-6374-51a9", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "0bfe-2ed4-9d3a-bb02", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "87a8-fb64-95f0-355b", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "91d7-45ba-95ea-9855", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "2783-2769-3f19-8d51", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "5a5b-15f9-4334-ccb4", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Aether-Khemist",
+            "id": "0387-d579-d6d5-c9e6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Atmospheric Anatomiser",
+            "id": "4e63-f95d-dd96-6543",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Heavy Instruments",
+            "id": "efb4-031f-3324-7c55",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Atmospheric Isolation",
+            "id": "bc3e-0bc0-3401-52ed",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Subtract 1 from charge rolls for enemy units within 9\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Aetheric Augmentation",
+            "id": "d712-359d-dfe3-3604",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly Arkanaut Company unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, add 1 to the Rend characteristic of the target's ranged weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7b59-7fec-57ce-ebea",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Aether-Khemist: 32mm\nRegiment Options: 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "cc78-c555-a1bd-e4c0",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aetheric Navigator",
+        "id": "f34b-e677-8e8b-51fa",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "ad51-d022-4e3d-0907", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "6b0a-811d-d940-f2ba", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "40a2-ad5f-8b4e-b5b9", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "8c6b-5b7c-baec-e2c2", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "7dc1-1978-2edf-a9f3", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "4204-ba4e-7e55-3277", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Aetheric Navigator",
+            "id": "ddef-58dc-7444-72ea",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Ranging Pistol",
+            "id": "21f7-0201-dd14-1336",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Zephyrscope",
+            "id": "e56c-ca00-32cc-0ac2",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Aethersight",
+            "id": "942d-7b82-489f-2367",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit can use UNBIND abilities as if it had WIZARD (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Read the Winds",
+            "id": "73b4-7aa1-617d-4f3c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SKYVESSEL or AUTO-ENDRIN within this unit's combat range and that is not in combat to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units. Then, if the target is a SKYVESSEL, you can remove this unit from the battlefield and set it up again on the battlefield wholly within 6\" of the target and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "48b5-d2b7-2f10-5fb4",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Aetheric Navigator: 32mm\nRegiment Options: 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arkanaut Admiral",
+        "id": "7848-e793-c5ce-7ff4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "0c73-3302-0877-5731", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "b625-1a83-7c89-f41a", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "eeb4-3c12-b67d-186c", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "0ee2-c551-f8a3-f7a9", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "b7d7-73ee-7cee-58f0", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "3179-a58a-553c-6a45", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Arkanaut Admiral",
+            "id": "3673-ccac-6fca-68c4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Masterwork Volley Pistol",
+            "id": "3a17-de14-b5cb-f2d4",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skalfhammer",
+            "id": "31d8-b9d7-2cce-335e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Admiral's Flagship",
+            "id": "460f-1848-45ec-d899",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly FLAGSHIP wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the phase, each time the target uses a SHOOT ability, you can re-roll 1 of the hit rolls made for that ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Bring Every Gun to Bear!",
+            "id": "5ba9-7027-3c97-7f6b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly SKYVESSEL wholly within 24\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "For the rest of the turn, add 1 to the Attacks characteristic of the target's ranged weapons.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a0bd-a4a4-7dcc-0fd5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Arkanaut Admiral: 32mm\nRegiment Options: 0-1 %000013217Guild Officer%, Any %000002934KHARADRON OVERLORDS%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arkanaut Company",
+        "id": "2f62-e568-41b8-1bf5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "846e-7578-8911-a4a7", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "aac2-68d2-3d9f-b0d1", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "4318-714a-4413-ef75", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "84ca-e17d-bf32-58af", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "a333-f5d1-6a59-6248", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "2095-516a-0d7e-4c96", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "Arkanaut Company",
+            "id": "5c54-3f8e-ac83-3dbd",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Privateer Pistol",
+            "id": "850c-ea4e-b133-67b3",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Privateer Heavy Weapon",
+            "id": "120a-b880-0a93-9c23",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Arkanaut Hand Weapon",
+            "id": "53ad-ca01-a312-16af",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Skypike",
+            "id": "37c5-fe56-26dd-1230",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Grizzled Buccaneers",
+            "id": "8602-0720-f4ba-92f5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase. - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+:\nThis unit can immediately use a SHOOT ability as if it were your shooting phase but all of its attacks must target the target enemy unit.\nFor the rest of the phase, this unit's Privateer Heavy Weapons have Shoot in Combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e03d-0b8b-4aec-9fcd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Arkanaut Company: 25mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "6252-6348-e8ca-cb96",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "da0a-bb8d-0e83-8eaf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}]
+          }
+        ]
+      },
+      {
+        "name": "Arkanaut Frigate",
+        "id": "0fba-388b-3129-12cb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "ea11-718f-e83f-ff1b", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "5dbb-fed9-e1bb-6a60", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "4d8a-c22c-80c8-b6c6", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYVESSEL", "id": "84ae-654f-1d5a-c816", "hidden": false, "primary": false, "targetId": "0e75-ffce-7b07-ca24"},
+          {"name": "FLY", "id": "1899-7748-94cf-0838", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "WAR MACHINE", "id": "0c57-fe46-da1b-c8b7", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 280}],
+        "profiles": [
+          {
+            "name": "Arkanaut Frigate",
+            "id": "5b3f-bc47-8090-bc8e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Heavy Sky Ordnance",
+            "id": "6287-2e41-419c-1d94",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "4", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Battle Damaged", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Boarding Weapons",
+            "id": "0e81-2205-e930-7bcc",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "ab09-ab32-62e1-f0c7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Heavy Sky Ordnance is 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "25d4-c91c-1fff-52eb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can transport up to 2 friendly KHARADRON OVERLORDS INFANTRY units with a combined model count of up to 12 (see Battle Traits).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Assault Boat",
+            "id": "880d-3eef-0d6d-798b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "This unit cannot use this ability if it is in combat or has used a RUN or RETREAT ability this turn. Pick a number of units up to its Transport Capacity that are wholly within 6\" of it, that are not in combat and that have not charged this turn to be the targets. Then, make a charge roll of 2D6.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "This unit can move a distance up to the value of the charge roll and must end the move within ½\" of a visible enemy unit. If it does so:\n\nRemove the targets from the battlefield and set them up again wholly within this unit's combat range. The targets ca",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Charge, Move", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Incoming!",
+            "id": "6d5a-31a5-89d7-76c2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Medium Bomb Racks",
+            "id": "09df-7615-07ff-472b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy unit that does not have FLY and that this unit passed across this phase to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll 6 dice. For each 4+, inflict 1 mortal damage on the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6355-2ab1-5ee0-38e1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Arkanaut Frigate: 120 × 92mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Arkanaut Ironclad",
+        "id": "c14d-fdfa-5898-97da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "1998-fcc0-7be8-6004", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "8558-83ff-095d-e9cc", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "7c60-8e67-9763-5f6b", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYVESSEL", "id": "6877-c8b2-8022-b5dd", "hidden": false, "primary": false, "targetId": "0e75-ffce-7b07-ca24"},
+          {"name": "FLY", "id": "22a9-95a2-2bb6-ce65", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "WAR MACHINE", "id": "85ed-e794-f7d0-4ec7", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 430}],
+        "profiles": [
+          {
+            "name": "Arkanaut Ironclad",
+            "id": "4fdf-78b4-161f-e83b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "18", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethershock Torpedoes",
+            "id": "9cf1-b518-3e05-d447",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Great Sky Ordnance",
+            "id": "30ce-d46e-89b1-80c8",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Battle Damaged", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Boarding Weapons",
+            "id": "ce11-bd92-3366-84ac",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "8", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "7e4a-2fea-8a32-67f1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Great Sky Ordnance is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "78cb-e3dc-c003-0354",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can transport up to 3 friendly KHARADRON OVERLORDS INFANTRY units with a combined model count of up to 22 (see Battle Traits).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Incoming!",
+            "id": "51b0-fffc-5fac-af93",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Heavy Bomb Racks",
+            "id": "982b-3206-fed8-1f04",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy unit that does not have FLY and that this unit passed across this phase to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll 10 dice. For each 4+, inflict 1 mortal damage on the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "589e-f4e9-8566-371e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Arkanaut Ironclad: 170 × 105mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Auto-Endrin",
+        "id": "45aa-50e9-b0f3-ac98",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "KHARADRON OVERLORDS", "id": "a2f5-3221-d69a-5c0a", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "3602-392f-9593-734d", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "AUTO-ENDRIN", "id": "d4df-4a24-0cab-6f14", "hidden": false, "primary": false, "targetId": "fec1-e939-bb6a-122d"},
+          {"name": "FLY", "id": "9049-944e-010d-355c", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "WAR MACHINE", "id": "a01d-d400-94a8-349d", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Auto-Endrin",
+            "id": "ea77-43f9-1716-9950",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Expendable Munitions",
+            "id": "2922-223d-f2d1-3982",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "The following apply to this unit:\nThis unit has a maximum control score of '-'.\nWhen this unit is destroyed or removed from the battlefield, it does not count as being destroyed for the purposes of other rules (such as scoring battle tactics).\nThis unit cannot be picked to be the target of or be affected by any non-CORE abilities used by other friendly units unless the ability specifies AUTO-ENDRIN.\nIgnore this unit for the purposes of friendly and enemy battle tactics.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Nullifier Auto-Endrin",
+            "id": "5eca-8dde-311f-a3c9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is a Nullifier Auto-Endrin and is in combat with any enemy MANIFESTATIONS, pick each enemy MANIFESTATION in combat with it to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a banishment roll of 3D6 for each target. If the banishment roll equals or exceeds the banishment value on the MANIFESTATION's warscroll, it is banished and removed from play. Then, remove this unit from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Stuncloud Auto-Endrin",
+            "id": "943c-3333-7423-c66b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is a Stuncloud Auto-Endrin and is in combat, pick each enemy unit in combat with it to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each target. If the roll is equal to or lower than that target's Health characteristic, subtract 10 from the control score of that target for the rest of the turn. Then, remove this unit from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grudgeblast Auto-Endrin",
+            "id": "3a6f-e507-25ee-bb8f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is a Grudgeblast Auto-Endrin and is in combat, pick each enemy unit in combat with it to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, remove this unit from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3610-b1bf-5305-a9fc",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Auto-Endrin: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+        "id": "c619-a53f-4cbc-355c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "1473-0976-b17a-9b32", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "2364-6996-a4e1-52f0", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "f669-90ff-f237-8c11", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "8cfd-611c-adea-e2ff", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "FLY", "id": "7ccf-716a-7d7a-8917", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "2657-2ccb-5308-02e0", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "ea81-f4ce-6539-183d", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "401e-bae2-6235-f1b7", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARMASTER", "id": "92b2-6dc7-65de-9e0e", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "ee02-353a-35b9-b4a1",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 260}],
+        "profiles": [
+          {
+            "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+            "id": "3a8f-5640-9dc0-7f2d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "The Magnate's Charter",
+            "id": "d8be-6d39-1cf8-9766",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Grungsson's Boast",
+            "id": "fabe-8f24-b2bd-a059",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3+3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Brokk's Aethermatic Saw",
+            "id": "62a3-64dd-8569-db62",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Command the Fleet",
+            "id": "fa6e-3269-8cdd-b52e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 3 visible friendly SKYVESSELS wholly within 24\" of this unit that are not in combat to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Each target can use a RUN ability and still use SHOOT and/or CHARGE abilities later in the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "First Rule of Grungsson",
+            "id": "1539-a20e-edb6-aa43",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick up to 2 other friendly SKYFARER units within this unit's combat range to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to the Attacks characteristic of the targets' melee weapons for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Moustache-mounted Aetherblasters",
+            "id": "e4c0-5aa0-8f69-2082",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e391-5991-e6be-a3e5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Brokk Grungsson, Lord-Magnate of Barak-Nar: 50mm\nRegiment Options: 0-1 %000013217Guild Officer%, Any %000002934KHARADRON OVERLORDS%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Codewright",
+        "id": "55b9-a73b-81d4-e371",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "7a14-a54d-8569-3c86", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "67e5-28fd-edcb-0c5e", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "a283-a4d8-3563-7161", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "c8c4-40d6-a518-3bad", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "866c-5985-4e53-5e52", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "cad9-b39b-fa26-76cb", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "Codewright",
+            "id": "cf43-c5f2-f3ed-92b4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethershot Pistol",
+            "id": "c8c4-2d4d-074d-d63a",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Battletome",
+            "id": "255d-b9f1-c2ef-1dde",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Advisory Role",
+            "id": "243a-f027-ec22-abff",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick up to 3 visible friendly SKYFARERS units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each target. On a 3+, pick 1 of the following effects to apply to that target for the rest of the turn:\n\nSeek New Prospects: Add 5 to the target's control score.\n\nDon't Argue with the Wind: Add 1 to run rolls and charge rolls for the target.\n\nThere's No Trading With Some People: The target can use a RETREAT ability and still use SHOOT abilities later in the turn. In addition, no mortal damage<",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d211-6a57-2090-787c",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Codewright: 32mm\nRegiment Options: 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Drekki Flynt",
+        "id": "f62e-8a0b-7d33-9949",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "7fdf-ad0d-9e61-9231", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "4850-e5e4-04ab-ce48", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "3483-ce1b-056c-8497", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "ecef-b70b-1fc8-5bd0", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "1838-a284-5fd0-a52d", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "35eb-2cd0-a885-b2ed", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "a809-d53e-e7d7-820e", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"}
+        ],
+        "constraints": [
+          {
+            "id": "7f96-179f-fc68-bb40",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Drekki Flynt",
+            "id": "14bf-e364-cb06-35c7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "The Aethermatic Equaliser Mk. III",
+            "id": "88e8-af21-6bc9-4192",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Grunnsson's Axe",
+            "id": "59ad-f8ca-ede2-c10c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Captain of the Aelsling",
+            "id": "9b3e-003e-0c7c-1e27",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an Arkanaut Frigate in this unit's regiment to be the target. This unit can use this ability while in reserve, and the target can also be in reserve.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "The target has the AELSLING keyword. Add 1 to the Damage characteristic of the target's Boarding Weapons for the rest of the battle.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "She Can Handle It!",
+            "id": "5099-a8b3-282d-1c2e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "You can re-roll run rolls and charge rolls for the AELSLING while it is wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Auxiliary Skyhook",
+            "id": "15dd-75eb-e1f2-25a5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy MONSTER in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nSubtract 1 from wound rolls made for the target's attacks for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d749-b37d-46ae-bd89",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Drekki Flynt: 32mm\nRegiment Options: 0-1 %000013217Guild Officer%, 0-1 %000016800Arkanaut Frigate%, Any %000013216INFANTRY%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Endrinmaster with Dirigible Suit",
+        "id": "1eb9-c612-b4fd-18da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "1c70-cc5b-4357-9fc8", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "0995-f09d-ff9f-b69d", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "42f2-4f2d-3165-97d3", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "56bb-7e64-6ca2-6318", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "FLY", "id": "e52c-3fe0-c178-0691", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "2645-6aa5-5709-4f5f", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "10f3-6122-3301-783a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Endrinmaster with Dirigible Suit",
+            "id": "5b57-ddf2-ba21-7c83",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethercannon",
+            "id": "937c-5605-d038-3be8",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Dirigible Suit Weapon Battery",
+            "id": "56af-230a-23a4-9495",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Upgraded Aethermatic Saw",
+            "id": "6d88-3541-c695-7d1c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Mobile Repairs",
+            "id": "202f-0013-33cb-9703",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SKYVESSEL or Zontari Endrin Dock within this unit's combat range to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll a dice. On a 2+, Heal (3) the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Combat Engineers",
+            "id": "d56f-a299-8652-8a78",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick this unit and up to 1 friendly Endrinriggers unit wholly within 12\" of this unit to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, combat attacks made by the targets against enemy units that charged this turn have Crit (2 Hits).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cf1d-e36e-b702-7473",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Endrinmaster with Dirigible Suit: 40mm\nRegiment Options: 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Endrinmaster with Endrinharness",
+        "id": "7b53-cffb-fa24-3539",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "9856-8bd5-77d0-4026", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "0c98-b7c2-065b-7fd6", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "724f-4650-6adb-e114", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "dc3e-c954-4143-1452", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "f454-246f-34ec-e1d7", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "d29a-005a-0332-1f70", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Endrinmaster with Endrinharness",
+            "id": "dc88-092e-1126-8fc7",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethermight Hammer",
+            "id": "e17c-3870-9b5c-fc64",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "'Aye Aye, Captain!'",
+            "id": "c664-8452-02b5-0bf8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly SKYVESSEL within this unit's combat range to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn:\nThe target can use a RETREAT or RUN ability and still use SHOOT abilities later in the turn.\nNo mortal damage is inflicted on the target by RETREAT abilities.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Mobile Repairs",
+            "id": "6888-a785-2765-22ef",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SKYVESSEL or Zontari Endrin Dock within this unit's combat range to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll a dice. On a 2+, Heal (3) the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "82e2-96b6-2cca-51d1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Endrinmaster: 32mm\nRegiment Options: Any %000013216INFANTRY%, 0-1 %000002931SKYVESSEL%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Endrinriggers",
+        "id": "54a6-b905-8cb1-be56",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "3f36-9a1d-6ad8-833a", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "4909-b393-e5fd-ffc6", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "eea6-1b7e-8f58-2348", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "cc7b-d8f0-85dd-826c", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "1800-7f2c-cc3a-9d7f", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "9d2f-3d7d-12b5-f5c8", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "62b0-11f1-7d9e-c4cb", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Endrinriggers",
+            "id": "c44f-d872-ff75-e8a8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Rapid-fire Rivet Gun",
+            "id": "e745-5e9c-c0ac-2afb",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Volley Gun",
+            "id": "28f6-b0ba-d8e4-a2b0",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skyrigger Heavy Weapon",
+            "id": "c4b0-e213-5b89-dc85",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Saw",
+            "id": "82ae-77e3-a1bc-db2c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-charge (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gun Butt",
+            "id": "60f7-77e5-53a8-55c8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Emergency Field Repairs",
+            "id": "5abf-f1ea-5e3f-ce49",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SKYVESSEL or Zontari Endrin Dock within this unit's combat range to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a field repairs roll of D6 for each model in this unit. For each 4-5, Heal (1) the target. For each 6, Heal (2) the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f039-350b-fa9f-3fd6",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Endrinriggers: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "af85-f4b5-8d60-fcb3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "755e-d816-996f-06eb",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Grombrindal, The White Dwarf",
+        "id": "650d-ee88-bf24-b043",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "6586-b5b5-b117-dcd8", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "ORDER", "id": "f407-5dfd-63b9-1eb0", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "HERO", "id": "8bc2-2f41-3b56-9030", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "66cf-1d15-043f-7b31", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "03a9-281f-7dd7-9b31", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (3+)", "id": "7b64-a1ed-067f-dc2f", "hidden": false, "primary": false, "targetId": "c170-a702-e260-2d38"}
+        ],
+        "constraints": [
+          {
+            "id": "b81d-a988-9089-5ab3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Grombrindal, The White Dwarf",
+            "id": "944f-afe6-4146-e499",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "|<img src=", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "-", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "-", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grundstok Gunhauler",
+        "id": "36cd-284c-0f00-422f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "bfe5-7a93-b848-c5c2", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "65a5-ab43-19df-957c", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "d684-1b15-70c7-c3d0", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYVESSEL", "id": "07ef-6af0-4d52-fd10", "hidden": false, "primary": false, "targetId": "0e75-ffce-7b07-ca24"},
+          {"name": "FLY", "id": "ebcd-e071-518c-a332", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "WAR MACHINE", "id": "4ed9-1f2f-cc0a-4b2d", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Grundstok Gunhauler",
+            "id": "a65b-db59-8b35-71e5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "14\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sky Ordnance",
+            "id": "d62e-c7d0-41a6-e65a",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Boarding Weapons",
+            "id": "170a-90fb-da18-68de",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "82f7-f9fb-6e97-e832",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can transport 1 friendly KHARADRON OVERLORDS INFANTRY unit with a model count of up to 5 (see Battle Traits).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Long-line Slings",
+            "id": "4412-333d-1b58-cdf1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When you use the 'Transport Skyfarers' ability for this unit, you can pick units in combat to be targets.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Light Bomb Racks",
+            "id": "a56b-9d74-0519-afd9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy unit that does not have FLY and that this unit passed across this phase to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll 4 dice. For each 4+, inflict 1 mortal damage on the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Aethershot Overwatch",
+            "id": "fdd9-e99b-aaac-6dd2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit that charged this turn and is in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d9f6-c39f-6974-f119",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Grundstok Gunhauler: 105 × 70mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Grundstok Thunderers",
+        "id": "c4d6-3da3-c195-45ce",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "e6a1-850c-ba55-0e2d", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "d9f4-c63c-b680-c1dc", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "75b8-572c-eb81-81f3", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "1c86-1def-ac5a-3342", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "b660-0337-b374-9ce3", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "4120-a6cf-3ef5-f505", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "STANDARD BEARER (1/5)", "id": "6ac7-b82f-e340-86a5", "hidden": false, "primary": false, "targetId": "8561-dd68-9421-52d1"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Grundstok Thunderers",
+            "id": "7b4d-05c6-cf51-1527",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethershot Rifle",
+            "id": "07d7-cc05-4674-1288",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aetheric Fumigator or Decksweeper",
+            "id": "67eb-1b21-17af-522f",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "5", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Grundstok Mortar or Aethercannon",
+            "id": "d0e2-59d9-cf8c-bf37",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Gun Butt",
+            "id": "aa3d-f1f1-975d-2aa5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Specialist Grundstok Ammunition",
+            "id": "ac1f-98c5-934d-a529",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Your Shooting Phase, Reaction: You declared a SHOOT ability for this unit - Shooting Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "Pick Shieldbreaker ammunition or Thunderdrakk ammunition.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If all of the attacks made for that SHOOT ability target the same enemy unit, after that SHOOT ability has been resolved, roll a dice and add the number of damage points allocated to the target by that SHOOT ability. If the roll is higher than the target's Control characteristic, apply the following effect to the target based on the ammunition type picked:\n\nShieldbreaker: Ward rolls cannot be made for the target until the start of your next turn.\n\nThunderdrakk: That target has a maximum control score of 1 until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "c231-26b8-5669-ee3e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Grundstok Thunderers: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "7440-7cc1-4a8f-ddc7",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "5dbd-093f-2eac-ec76",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}]
+          }
+        ]
+      },
+      {
+        "name": "Null-Khemist",
+        "id": "2b3c-867b-2253-0874",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "7f5d-462e-b237-e1b6", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "fbeb-2cba-61c4-b99e", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "216c-2d3d-732b-c3a7", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "dc5f-69ae-6027-6e8f", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "FLY", "id": "0921-9341-f76c-df0d", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "ebe9-487a-5cea-8036", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "8e12-1b69-2466-c770", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Null-Khemist",
+            "id": "b4e5-24dc-d4f1-d398",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Null-gas Extinguisher",
+            "id": "4c91-f2c5-d98f-ce25",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Prospecting Clamp",
+            "id": "dabd-a6a3-a602-030c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Protection of the Void",
+            "id": "9c3e-f89a-0c34-b0d9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While they are wholly within 12\" of this unit, friendly SKYFARER units have WARD (5+) against mortal damage inflicted by SPELL abilities, PRAYER abilities and abilities used by MANIFESTATIONS.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Nullsuit",
+            "id": "d3a6-a35e-b0fb-5bfd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Double the Damage characteristic of this unit's weapons for attacks that target PRIESTS, WIZARDS or MANIFESTATIONS.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b502-4a21-f29d-2544",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Null-Khemist: 40mm\nRegiment Options: 0-1 %000013217Guild Officer%, 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Endrinriggers",
+        "id": "43fd-428d-ecf2-ad2e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "4f41-6419-f0e1-953b", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "7a7c-66ca-a5c3-e503", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "073b-64bd-979f-4c86", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "3e8a-8fe2-26e1-060a", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "d13a-997b-9711-cac4", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "64ac-a77d-9e6e-82f0", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "1584-ce32-c2ce-501d", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Endrinriggers",
+            "id": "06cc-db98-2287-b746",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Rapid-fire Rivet Gun",
+            "id": "2271-6952-c7be-1a88",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skyrigger Heavy Weapon",
+            "id": "73b8-a150-65c0-4c0b",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Volley Gun",
+            "id": "02ac-1cd8-cdf5-0268",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Saw",
+            "id": "2bcd-1a4a-55a2-4eb0",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-charge (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gun Butt",
+            "id": "63e7-0db4-26e1-f620",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "We're Working Here!",
+            "id": "3cca-2341-3d66-c0ba",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, if this unit has not charged in the same turn, the following cumulative effects apply depending on your fury level.\n$000003122",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "43ba-7882-7da8-d12b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 3\nBase Size: Scourge of Aqshy Endrinriggers: 32mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "e8a9-29f8-c810-64a6",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "bb52-b40e-6581-572d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Null-Khemist",
+        "id": "ede2-d5f6-c477-2047",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "91fc-f7a7-0764-2120", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "8935-2c48-f0bc-67bc", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "f274-c60f-0711-0b47", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "e215-9e85-4727-8ce0", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "FLY", "id": "3355-d8ca-cc2d-d876", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "a84a-bd0d-1bba-5797", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "c41f-28ef-810f-c1f4", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Null-Khemist",
+            "id": "6df3-3d11-c0d0-b8f0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Null-gas Extinguisher",
+            "id": "7fe2-3ce3-ef24-aa1f",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Prospecting Clamp",
+            "id": "0a63-ac1a-4018-5989",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Customised Nullsuit",
+            "id": "6d32-3d58-a9e4-3478",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can use UNBIND and BANISH abilities as if it had WIZARD (1).\nAdd 1 to the number of dice rolled when making unbinding rolls and banishment rolls for this unit, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Diligent Researcher",
+            "id": "fdca-0043-3d8a-86c2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time your opponent spends any rage dice as part of the 'Eruption of Fury' ability, after that ability has been resolved, if this unit is not in combat, it can move up to XD6\", where X is the number of rage dice spent. It cannot end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "194f-cb82-39f6-f053",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Aqshy Null-Khemist: 40mm\nRegiment Options: 0-1 %000013217Guild Officer%, 0-1 %000002931Skyvessel%, Any %000013216Infantry%\nNotes: This HERO can join an eligible regiment as a Guild Officer.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Codewright",
+        "id": "fb1e-0cc4-6834-3d6a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "97ba-4c37-280f-68b0", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "359a-a415-36d9-72eb", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "c5f1-57be-48bd-8c45", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "b122-8165-deb2-68a4", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "HERO", "id": "d8fe-f82c-03d7-4582", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "adff-816c-a097-f43e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Codewright",
+            "id": "4e2c-559e-7ab6-7cf5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethershot Pistol",
+            "id": "b0b0-4603-b855-c59b",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Battletome",
+            "id": "2352-2e96-a01f-0d10",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "I'm Watching You",
+            "id": "778b-a32e-6faa-3e76",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Give this unit D3 vexed points.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Alright, Listen Up",
+            "id": "59bb-d70d-0087-62aa",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is wholly within 12\" of a friendly non-HERO KHARADRON OVERLORDS unit, pick a visible enemy unit within 18\" of this unit to be the target. Then, choose to spend either 3 or 6 vexed points.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects to apply to the target for the rest of the turn:\nDo you see how fast they are going?!: If you spent 3 vexed points, subtract D3 from the target's Move characteristic. If you spent 6 vexed points, halve the target's Move characteristic.\nThose weapons are against regulation!: If you spent 3 vexed points, subtract 1 from wound rolls for the target's combat attacks. I",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "eca8-d564-6fc9-86b7",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Codewright: 32mm\nRegiment Options: 0-1 %000002931SKYVESSEL%, Any %000013216INFANTRY%\nNotes: This HERO can join an eligible regiment as a Guild Officer.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Grundstok Gunhauler",
+        "id": "ed3f-084f-c2c1-a570",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "cd70-c45f-9400-d3c8", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "c0cd-fefe-1deb-e18f", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "55a2-0ac8-5733-406e", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYVESSEL", "id": "fb81-467d-d38b-cf8f", "hidden": false, "primary": false, "targetId": "0e75-ffce-7b07-ca24"},
+          {"name": "FLY", "id": "e976-50ab-dae9-4459", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "WAR MACHINE", "id": "f263-834d-a64b-931b", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Grundstok Gunhauler",
+            "id": "f448-eaff-c59e-d2fa",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "14\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sky Ordnance",
+            "id": "1603-3480-7f57-7286",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Bombs and Boarding Weapons",
+            "id": "ed5d-d40e-f44c-0034",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Transport Capacity",
+            "id": "4f16-a404-5a74-abe6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit cannot transport any friendly units.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Attack Squadron",
+            "id": "c076-4e7b-95a8-6bb8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit is wholly within 12\" of any other friendly Grundstok Gunhaulers, it can use SHOOT abilities even if it used the 'Run' ability in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Fighter Vessel",
+            "id": "8f87-31b8-c349-fbc9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit used a SHOOT ability this phase, this unit can move D6\". It cannot end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "03cd-6e76-903c-f96a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Grundstok Gunhauler: 105 × 70mm\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.\nThis unit can be reinforced even though it has a minimum unit size of 1.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "27b7-3ff0-cbf8-ef9d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "7e06-5e69-ff7a-fff0",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Skywardens",
+        "id": "1064-b8d6-9414-0496",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "dbb8-37e6-c02b-a91f", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "de5e-d0d8-4d13-7df9", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "f6b6-1a25-005e-9b20", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "ea41-8b32-c6b7-fcf5", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "3e7e-2246-0025-b7fe", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "91b8-8c23-f8c3-c768", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "7aca-4c12-55cd-b4f8", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Skywardens",
+            "id": "9a3c-d0e9-b401-aa25",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Vulcaniser Pistol",
+            "id": "3765-e7cd-d83e-fd6d",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Volley Gun",
+            "id": "fabb-2883-8af4-e6ad",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skyrigger Heavy Weapon",
+            "id": "4f5b-73a2-2c5a-461b",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skywarden's Skypike",
+            "id": "088f-7244-76f0-782b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gun Butt",
+            "id": "79c2-a1f8-ddd9-6c24",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Timed Charges",
+            "id": "42a1-0c16-4e55-ac0c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nThis unit can immediately use the 'Retreat' ability as if it were your movement phase without any mortal damage being inflicted on it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e8c1-e19a-c1ca-470a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Skywardens: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "b7f8-8567-f79e-cd64",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "178b-718e-aacf-5a58",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}]
+          }
+        ]
+      },
+      {
+        "name": "Thundrik's Profiteers",
+        "id": "5900-0ba8-c404-c2fb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "d894-0f5b-8aa3-06bc", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "6c46-5508-84f0-dc7a", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "8214-44fa-6d23-4e1a", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "4766-bf70-bc6f-3ea3", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "INFANTRY", "id": "7b7b-0a95-444b-bd63", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "30b2-0d06-d11d-acf2", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "c16c-f116-f23b-c2c9", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "76c7-7285-1dd9-563a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Thundrik's Profiteers",
+            "id": "2779-864c-d1be-d534",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Aethermatic Anatomiser",
+            "id": "7324-1f2a-8451-3d9e",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Aethermatic Firearms",
+            "id": "1aa7-4ab1-863e-9c71",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Skypike",
+            "id": "b93f-ce81-472a-cc95",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Arkanaut Cutter",
+            "id": "874a-c4a4-631b-484f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Aethermatic Anatomiser",
+            "id": "0c59-2cb0-a29c-b208",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit's Bjorgen Thundrik is on the battlefield, pick an objective within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+:\nIf the target is controlled by either player, that player loses control of that objective.\nThe target cannot be contested until the start of your next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f61e-aed3-c77b-2b3f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Bjorgen Thundrik, Khazgan Drakkskewer and Dead-Eye Lund: 32mm; Garodd Alensen and Enrik Ironhail: 25mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vongrim Harpoon Crew",
+        "id": "2d82-7261-2c8e-6f7e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "764e-f618-0ed4-8fd2", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "cca0-d4f5-7150-ee3f", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "d91b-65c2-2945-c2b7", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "ecbd-8b88-a674-0345", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "3e34-a17f-cf19-c03e", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "2c2b-72bf-3aae-1a6e", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "9685-9fc6-917a-fc13", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Vongrim Harpoon Crew",
+            "id": "8603-4ec6-e784-73be",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Skydrake Harpoon or Firearm",
+            "id": "6afa-770e-2523-df51",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Pioneer Weapons",
+            "id": "bd97-c20a-edc9-f2e1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Light Endrinpacks",
+            "id": "006f-08c5-2a59-d092",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "If this unit is in combat, it can move 2D6\" but must end that move in combat.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cf87-6e20-bbe2-0e11",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Vongrim Harpoon Crew: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "e707-484e-f1c5-7da9",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "1291-f815-e75e-99eb",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}]
+          }
+        ]
+      },
+      {
+        "name": "Vongrim Salvagers",
+        "id": "138d-b990-e028-21ef",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DUARDIN", "id": "7d5c-4d10-9974-d0a5", "hidden": false, "primary": false, "targetId": "e0eb-52cb-8e20-ad81"},
+          {"name": "KHARADRON OVERLORDS", "id": "0e03-e470-812f-aac4", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "73fb-3f59-4645-6724", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "SKYFARER", "id": "3a5e-c0b0-52c2-7384", "hidden": false, "primary": false, "targetId": "87fe-34d1-5dd3-52ea"},
+          {"name": "CHAMPION", "id": "7211-03f7-d146-0235", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "FLY", "id": "542d-a326-f938-1692", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "INFANTRY", "id": "42f2-a6fd-b651-067d", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Vongrim Salvagers",
+            "id": "66f2-b502-4727-8b02",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Privateer Pistol",
+            "id": "6426-beeb-405e-3d39",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "10\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Vongrim Cutlass",
+            "id": "ce7a-b199-2e9c-783d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Spotter's Flaregun",
+            "id": "c0f8-823c-3dbc-e199",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an objective within 9\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, apply the following effects for the rest of the turn:\nAdd 1 to hit rolls for combat attacks made by friendly SKYFARER units that target a unit that is contesting the target objective.\nAdd 1 to the Rend characteristic of melee weapons used by friendly Vongrim Salvagers and Vongrim Harpoon Crew units for attacks that target a unit that is contesting the target objective.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3c28-d45e-20cf-04fe",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 5\nBase Size: Vongrim Salvagers: 32mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "1e0e-a165-ed33-af9f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "979f-cf79-5915-4a72",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}]
+          }
+        ]
+      },
+      {
+        "name": "Zontari Endrin Dock",
+        "id": "8658-65e4-7aa2-6e52",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "KHARADRON OVERLORDS", "id": "b593-f1cf-8bfc-46e2", "hidden": false, "primary": false, "targetId": "22ec-79ab-4d5f-4014"},
+          {"name": "ORDER", "id": "5796-f44c-70a0-1fe7", "hidden": false, "primary": false, "targetId": "d9ad-d515-5dd6-ca90"},
+          {"name": "FACTION TERRAIN", "id": "704f-3c07-4593-e454", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"},
+          {"name": "FLY", "id": "352a-9ad1-97db-74d6", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 20}],
+        "profiles": [
+          {
+            "name": "Zontari Endrin Dock",
+            "id": "3439-b190-35db-659c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "-", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Release The Auto-Endrins",
+            "id": "a1fa-9b9e-f874-541b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Set up a friendly Nullifier Auto-Endrin, Stuncloud Auto-Endrin and Grudgeblast Auto-Endrin (see the Auto-Endrin warscroll) on the battlefield within friendly territory, wholly within 6\" of this terrain feature and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Repair Routines",
+            "id": "702d-2504-cc0f-dd71",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly SKYVESSEL within 3\" of this terrain feature to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Make a repair roll of D6. Add 1 to the roll if there is a friendly Endrinmaster with Dirigible Suit or Endrinmaster with Endrinharness within 3\" of this terrain feature. On a 4+, Heal (3) the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Endrinworks Outpost",
+            "id": "1976-36e6-37e4-673d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly Auto-Endrin or replacement Auto-Endrin that has been removed from the battlefield to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a manufacturing roll of D6. Add 1 to the roll if there is a friendly Endrinmaster with Dirigible Suit or Endrinmaster with Endrinharness within 3\" of this terrain feature. On a 4+, set up a replacement Auto-Endrin on the battlefield, wholly within 6\" of this terrain feature and more than 3\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "30db-63b6-5e70-25d5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Faction Terrain", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Zontari Endrin Dock: 80mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
       }
-    ],
-    "sharedSelectionEntries": []
+    ]
   }
 }

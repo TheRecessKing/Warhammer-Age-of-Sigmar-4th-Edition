@@ -3,102 +3,621 @@
     "name": "Kharadron Overlords - Pioneer Outpost",
     "id": "6272-ef2a-1ef2-e5f8",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "f46c-aff3-3655-a479", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "0d7f-c756-2b02-4ffa", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Kharadron Overlords - Library", "id": "e19c-82d1-1e5c-c1ae", "importRootEntries": false, "targetId": "0782-ad46-8649-8ca7", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "f46c-aff3-3655-a479",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Pioneer Outpost",
+        "id": "b810-11ce-8133-2ac2",
+        "hidden": false,
+        "import": true,
+        "targetId": "003f-e1cc-2abc-e288",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "54e1-2a79-d5f8-b29d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "0d7f-c756-2b02-4ffa",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aether-Khemist",
+        "id": "dc43-b36e-602d-2c42",
+        "hidden": false,
+        "import": true,
+        "targetId": "a80f-d0d3-04d1-871a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "32b4-3121-9411-a803", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ae41-1060-671a-9f8e", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "71c0-ca3d-f36c-8771", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
       },
       {
-        "id": "e19c-82d1-1e5c-c1ae",
-        "name": "Kharadron Overlords - Library",
-        "targetId": "0782-ad46-8649-8ca7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aetheric Navigator",
+        "id": "da38-90e1-4a3d-62a6",
+        "hidden": false,
+        "import": true,
+        "targetId": "f34b-e677-8e8b-51fa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "450b-2439-59c9-d448", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2461-4de4-2ae5-3c85", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c4fd-4a5a-1d7c-2ae7", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Admiral",
+        "id": "a0b0-6302-159a-2dff",
+        "hidden": false,
+        "import": true,
+        "targetId": "7848-e793-c5ce-7ff4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f85b-682b-4845-d0c8", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ca0d-d15d-1d40-4dd9", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "75f7-229a-8b1b-d9d1", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Company",
+        "id": "dff7-8687-6d71-3341",
+        "hidden": false,
+        "import": true,
+        "targetId": "2f62-e568-41b8-1bf5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "bb6a-c47e-d5af-5744", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Frigate",
+        "id": "7ffa-244f-a9bd-91b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "0fba-388b-3129-12cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c72d-5227-8150-d232", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Ironclad",
+        "id": "25f5-8985-3661-6a0e",
+        "hidden": false,
+        "import": true,
+        "targetId": "c14d-fdfa-5898-97da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "bc82-053f-8870-d587", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Auto-Endrin",
+        "id": "1954-1858-3c4c-5fa3",
+        "hidden": false,
+        "import": true,
+        "targetId": "45aa-50e9-b0f3-ac98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c80c-ff0a-7f1d-a149", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+        "id": "c905-4a6a-cde3-e6d9",
+        "hidden": false,
+        "import": true,
+        "targetId": "c619-a53f-4cbc-355c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6ac5-70da-e7f2-41ef", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Codewright",
+        "id": "a39c-11c4-cbf6-80a7",
+        "hidden": false,
+        "import": true,
+        "targetId": "55b9-a73b-81d4-e371",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ac42-4233-456f-0999", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "04ae-7685-83fc-0ade", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "9cda-181b-db2b-a7ae", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Drekki Flynt",
+        "id": "4a99-909f-c7e7-45a4",
+        "hidden": false,
+        "import": true,
+        "targetId": "f62e-8a0b-7d33-9949",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3df7-164f-1015-f502", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Endrinmaster with Dirigible Suit",
+        "id": "068c-d38b-e9d9-64d4",
+        "hidden": false,
+        "import": true,
+        "targetId": "1eb9-c612-b4fd-18da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cbe6-8c0f-d449-b6ca", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6264-74be-e239-acce", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8816-96c0-c66c-182b", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinmaster with Endrinharness",
+        "id": "c032-6823-f79d-c5c1",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b53-cffb-fa24-3539",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9bff-8cd7-b767-42bf", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0369-f2ee-65ee-3e7c", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "dd99-d946-9307-4ce2", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinriggers",
+        "id": "d2b7-fdf5-e68a-63b6",
+        "hidden": false,
+        "import": true,
+        "targetId": "54a6-b905-8cb1-be56",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f707-93c5-0cd1-531f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grombrindal, The White Dwarf",
+        "id": "61b9-d5dc-1cfd-215a",
+        "hidden": false,
+        "import": true,
+        "targetId": "650d-ee88-bf24-b043",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e5d9-2bbd-c8eb-c401", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Grundstok Gunhauler",
+        "id": "cc42-5b63-043a-6f03",
+        "hidden": false,
+        "import": true,
+        "targetId": "36cd-284c-0f00-422f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "40b7-3ed6-ea02-45a6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grundstok Thunderers",
+        "id": "22c0-8785-9514-a0ca",
+        "hidden": false,
+        "import": true,
+        "targetId": "c4d6-3da3-c195-45ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d26b-2890-fe5e-795f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Null-Khemist",
+        "id": "e32e-1229-d26f-707b",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b3c-867b-2253-0874",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1146-f0bf-7679-e2e4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3a02-6d83-0245-c328", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7b0e-6477-88fc-36cc", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Endrinriggers",
+        "id": "8fc5-c60a-ac75-2229",
+        "hidden": false,
+        "import": true,
+        "targetId": "43fd-428d-ecf2-ad2e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3a06-8f8c-6305-890b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Null-Khemist",
+        "id": "8e7e-f8b4-9740-ced0",
+        "hidden": false,
+        "import": true,
+        "targetId": "ede2-d5f6-c477-2047",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5c7d-1154-1f24-6118", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "1643-6650-8da2-477c", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1ca4-2f17-f909-f87d", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Codewright",
+        "id": "21c6-92e0-cdfd-8d77",
+        "hidden": false,
+        "import": true,
+        "targetId": "fb1e-0cc4-6834-3d6a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "99a7-8543-ff48-9ad2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a3e1-41c6-cd4f-0868", "hidden": false, "import": true, "targetId": "a552-bf48-63d5-cdbf", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "da52-a192-203f-85e9", "hidden": false, "import": true, "targetId": "afdd-5160-9740-63eb", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Grundstok Gunhauler",
+        "id": "4d43-fca9-766f-8346",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed3f-084f-c2c1-a570",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1355-3ece-6e42-238c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Skywardens",
+        "id": "b582-ea6f-366a-951e",
+        "hidden": false,
+        "import": true,
+        "targetId": "1064-b8d6-9414-0496",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c3d6-f7df-a605-d940", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thundrik's Profiteers",
+        "id": "353f-1bdb-edc1-5ea5",
+        "hidden": false,
+        "import": true,
+        "targetId": "5900-0ba8-c404-c2fb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "129d-a2cd-ea74-a542", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Harpoon Crew",
+        "id": "006a-3006-808e-4f6c",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d82-7261-2c8e-6f7e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8797-2e81-951f-ad47", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Salvagers",
+        "id": "dff8-9ced-f94c-593c",
+        "hidden": false,
+        "import": true,
+        "targetId": "138d-b990-e028-21ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "622e-c4e4-796c-9756", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Zontari Endrin Dock",
+        "id": "505e-aa0b-eb26-f6c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "8658-65e4-7aa2-6e52",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "1437-76e4-0238-18c7", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "cf8e-3f8d-3c25-ea66",
-        "name": "Battle Traits: Kharadron Overlords - Pioneer Outpost",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Pioneer Outpost",
+        "id": "003f-e1cc-2abc-e288",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "ddc1-7b50-c39e-dc06",
-            "type": "min",
-            "value": 1,
+            "id": "5e2c-a0f6-1afc-0b0c",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "96d1-ff15-97ba-f23d",
-            "type": "max",
-            "value": 1,
+            "id": "f864-155a-507d-fd6f",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "acbb-7556-a860-b85f",
-            "name": "Kharadron Overlords - Pioneer Outpost Battle Traits",
+            "name": "INITIAL INVESTMENT",
+            "id": "38f7-a7be-dbbf-0ecc",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Each friendly AUTO-ENDRIN can move 2D6\" but cannot finish that move in combat.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "AGGRESSIVE ACQUISITIONS",
+            "id": "0602-6a3f-aa2d-a66a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "You can only use this ability if you have not used any CODE abilities this turn and if there is a friendly PIONEER unit in each large quarter of the battlefield. Each of those units must be more than 6\" from all other large quarters of the battlefield and not in combat.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Kharadron Overlords - Pioneer Outpost."
-              }
+                "$text": "For the rest of the battle, enemy units cannot be set up within your territory or within 9\" of an objective that you control.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Code", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "SECURE INVESTMENTS",
+            "id": "ecc4-47ce-6bb6-2909",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can only use this ability if you have not used any CODE abilities this turn and if any enemy units that were within 3\" of your Zontari Endrin Dock this turn were destroyed this turn.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, ignore the Rend characteristic of combat attacks that target friendly NON-INFANTRY PIONEER units or friendly faction terrain features.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Code", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "SETTLING ACCOUNTS",
+            "id": "9f79-e7e2-0db2-aa94",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can only use this ability if you have not used any CODE abilities this turn and if a friendly AUTO-ENDRIN was destroyed this turn by an enemy unit.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, each time a friendly AUTO-ENDRIN is removed from the battlefield, before removing it, inflict D3 mortal damage on each enemy unit within 3\" of that AUTO-ENDRIN.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Code", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "MARKET DOMINANCE",
+            "id": "f988-1d40-7bbc-b651",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can only use this ability if you have not used any CODE abilities this turn and if you control every objective that is not wholly within enemy territory.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, each time you use your Zontari Endrin Dock's 'Endrinworks Outpost' ability, you can set up a replacement AUTO-ENDRIN on a manufacturing roll of 3+ instead of 4+.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Code", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "HOSTILE TAKEOVER",
+            "id": "0b93-ba99-a8e2-6f5c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can only use this ability if you have not used any CODE abilities this turn and if an enemy HERO was destroyed by shooting attacks made by a friendly PIONEER unit this turn.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, subtract 1 from hit rolls for shooting attacks that target friendly PIONEER units or friendly faction terrain features.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Code", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "6599-6877-5e00-802d",
-        "name": "Battle Traits: Kharadron Overlords - Pioneer Outpost",
+        "name": "Heroic Traits",
+        "id": "a552-bf48-63d5-cdbf",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "cf8e-3f8d-3c25-ea66",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "952b-6fee-6889-eaa1",
-            "name": "Configuration",
+            "id": "c41d-e419-2baf-0a34",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "9bea-42d9-9c6d-2a99",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "TERRITORIAL TRAILBLAZER",
+            "id": "97ca-e8ae-02ff-e9fc",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TERRITORIAL TRAILBLAZER",
+                "id": "2012-90df-8c35-1b65",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Subtract 3 from the control scores of enemy units while they are in combat with this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "COPPER FINGERS",
+            "id": "6d1e-f217-9327-01c1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "COPPER FINGERS",
+                "id": "8a69-3b47-b129-2bef",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Once Per Battle, Reaction: You declared the 'Endrinworks Outpost' ability for a %000016903Zontari Endrin Dock% - Hero Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If this unit is wholly within 9\" of that Zontari Endrin Dock, instead of resolving the effect of the 'Endrinworks Outpost' ability, set up a replacement AUTO-ENDRIN on the battlefield, wholly within 6\" of that Zontari Endrin Dock and more than 3\" from all enemy units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "afdd-5160-9740-63eb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d957-1d07-b5dc-e808",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3866-f686-3ab0-f64f",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "THORGSSON'S UNIVERSAL AUTOMATON ACTUATOR",
+            "id": "c7fc-7b73-4ec8-b189",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THORGSSON'S UNIVERSAL AUTOMATON ACTUATOR",
+                "id": "9682-857a-3557-81a9",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "PAssive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 6\" to the Move characteristic of friendly AUTO-ENDRINS while they are wholly within 6\" of this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ROCKBUSTER CHARGES",
+            "id": "1c15-554a-5898-7925",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ROCKBUSTER CHARGES",
+                "id": "f71c-3de9-ccfb-4476",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a terrain feature that this unit passed across this turn. Each enemy unit within 1\" of that terrain feature is a target.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {"name": "Effect", "$text": "Inflict D3 mortal damage on each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
           }
         ]
       }

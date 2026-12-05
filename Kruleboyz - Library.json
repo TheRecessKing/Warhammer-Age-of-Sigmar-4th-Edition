@@ -3,34 +3,3149 @@
     "name": "Kruleboyz - Library",
     "id": "0380-505d-52cf-14ba",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "9487-d293-f50a-fe71",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "9d0e-8042-10b8-ef3d",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "d047-3c43-c58e-5131",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
+      {"name": "Rules", "id": "9487-d293-f50a-fe71", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "9d0e-8042-10b8-ef3d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "d047-3c43-c58e-5131", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"}
     ],
-    "sharedSelectionEntries": []
+    "sharedSelectionEntries": [
+      {
+        "name": "Beast-skewer Killbow",
+        "id": "a3f7-25b5-7473-3dac",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "eca3-44cd-5eb7-3b8d", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "dcc6-57aa-ac4c-8096", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "WAR MACHINE", "id": "64f1-22aa-0178-c5f0", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Beast-skewer Killbow",
+            "id": "9dcf-9a4c-c8ee-43ef",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Beast-skewer Bolts",
+            "id": "e1fa-cb7b-2327-232b",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "24\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D6", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Anti-MONSTER (+1 Rend), Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Jaggedy Blades",
+            "id": "1afc-e227-4095-71b0",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Skewering Bolts",
+            "id": "1471-45a6-9e87-bf91",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, the Damage characteristic of this unit's Beast-skewer Bolts is 6 if the target is a MONSTER.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Pick 'Em Off",
+            "id": "b87a-e773-cb53-f8ca",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit has not used a MOVE ability this turn and was not set up this turn, add 1 to hit rolls for this unit's shooting attacks for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "953b-dcea-cc25-cdcd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Beast-skewer Killbow: 90 × 52mm\nRegiment Options: War Machine", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Breaka-boss on Mirebrute Troggoth",
+        "id": "c8cc-7b68-c949-2055",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "2ec9-f7e4-1991-350b", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "b420-6582-d3ff-9890", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "6f75-6790-3c5f-ad71", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "c9a7-bd8a-34f5-f1d6", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 180}],
+        "profiles": [
+          {
+            "name": "Breaka-boss on Mirebrute Troggoth",
+            "id": "8426-047c-7899-1f9c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bident-goad",
+            "id": "8e8e-eedc-5531-8a5b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Mirebrute's Clubs",
+            "id": "c916-825c-7627-bfae",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Tear Limb From Limb",
+            "id": "68a1-5b46-c209-c0a8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY unit within 1\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll exceeds the target's Health characteristic, 1 model in the target unit is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Regeneration",
+            "id": "50db-3fd5-da9a-33ac",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Start of Any Turn - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Heal (D3) this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Breaka-harness",
+            "id": "8766-4d83-310c-971b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Make a breaka-roll of D3.\nInflict an amount of mortal damage on this unit equal to the breaka-roll.\nDouble the breaka-roll and add that value to the Attacks characteristic of this unit's Mirebrute's Clubs for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "b7af-1679-cd2c-66b0",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Breaka-boss on Mirebrute Troggoth: 80mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Da Kunnin' Krew",
+        "id": "d2af-c345-a4f8-ebe2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "466b-cac3-4f79-7eca", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "c0ba-f467-b571-1d53", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION", "id": "6b68-35b3-9697-9ef6", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "f35d-b617-f784-b55e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "713e-d0fb-62e1-a4be", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "6ba5-27f6-5c51-d774", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "a7c9-e6a3-e752-43f3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Da Kunnin' Krew",
+            "id": "ab43-c990-68b5-58a3",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Krew Weapons",
+            "id": "df10-ca5d-5279-e7c4",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Easy Meat",
+            "id": "3d08-6092-cc48-eb44",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is at least double the target's Health characteristic, 1 model in the target unit is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "761b-5577-4648-8985",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Mannok da Kunnin' and Torka Tuffskul: 40mm; Gikkit, Shank and Krookgrin: 25mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daggok's Stab-ladz",
+        "id": "1432-d5ff-bca3-3d5d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "a646-ce91-e490-0518", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "e40b-59e4-0f84-cfa8", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION", "id": "f679-89e5-64fb-1605", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "feaf-bba1-2bc8-1172", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/4)", "id": "71e5-ab0c-35c0-feb7", "hidden": false, "primary": false, "targetId": "0380-deac-3dc4-169e"},
+          {"name": "UNIQUE", "id": "5d8f-fdc3-b074-bec7", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "5c1c-f240-fdf3-82e6", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "e7de-11f5-fac6-183d",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Daggok's Stab-ladz",
+            "id": "59ac-db9e-41a8-76a6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "3", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Wicked Weapons",
+            "id": "99f9-67db-57ca-bfb7",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Roar of Kragnos",
+            "id": "38b6-598e-630f-553d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit's Hurrk da Howla is on the battlefield, pick an enemy unit in combat with this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, subtract 1 from the Attacks characteristic of the target's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "a01b-00c6-45f9-c82d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 4\nBase Size: Daggok's Stab-ladz: 32mm\nNotes: This unit cannot be reinforced.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Foot of Gork",
+        "id": "d59c-3cf8-10e9-1f99",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "IRONJAWZ", "id": "d30f-56e6-cd24-5f58", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "a12c-6d3b-0393-bb72", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "5454-b13c-d883-0a36", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "6c60-91f0-7669-3357", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+ DESTRUCTION)", "id": "a4f7-7939-87fa-4535", "hidden": false, "primary": false, "targetId": "6299-2bb2-f6ec-e242"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Foot of Gork",
+            "id": "1809-ddbc-a834-8fc4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Multiple Parts",
+            "id": "57f6-4197-e896-ea06",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When a number of damage points equal to this MANIFESTATION's Health characteristic are allocated to it, this MANIFESTATION is destroyed and all its parts are removed from play.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Wandering Destruction",
+            "id": "7bc1-d624-1004-9783",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a part of this MANIFESTATION to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Remove the target from the battlefield and set it up again on the battlefield wholly within 9\" of the other part of this MANIFESTATION.\n\nThen, roll a D3 for each enemy unit within 3\" of the target. On a 2+:\nInflict an amount of mortal damage on that unit equal to the roll.\nThat unit has the STOMPED keyword until the start of your next turn.\nSubtract 1 from the number of dice rolled when making charge rolls for STOMPED units, to a minimum of 1.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9eae-60bc-9654-3659",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "Unit Size: 2", "typeId": "6966-e542-1f6d-1e32"}]
+          }
+        ]
+      },
+      {
+        "name": "Gobsprakk, the Mouth of Mork",
+        "id": "6675-14ed-b35e-c7ee",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "e017-515d-04a9-185e", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "9ce5-add2-5112-2042", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "FLY", "id": "51be-36d7-c0f8-ab41", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "0a48-9a05-7ab9-e684", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "a05a-a95d-7010-5f00", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "0970-88d3-fea2-2224", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (6+)", "id": "9d40-3de6-2765-8a8b", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
+          {"name": "WARMASTER", "id": "cc57-da2a-3a68-66bc", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"},
+          {"name": "WIZARD (2)", "id": "b7f6-dcc5-457f-6108", "hidden": false, "primary": false, "targetId": "b0f1-fc13-fcac-9dad"}
+        ],
+        "constraints": [
+          {
+            "id": "905f-3f4a-fe58-025c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 240}],
+        "profiles": [
+          {
+            "name": "Gobsprakk, the Mouth of Mork",
+            "id": "bfb2-6ae6-cd9f-e826",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Killabeak's Stinger",
+            "id": "3b3f-ae46-d5c2-9634",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D6", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Bogbark Staff",
+            "id": "ecae-f625-47d8-6bec",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-WIZARD (+1 Rend), Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Killabeak's Talons and Beak",
+            "id": "d4f0-f754-ec19-8f80",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-WIZARD (+1 Rend), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "1369-0bf4-fd45-205b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Killabeak's Talons and Beak is 5.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Strangle Hex",
+            "id": "067b-4d6e-5375-2361",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a visible enemy unit within 18\" of this unit to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the target's Health characteristic, to a maximum of 10. For each 4+, inflict 1 mortal damage on the target.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "Crush to Death",
+            "id": "8c44-d018-40f5-95ed",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll exceeds the target's Health characteristic, 1 model in the target unit is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Mork Sez No!",
+            "id": "ab86-a89a-cf76-9a10",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit unbinds a spell, inflict D3 mortal damage on the caster. If the unbinding roll was 10+, inflict D6 mortal damage on the caster instead.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Screamin' Mandrakk",
+            "id": "5507-3ccb-0ba7-9545",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: Opponent declared a SPELL ability - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit uses the 'Unbind' ability but the unbinding roll is 3D6 instead of 2D6.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0aa6-8488-2edb-a574",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Gobsprakk, the Mouth of Mork: 130mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, 0-1 %000013870Swamp Beast%, Any %000005564Kruleboyz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gork-Roara",
+        "id": "dc02-3fea-e135-582a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "7777-daea-33a0-524e", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "2a44-84c0-22fe-b6e6", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "bb79-73f9-3006-c03e", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "a5ff-6b21-021b-bd96", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "7ad5-2623-90de-392b", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "ceb2-739c-a713-9280", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Gork-Roara",
+            "id": "755f-237e-a115-c07d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Toxic Gas",
+            "id": "bfa1-b2b4-c708-50eb",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "2+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Bellowing Waaagh!-Cries",
+            "id": "3cc1-5d6f-17b6-bdf6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly IRONJAWZ or KRULEBOYZ WIZARD or PRIEST within 3\" of this MANIFESTATION to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Pick either 1 or 2 to add to casting rolls or chanting rolls for the target until the start of your next turn. Then, roll a number of dice equal to the number picked. For each 1-2, allocate 1 damage point to the target (ward rolls cannot be made for those damage points). For each 5+, until the start of your next turn, add 1 to charge rolls fo",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1231-7bba-2e5e-9b75",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Gork-Roara: 60mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gutrippaz",
+        "id": "52a3-64f2-23b8-75cb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "2c2c-a811-1a2c-3db0", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "c31d-e144-fff9-0c72", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION", "id": "ad90-b4f6-2fec-1a35", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "055d-3c7b-261c-c2d3", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "4606-0fdb-7996-7f5f", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "8146-b3f6-7842-f3a0", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Gutrippaz",
+            "id": "9540-1836-1b94-c807",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Stikka or Hacka",
+            "id": "ae3c-8bb7-4155-68c3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Scare Taktikz",
+            "id": "bbe7-9731-39b1-e7fe",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, subtract 1 from hit rolls for attacks made by non-HERO units that target this unit for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "997d-ea70-9387-7626",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Gutrippaz: 32mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "c813-b4a7-0a0e-8002",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "04af-7693-da34-ca8e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}]
+          }
+        ]
+      },
+      {
+        "name": "Hobgrot Slittaboss",
+        "id": "7faf-e4bb-b67f-26da",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "18dc-2fd4-11df-ac4f", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "6617-34da-68fc-0026", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "0124-2f09-6423-7ef8", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "4c21-f218-b9ec-1adb", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 60}],
+        "profiles": [
+          {
+            "name": "Hobgrot Slittaboss",
+            "id": "c8be-c709-017c-cb53",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Toxin-smeared Slitta-sword",
+            "id": "cf1c-ae8b-10c1-d9a1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Kompany Taktikz",
+            "id": "3d3d-1c7e-104b-b855",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870FIGHT ability% for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly Hobgrot Slittaz unit that has not used a FIGHT ability this turn and is within this unit's combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. If it is picked to do so, add 1 to wound rolls for the target's attacks for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Toxic Stash",
+            "id": "6932-8b0b-66c9-9bb2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll 2D6. If the roll exceeds the target's Health characteristic, it is automatically destroyed.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "827c-c466-f17f-7dba",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Hobgrot Slittaboss: 32mm\nRegiment Options: Any %000011262Infantry%, 0-1 %000005896Monster%, 0-1 %000015003War Machine%\nNotes: This HERO can join an eligible regiment as a Mob Wrangler.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hobgrot Slittaz",
+        "id": "4e8b-5d86-9bf3-ddd3",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "11fc-18a2-6913-e95d", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "4ef9-3401-20a6-4b7a", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION", "id": "9125-7fff-36ac-15e1", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "50b1-d258-031b-e54a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "8ec1-cf08-5e91-15c7", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "c421-37dc-1adc-1e29", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Hobgrot Slittaz",
+            "id": "cd4b-9237-e141-0b38",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Scrap-grenades",
+            "id": "a04c-43d9-efb9-de01",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Slitta-knives",
+            "id": "cf6d-9797-b879-a4a6",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Scrap-bang",
+            "id": "133d-25ab-fc7c-cd56",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+:\n\nInflict 1 mortal damage on the target.\nThis unit can immediately use the 'Retreat' ability as if it were your movement phase without any mortal damage being inflicted on it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2d74-6003-f258-89ea",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 10\nBase Size: Hobgrot Slittaz: 25mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "6b67-1e5c-d125-8081",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "ce49-c4ef-bef3-1180",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}]
+          }
+        ]
+      },
+      {
+        "name": "Killaboss on Corpse-rippa Vulcha",
+        "id": "2310-2090-5cd2-df85",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "7a95-0868-d0db-0719", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "5af4-6959-1f27-ad23", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "FLY", "id": "bb43-5dc5-dd96-c3aa", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "HERO", "id": "4d69-9fb6-52f7-a6bf", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "844c-46af-24b8-ed08", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 240}],
+        "profiles": [
+          {
+            "name": "Killaboss on Corpse-rippa Vulcha",
+            "id": "2f4e-4eb0-58b7-bc6f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-stikka or Boss-hacka",
+            "id": "6cae-aaf7-be5c-14d9",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Vulcha's Stinger",
+            "id": "e03a-92a5-36b9-654d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D6", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Vulcha's Talons and Beak",
+            "id": "a74c-c893-02b8-a8cd",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damage",
+            "id": "3b0a-4b34-51c2-3c3e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Vulcha's Talons and Beak is 5.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Vulcha Dive",
+            "id": "45fe-0835-a7b8-f88f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit in combat with it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Commanding View",
+            "id": "8a05-f924-7f30-6fa1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Reaction: You declared the '%000009837Redeploy%' command for a friendly %000014827Gutrippaz% unit wholly within 12\" of this unit - Movement Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If you roll a 1-3 when determining the distance that unit can move, you can use a value of 4 instead.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "649d-7214-72bb-0973",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Killaboss on Corpse-rippa Vulcha: 130mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Killaboss on Great Gnashtoof",
+        "id": "0856-2167-ba7c-b98a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "b2a0-aa66-5645-633b", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "ef9d-d5f8-20b0-cc00", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CAVALRY", "id": "77fa-fa6f-ff0d-dac9", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "HERO", "id": "2cfc-6eb0-e9f9-83e5", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Killaboss on Great Gnashtoof",
+            "id": "3aa9-691c-d552-cd69",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Great Gnashtoof's Jaws",
+            "id": "4962-51de-b9ed-b29f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Boss-stikka",
+            "id": "4adb-0d45-b673-5ced",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "All Part of Da Plan",
+            "id": "824c-b676-c795-84f6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick another friendly KRULEBOYZ unit wholly within 9\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 3 to the target's control score until the start of your next turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "That's Ours, Ya Gitz!",
+            "id": "bcfa-5350-edea-f786",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit is contesting an objective you do not control, add 1 to hit rolls for combat attacks made by friendly KRULEBOYZ units wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5a7c-21b6-b884-1d91",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Killaboss on Great Gnashtoof: 105 × 70mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Killaboss with Stab-grot",
+        "id": "8d8a-5c57-fb76-00fe",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "7ca7-6dae-f555-cdef", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "8c3c-413c-cbb9-0c3e", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "d52a-b68b-5a99-276d", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "7c1f-d450-a236-a6bd", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Killaboss with Stab-grot",
+            "id": "eab8-92e8-3fb1-307a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Stab-grot's Shiv",
+            "id": "d221-302d-43f9-b571",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Boss-hacka",
+            "id": "7caf-8a21-dfd1-900e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Stab-grot",
+            "id": "9bb7-1094-e334-2a8a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit's Stab-grot is a token. If this unit's Stab-grot has been removed, it can no longer attack with its Stab-grot's Shiv and it cannot use the 'Unleash the Stab-grot!' ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Unleash the Stab-grot!",
+            "id": "6ddf-567c-ac08-5b79",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects:\nPick an enemy unit in combat with this unit to be the target. Inflict D3 mortal damage on the target.\nThis unit has WARD (5+) for the rest of the turn.\nAfter resolving either effect, remove this unit's Stab-grot from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Keep 'Em In Line",
+            "id": "19bc-e406-33cc-d9ee",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Reaction: You declared the '%000009661All-out Attack%' command for a friendly %000011275KRULEBOYZ INFANTRY% unit - Combat Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is wholly within 12\" of the unit using the 'All-out Attack' command, add 1 to wound rolls for combat attacks made by that unit for the rest of the phase.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "08be-8964-e362-cd82",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Killaboss: 40mm; Stab-grot: 25mm\nRegiment Options: Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Mob Wrangler.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "4163-3281-52b2-56f2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "0bd0-459a-0c57-d374", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "db0e-40f1-6b0c-0683", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "070d-a1dc-a307-0b34", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "ad3d-c190-5a2f-6190", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "54e4-a5d2-1c9c-8184", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "e693-899c-cf3f-a556", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "WARD (5+)", "id": "5cd1-4e5d-b357-6997", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"},
+          {"name": "WARMASTER", "id": "0a8c-a6f6-717b-f358", "hidden": false, "primary": false, "targetId": "b7f1-4f3b-c3e9-d661"}
+        ],
+        "constraints": [
+          {
+            "id": "563f-1d4a-8fd7-d160",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 580}],
+        "profiles": [
+          {
+            "name": "Kragnos, the End of Empires",
+            "id": "db2a-af05-1ee2-b59c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "18", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "15", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Tuskbreaker",
+            "id": "4311-a61e-622c-f741",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hooves of Wrack and Ruin",
+            "id": "a0f8-225e-2000-aabd",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "The Dread Mace",
+            "id": "9eb0-5d48-357f-a58e",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "3", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "4", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "51e0-2c33-a415-6a18",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of The Dread Mace is 4 and this unit has a Control characteristic of 10.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Avatar of Destruction",
+            "id": "a5f5-4977-6b46-3722",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit would be automatically destroyed, it is not automatically destroyed. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "The Shield Inviolate",
+            "id": "5215-e206-186c-93f4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: Opponent declared a SPELL ability - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit was picked to be the target of that spell, roll a dice. On a 3+, ignore the effect of that spell on this unit. This unit can use this ability more than once per phase but only once per SPELL ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Rampaging Destruction",
+            "id": "0afb-4d82-2818-2511",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit charged this phase, pick 1 of the following effects:\nRoll a dice for each enemy unit within 1\" of this unit. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.\nPick an enemy MONSTER in combat with this unit and roll 2D6. On a 7, this ability has no effect. Otherwise, inflict an amount of mortal damage on that unit equal to the results on the dice used for the 2D6 roll multiplied together. For example, a 2D6 roll of 2 and 6 would inflict 12 mortal damage (2 × 6).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "The End of Empires",
+            "id": "85c8-bfd4-bead-0920",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for friendly DESTRUCTION units while they are wholly within 12\" of this unit, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6d8f-01d0-a5f0-0cbf",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Kragnos, the End of Empires: 130mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, 0-1 %000013870Swamp Beast%, Any %000005564Kruleboyz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Man-skewer Boltboyz",
+        "id": "7d7f-73ec-c50c-964f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "8a99-54ae-533d-2591", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "1b53-3c96-7952-fbf1", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION", "id": "cc5b-c040-9957-ac94", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "893d-57bf-9cd1-1cea", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Man-skewer Boltboyz",
+            "id": "5ca3-f1f5-a310-7eff",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Man-skewer Crossbow: Aimed Shot",
+            "id": "c280-24a9-bae0-3255",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "3+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Man-skewer Crossbow: Hasty Shot",
+            "id": "2f99-2dfe-3a4c-06a8",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "2", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (Auto-wound)", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Jaggedy Blades",
+            "id": "d3a9-79b4-5eb9-351f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Man-skewer Crossbows",
+            "id": "10ab-bfc1-d5f8-5abf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit uses a SHOOT ability, pick either the Hasty Shot or Aimed Shot weapon characteristics for all the attacks it makes with its Man-skewer Crossbows.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Pick 'Em Off",
+            "id": "7a12-748b-478f-2748",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit has not used a MOVE ability this turn and was not set up this turn, add 1 to hit rolls for this unit's shooting attacks for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "27de-09ad-f002-636e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Man-skewer Boltboyz: 32mm\nRegiment Options: Infantry", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "1e64-4195-e7c8-cee6",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "0a72-2976-e8ca-b1eb",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}]
+          }
+        ]
+      },
+      {
+        "name": "Marshcrawla Sloggoth",
+        "id": "6cec-b6d2-6dbf-c598",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "5ed1-27e4-ca6a-3266", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "8251-17f1-41ef-d709", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "WAR MACHINE", "id": "75f3-fe69-2154-8562", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Marshcrawla Sloggoth",
+            "id": "d954-d136-9acb-bc60",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sloggoth's Claws",
+            "id": "edf2-a2db-373f-322c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Nets and Snatcha‑stikks",
+            "id": "d185-be2f-5cbc-a13c",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "On Da March",
+            "id": "90d3-7688-4338-69ac",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While they are wholly within 12\" of this unit, friendly KRULEBOYZ INFANTRY units can use CHARGE abilities even if they used a RUN ability in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Regeneration",
+            "id": "6d77-cc91-9c07-8066",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Start of Any Turn - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Heal (D3) this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "477c-192a-9dd5-c7e3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Marshcrawla Sloggoth: 105 × 70mm\nRegiment Options: War Machine", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Monsta-killaz",
+        "id": "07b8-4502-8554-16e8",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "5c02-e30a-da77-806e", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "5264-72a5-2da1-5e29", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CHAMPION (1/7)", "id": "ab9c-0cb9-e601-895a", "hidden": false, "primary": false, "targetId": "cd08-ce1d-d73b-5810"},
+          {"name": "INFANTRY", "id": "f6e4-09e7-606c-1ec1", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/7)", "id": "eb87-a011-fdd4-14e6", "hidden": false, "primary": false, "targetId": "b263-da04-c181-f1f4"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Monsta-killaz",
+            "id": "fe1c-1035-45ad-e5fa",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Monsta-killa Weapons",
+            "id": "37c3-d84d-91c3-b303",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Anti-MONSTER (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Klutcha-grot",
+            "id": "f4b3-9960-9908-bc23",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit's Klutcha-grot is a token. If it is removed from the battlefield, this unit cannot use the 'A Tough Grot to Swallow' ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Bait and Trap",
+            "id": "8581-4219-1a32-12cc",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy MONSTER in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. Add 1 to the roll if the target is damaged. On a 3+, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "A Tough Grot To Swallow",
+            "id": "d5c0-5572-13ff-a330",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn, Reaction: Opponent declared a RAMPAGE ability for an enemy MONSTER within 6\" of this unit - Defensive reaction",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 2+, that RAMPAGE ability has no effect. On a 1, remove this unit's Klutcha-grot from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f2f1-c329-9ca0-c684",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 7\nBase Size: Beastnob: 40mm; 6 x Monsta-killaz: 32mm; Klutcha-grot: 28.5mm\nRegiment Options: Infantry",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "0262-1c75-6ba9-6641",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "797e-946d-fbdf-f65f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}]
+          }
+        ]
+      },
+      {
+        "name": "Morkspit Marsh",
+        "id": "2232-30f5-05c8-05d6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "0cf2-6fee-ec62-e0f7", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "IRONJAWZ", "id": "156f-54f9-7db3-7c16", "hidden": false, "primary": false, "targetId": "546f-a141-fd5e-fde6"},
+          {"name": "KRULEBOYZ", "id": "e2e2-4f8a-6de6-90a3", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "ENDLESS SPELL", "id": "c3b5-5a48-550e-b693", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "1c8a-048e-b717-d352", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "9e07-1d05-0a6d-b72c", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Morkspit Marsh",
+            "id": "c7cf-6fdc-86ac-196e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Tricksy Footing",
+            "id": "c5f4-1310-6ee5-e762",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 3 from the control scores of enemy units while they are within 6\" of this MANIFESTATION.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grasping Gunge",
+            "id": "cf3f-56af-92e6-dd2f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Enemy units cannot use RUN abilities while they are within 6\" of this MANIFESTATION.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3a35-f065-b128-f333",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "Unit Size: 1", "typeId": "6966-e542-1f6d-1e32"}]
+          }
+        ]
+      },
+      {
+        "name": "Murknob with Belcha-banna",
+        "id": "840b-beb0-af54-7478",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "0ce9-192f-6f3d-4c28", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "241a-c1c9-5880-acd1", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "f0c3-5c29-fa8b-e18b", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "29f0-0475-f152-b2d6", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 80}],
+        "profiles": [
+          {
+            "name": "Murknob with Belcha-banna",
+            "id": "e0c6-6964-7312-9868",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Murknob Cleaver",
+            "id": "4d87-9f2e-0b2e-13d8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Power of Kragnos",
+            "id": "adce-0fdd-8efc-54be",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Friendly KRULEBOYZ units have WARD (6+) while they are wholly within 12\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Breath of the Mire-drakes",
+            "id": "d7c0-04e7-cecd-8ffa",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick each enemy unit in combat with this unit to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each target. On a 1, this ability has no effect. On a 2-5, inflict 1 mortal damage on the target. On a 6, inflict D3 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "cc79-7d3e-0ec0-16f2",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Murknob with Belcha-banna: 40mm\nRegiment Options: Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Mob Wrangler.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Killaboss on Great Gnashtoof",
+        "id": "fb65-2f89-2965-0e2e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "30d5-d585-be91-2c6c", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "3ce1-c3d2-6cf8-cbdc", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CAVALRY", "id": "5e89-d147-5908-d91e", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "HERO", "id": "93fc-edfe-9051-4776", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Killaboss on Great Gnashtoof",
+            "id": "2a79-9b29-744e-828e",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-skewa",
+            "id": "0cec-453a-117f-592d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend), Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Great Gnashtoof's Jaws",
+            "id": "13f9-eac3-ca4f-94b1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "PROWLING THE FLANKS",
+            "id": "d768-2e8b-240c-95af",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is wholly within 6\" of the battlefield edge, remove it from the battlefield and set it up again wholly within 6\" of the battlefield edge and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "DR AG 'EM OUT",
+            "id": "5124-9759-b092-31de",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 2D6. This unit can move a distance in inches up to the value of the roll. Then, if possible, your opponent must remove the target from the battlefield and set it up again within 1\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9205-a042-6d4e-8dc5",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Aqshy Killaboss on Great Gnashtoof: 105 × 70mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Killaboss with Stab-grot",
+        "id": "5a57-ab5b-347c-4d49",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "8af5-0f7a-8959-4d33", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "edd2-a01e-a4c2-91aa", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "b9e5-da4a-a7be-b2fa", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "ca7a-26ee-faee-fa87", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Scourge of Aqshy Killaboss with Stab-grot",
+            "id": "5b32-fb84-0fc3-fcab",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-hacka",
+            "id": "1d98-083a-2aab-65e3",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Just Keep Stabbin'",
+            "id": "15cd-dd93-9091-c9ed",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to your fury level. You can spend 1 rage dice. If you do:\nAdd 1 to each roll.\nIf your opponent's fury level is lower than yours, they must increase their fury level by 1, to a maximum of 7.\nThen, for each 3+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Jump 'em, Ladz, or Else!",
+            "id": "b0d7-83f0-cff2-3db9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Once Per Turn (Army), Reaction: You declared a %000010870Fight ability% for this unit - Combat Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly Gutrippaz or Hobgrot Slittaz unit that has not used a FIGHT ability this turn and is within this unit's combat range to be the target.\n\nThe target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved. If it is picked to do so, add 1 to the Attacks characteristic of the target's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d4f0-f9a4-13cb-b5b9",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Killaboss: 40mm; Stab-grot: 25mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This Hero can join an eligible regiment as a Mob Wrangler.\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2026-27 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Killaboss on Great Gnashtoof",
+        "id": "295c-44a4-ab17-1de7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "c0eb-5a24-e879-39af", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "20a3-17c7-ec90-eb7b", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "CAVALRY", "id": "16cc-b9f6-27b5-7890", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "HERO", "id": "8f0d-325a-4f83-2db8", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Killaboss on Great Gnashtoof",
+            "id": "8474-b6f1-4039-4b4d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Boss-skewa",
+            "id": "8a48-ac36-05b9-7103",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-HERO (+1 Rend), Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Great Gnashtoof's Jaws",
+            "id": "5b39-555a-7016-45b1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Prowling the Flanks",
+            "id": "e84b-cc7f-1e15-2bdc",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is wholly within 6\" of the battlefield edge, remove this unit from the battlefield and set it up again wholly within 6\" of the battlefield edge and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Drag 'Em Out",
+            "id": "e71c-460e-1e39-3716",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy INFANTRY HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 2D6. This unit can move a distance in inches up to the value of the roll. Then, if possible, your opponent must remove the target from the battlefield and set it up again within 1\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3f07-c8ac-a80a-1a28",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Killaboss on Great Gnashtoof: 105 × 70mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564KRULEBOYZ%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.\n\nThis unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Swampboss Skumdrekk",
+        "id": "c0e0-db9c-c293-7096",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "4e09-bca5-419a-59e5", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "8a44-71cf-2c98-f69a", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "b5d0-0734-d10f-405b", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "e50d-1152-3335-18e8", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "a53c-4498-ba45-04ca", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"}
+        ],
+        "constraints": [
+          {
+            "id": "b610-9ef9-b821-c267",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 210}],
+        "profiles": [
+          {
+            "name": "Scourge of Ghyran Swampboss Skumdrekk",
+            "id": "9b06-2685-5504-f381",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Snatcha-stikk",
+            "id": "5708-c1df-fdc7-6477",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Sloppklaw's Bite and Talons",
+            "id": "d8b8-ce6b-0424-b280",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "6a8e-3439-6f31-8a4d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Sloppklaw's Bite and Talons is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Rigged Odds",
+            "id": "400f-df7f-91d2-b9b0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "The first time you fail a dirty trick roll each turn, give this unit 1 betting chip.\n\nEach time you make a dirty trick roll for an ability that targets a unit wholly within 12\" of this unit, you can spend any number of betting chips after seeing the result of the roll. For each betting chip you spend, add 1 to that dirty trick roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Thrashing Tail",
+            "id": "4945-b040-6f57-5f92",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is less than or equal to the number of models in the target unit, for the rest of the turn, each time this unit uses an ATTACK ability, if all of the attacks target that enemy unit, those attacks score critical hits on unmodified hit rolls of 5+. This ability also affects Companion weapons.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "603d-33eb-d5eb-cb4f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Scourge of Ghyran Swampboss Skumdrekk: 120 × 92mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564KRULEBOYZ%, 0-1 %000013870Swamp Beast%\nNotes: This unit is legal for Matched Play for battles fought using the General's Handbook 2025-26 battlepack.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skaregob Totem",
+        "id": "49c0-a428-7adf-47c7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "6f1c-24d9-3052-4421", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "58e0-2227-6f9d-b521", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "FACTION TERRAIN", "id": "17a0-5af4-921a-88da", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Skaregob Totem",
+            "id": "518c-3440-e9f4-e2e4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "0", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Man Da Tower!",
+            "id": "283c-1e3f-7090-c4a9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this terrain feature has a Shouty Boss:\n\nThe Shouty Boss cannot use MOVE abilities.\nInstead of measuring range or visibility to and from the Shouty Boss, measure to and from this terrain feature instead.\nAll attacks that would target the Shouty Boss target this terrain feature instead.\nIf this terrain feature is destroyed, before removing it from the battlefield, inflict D3 mortal damage on the Shouty Boss. Then, set up the Shouty Boss on the battlefield within 3\" of this terrain feature and not in combat. That unit is no longer the Shouty Boss. If it is not possible to set up the Shouty Boss, it is slain.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Sinister Stare",
+            "id": "efc7-cec8-2970-32ce",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to dirty trick rolls for friendly Kruleboyz units wholly within 12\" of this terrain feature or for enemy units within 12\" of this terrain feature. If this terrain feature has a Shouty Boss, add 1 to dirty trick rolls for friendly KRULEBOYZ units wholly within 18\" of this terrain feature instead of wholly within 12\" or for enemy units within 18\" of this terrain feature instead of within 12\".",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Up We Go!",
+            "id": "d099-b3af-0049-7ad0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this terrain feature does not have a Shouty Boss, pick a friendly KRULEBOYZ INFANTRY HERO that is not in combat and is within 3\" of it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Place the target on this terrain feature. The target is now a Shouty Boss (see 'Man da Tower!').", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "I'm Off!",
+            "id": "99db-c422-3267-94ec",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this terrain feature has a Shouty Boss that was not placed on it this turn, set up the Shouty Boss on the battlefield wholly within 6\" of this terrain feature and not in combat. That unit is no longer a Shouty Boss.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Snatchaboss on Sludgeraker Beast",
+        "id": "6a2a-cee4-1006-64a6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "33b9-526a-d1ad-7d73", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "8a65-9182-1d09-3417", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "8013-3b66-b85e-57a6", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "bcc0-d8ff-479e-7227", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 180}],
+        "profiles": [
+          {
+            "name": "Snatchaboss on Sludgeraker Beast",
+            "id": "69f0-fc69-4a03-ab6c",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sludgeraker's Bite",
+            "id": "23bd-98ff-9d5f-7586",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3+3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Grappling Hook",
+            "id": "525e-905e-8965-9590",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Sludgeraker's Talons",
+            "id": "aa4a-1781-bc68-3720",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "2350-6140-70da-b6ec",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Sludgeraker's Talons is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Sludgeraker Venom",
+            "id": "ffac-470f-1fc5-5231",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly KRULEBOYZ unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "That unit has the SLUDGERAKER VENOM keyword for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Festering Wounds",
+            "id": "6ab5-6273-d6fe-21fd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 3 enemy units that had any damage points allocated to them this turn by attacks made by this unit or a friendly unit with the SLUDGERAKER VENOM keyword to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a D3 for each target. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nSubtract 1 from wound rolls for the target's attacks until the end of the next turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d443-09ce-d4f3-2a31",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Snatchaboss on Sludgeraker Beast: 120 × 92mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Swamp Beast.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Swampboss Skumdrekk",
+        "id": "9e8a-467d-41a2-8d38",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "955f-fcb5-e9fd-c96f", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "beda-4c3e-5dce-ac88", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "f960-02bb-d02c-d4d6", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "8c19-dd49-1885-d6e1", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "UNIQUE", "id": "b3ed-477b-c547-3e64", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"}
+        ],
+        "constraints": [
+          {
+            "id": "5044-67bc-00b5-b82b",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Swampboss Skumdrekk",
+            "id": "8c44-9d58-6f04-cb02",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Sloppklaw's Talons",
+            "id": "4a41-e691-c8fa-ab92",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Snatcha-stikk",
+            "id": "f750-118a-6b4d-4547",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Sloppklaw's Bite",
+            "id": "ab7f-589c-a574-d8ae",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3+3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "2e6e-e92a-78f1-d506",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Sloppklaw's Talons is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Bet-master",
+            "id": "f3aa-6da2-6b1f-95ae",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit on the battlefield to be the bet.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to wound rolls for attacks made by this unit and friendly Hobgrot Slittaz units that target the bet.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Kountin' Krew",
+            "id": "cd62-d0e0-8396-9e8e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly Hobgrot Slittaz unit within this unit's combat range to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, the target's Slitta-knives have Crit (Mortal) while they are wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Aggravate Wounds",
+            "id": "2e2d-4b47-31a7-9559",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy MONSTER in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the number of damage points the target has. For each 5+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "39ba-9079-14b7-f39b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Swampboss Skumdrekk: 120 × 92mm\nRegiment Options: 0-1 %000011661Mob Wrangler%, 0-1 %000013870Swamp Beast%, Any %000005564Kruleboyz%",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Swampcalla Shaman with Pot-grot",
+        "id": "a332-2190-ed8d-585d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "DESTRUCTION", "id": "c469-7577-9b61-45d7", "hidden": false, "primary": false, "targetId": "aa4f-cac1-cda5-4321"},
+          {"name": "KRULEBOYZ", "id": "05f6-11be-c2bb-9dab", "hidden": false, "primary": false, "targetId": "4242-50d3-c792-de5f"},
+          {"name": "HERO", "id": "c3eb-3a5b-6344-b53e", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "a4b4-6d2a-0338-de2a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "827a-421b-aaa6-6de6", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "profiles": [
+          {
+            "name": "Swampcalla Shaman with Pot-grot",
+            "id": "9eb2-0b20-4dd2-8708",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Bogbark Staff",
+            "id": "f849-7304-ea42-e50b",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Foul Elixirs",
+            "id": "b223-f3f5-adf1-6a89",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly KRULEBOYZ INFANTRY unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 2+, add 1 to save rolls for the target for the rest of the turn. On a 1, inflict D3 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Pot-grot",
+            "id": "84fc-8b0c-79b7-a343",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit's Pot-grot is a token. Add 1 to casting rolls for this unit while its Pot-grot is on the battlefield. If you make an unmodified casting roll of 4 or less for this unit, remove its Pot-grot from the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "dd5c-72df-abcf-efeb",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Swampcalla Shaman: 40mm; Pot-grot: 25mm\nRegiment Options: Any %000005564Kruleboyz%\nNotes: This HERO can join an eligible regiment as a Mob Wrangler.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

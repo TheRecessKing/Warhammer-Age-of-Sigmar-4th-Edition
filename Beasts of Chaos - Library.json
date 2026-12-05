@@ -3,27 +3,2660 @@
     "name": "Beasts of Chaos - Library",
     "id": "34aa-337a-b7aa-dae5",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "68ab-a76d-d210-a9ad", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "77de-e812-ed23-9352", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}
+    ],
+    "sharedSelectionEntries": [
       {
-        "id": "68ab-a76d-d210-a9ad",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Beastlord",
+        "id": "c63f-50a1-2102-1427",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "b7e9-0778-cd34-1474", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "e497-a336-0b4e-3f0b", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "4d2d-d56a-c773-4e2d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "HERO", "id": "09f7-a98b-095d-0ec4", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "bdcd-a54c-0802-faa3", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Beastlord",
+            "id": "60e0-ce91-7101-f8f2",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Paired Man-ripper Axes",
+            "id": "5856-2d33-ece4-f2fe",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Anti-HERO (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hatred of Heroes",
+            "id": "c37d-28cd-1df2-99ac",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit is in combat with any enemy HEROES, add 1 to hit rolls and wound rolls for combat attacks made by friendly BEASTS OF CHAOS units wholly within 12\" of this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Call of Battle",
+            "id": "32e6-4cda-646e-af24",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a Fight ability for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick a friendly non-HERO BRAYHERD INFANTRY unit that has not used a FIGHT ability this turn and is within this unit's combat range to be the target. The target can be picked to use a FIGHT ability immediately after the FIGHT ability used by this unit has been resolved.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ac71-26be-6d0a-5894",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Beastlord: 40mm\nRegiment Options: 0-1 %000013865Herd Alpha%, Any %000002678Beasts of Chaos%\nNotes: This HERO can join an eligible regiment as a Herd Alpha.\nThis unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
       },
       {
-        "id": "77de-e812-ed23-9352",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Beasts of Chaos Chaos Spawn",
+        "id": "0d25-acb8-5b4c-3178",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "b5e9-4dad-48d3-3f9d", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "bd95-dde2-b6c8-57c7", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "BEAST", "id": "fcc0-e8d0-7cd3-de16", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Beasts of Chaos Chaos Spawn",
+            "id": "f590-6950-c9eb-d849",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "2D6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Freakish Mutations",
+            "id": "5cd2-ba3c-5a6e-c929",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2D6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Beast",
+            "id": "d8d0-9ced-4bd1-c85b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1337-c710-d4a5-add9",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Beast", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Beasts of Chaos Chaos Spawn: 50mm\nRegiment Options: Beast\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bestigors",
+        "id": "aaea-8eb7-e29c-2e8a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "5cac-7d3e-2e77-dc03", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "bce2-f79b-d1b7-59b0", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "755c-acfb-0423-7c25", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CHAMPION", "id": "1f0f-0c3c-f340-c00b", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "3647-ddd5-840d-0b3a", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "f8f5-b079-8294-889f", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "749b-d907-1ca8-93b2", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 220}],
+        "profiles": [
+          {
+            "name": "Bestigors",
+            "id": "3808-881b-1dca-6b0b",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Despoiler Axe",
+            "id": "d3a1-4635-c401-79a8",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Ferocious Advance",
+            "id": "1b0d-5f89-2b09-9345",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Subtract 1 from wound rolls for shooting attacks that target this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Despoilers",
+            "id": "b542-52b2-7e85-8da5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "$text": "Reaction - Reaction: Opponent declared the 'All-out Defence' command for a unit within 6\" of this unit - Combat Phase",
+                "typeId": "301d-8711-7d64-a555"
+              },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit's attacks score critical hits on unmodified hit rolls of 5+ for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "0ed7-4049-83e4-d293",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Bestigors: 32mm\nRegiment Options: Brayherd, Infantry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "52f4-9061-a1a7-4ce6",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "2377-8b44-5f3a-3404",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 220}]
+          }
+        ]
+      },
+      {
+        "name": "Bullgors",
+        "id": "6e13-f6e5-8b59-fbae",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "e0b4-0454-04ba-43de", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "8154-2b73-8561-972d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "WARHERD", "id": "ba86-32e8-8da7-1743", "hidden": false, "primary": false, "targetId": "fbe8-b04c-8f86-d987"},
+          {"name": "CHAMPION", "id": "c4aa-32d1-e706-3a8e", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "35b0-cba6-58b7-1ffc", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/3)", "id": "d5e7-cb3e-ccbe-c49b", "hidden": false, "primary": false, "targetId": "c12e-470b-aa77-5a28"},
+          {"name": "STANDARD BEARER (1/3)", "id": "8633-2edd-6d5e-5872", "hidden": false, "primary": false, "targetId": "4206-ea11-d2ca-dee0"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Bullgors",
+            "id": "f1be-72bf-df48-c7f8",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Man-splitter Axes",
+            "id": "a260-7ffa-3aa8-1578",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Iron-capped Horns",
+            "id": "68bb-2f11-4836-1810",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Warherd Charge",
+            "id": "52ac-ceba-4bf9-279f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a dice for each model in this unit. For each 2+, inflict 1 mortal damage on the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "7567-460a-8d38-609d",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 3\nBase Size: Bullgors: 50mm\nRegiment Options: Infantry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "2ccc-5341-c968-5c7d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "6e84-2106-d41b-215b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Centigors",
+        "id": "04f2-8ba6-cba0-0567",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "2f36-cf03-16ed-b109", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "87cd-af33-9996-1b70", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "3d89-8b67-87ac-611d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CAVALRY", "id": "cf26-ff66-c7a2-a73f", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CHAMPION", "id": "0cc4-d871-85bb-a107", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "MUSICIAN (1/5)", "id": "5a9e-2abf-89cd-6c6e", "hidden": false, "primary": false, "targetId": "95df-b810-a708-e4ba"},
+          {"name": "STANDARD BEARER (1/5)", "id": "96c9-b7f3-731a-d691", "hidden": false, "primary": false, "targetId": "8561-dd68-9421-52d1"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Centigors",
+            "id": "5156-7b62-6ac3-653a",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Gutpiercer Spear",
+            "id": "9ed6-e8a7-c07a-2551",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Gutpiercer Spear",
+            "id": "4ce6-8a37-e656-15e6",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend), Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Clawed Forelimbs",
+            "id": "5175-cd86-0c7e-ea62",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Drunken Revelry",
+            "id": "b0df-ba39-aa3f-3085",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can use this ability if it is not in combat. It has WARD (4+) for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d283-37ee-e869-e2bd",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 5\nBase Size: Centigors: 60 × 35mm\nRegiment Options: Brayherd, Cavalry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "ba33-6d4a-95cc-30f5",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "1604-e7ca-f2d1-d754",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Gargant",
+        "id": "a5a4-e1c4-e2fc-3029",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "9d34-c17d-bcd2-84bc", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "ee30-3d0b-34b4-33cb", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "MONSTER", "id": "1d00-3c48-6d91-035b", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Chaos Gargant",
+            "id": "3e9e-3e59-086d-0a67",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Throwin' Rocks",
+            "id": "c0d1-e00f-20e1-b027",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "5+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Massive Club",
+            "id": "8db2-1abb-165c-d724",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "'Eadbutt",
+            "id": "10c2-61ea-e5bf-a0ae",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "4", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Mighty Kick",
+            "id": "0ea8-97fe-d6fc-b6bd",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Whipped Into A Frenzy",
+            "id": "5ca9-5e93-1fbf-4edb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is within 6\" of any friendly BEASTS OF CHAOS HEROES, add 1 to the Attacks characteristic of this unit's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Timberrrrr!",
+            "id": "1dc8-8654-b84e-4564",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When this unit is destroyed, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of this unit. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "3abf-7b80-025d-5108",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Chaos Gargant: 90 × 52mm\nRegiment Options: Monster\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Warhounds",
+        "id": "e53c-9c36-e008-5f61",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "483e-e161-4ac6-57e5", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "0d1f-61e9-d2cc-6dae", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "BEAST", "id": "0e31-5a5e-2263-5be2", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
+        "profiles": [
+          {
+            "name": "Chaos Warhounds",
+            "id": "9bd8-87b0-8956-cdd5",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Canine Jaws",
+            "id": "0a82-475b-87b7-9db9",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Beast",
+            "id": "9ebd-2c60-4224-fcf6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Outrunners of Chaos",
+            "id": "4ab3-e15e-75d3-c505",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: You declared a Charge ability for this unit - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Change one of the dice in the charge roll to a 4.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "8337-e063-958a-3f42",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Beast", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Chaos Warhounds: 60 × 35mm\nRegiment Options: Beast\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "2b15-c426-b164-c6a1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "acbb-af33-8f82-cf7e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}]
+          }
+        ]
+      },
+      {
+        "name": "Chimera",
+        "id": "45c5-28d5-73b6-c9c4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "d4f7-7690-cf60-c6be", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "e90f-b368-025c-347d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "FLY", "id": "d3e3-f381-0f1b-b989", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MONSTER", "id": "e99c-58a8-2868-9d01", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}],
+        "profiles": [
+          {
+            "name": "Chimera",
+            "id": "d13f-5c46-472a-7b02",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Brimstone Breath",
+            "id": "f5cd-a2f1-ee74-5d50",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "2+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Companion", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Chimeric Heads",
+            "id": "7d5c-1791-e715-2d2a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Mauling Claws",
+            "id": "cde3-278a-af31-7e9a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Thricefold Savagery",
+            "id": "bd27-8e3d-ac85-3e7f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 3 dice. For each 4+, add 1 to the Attacks characteristic of this unit's Chimeric Heads for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "321c-435b-69e8-51f1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Chimera: 120 × 92mm\nRegiment Options: Monster\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cockatrice",
+        "id": "54da-6c93-2f0c-0112",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "050f-9f68-bcb3-c9aa", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "3edf-184f-0301-ec69", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "BEAST", "id": "3186-953f-df7e-5da8", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"},
+          {"name": "FLY", "id": "1924-b979-078e-3436", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "profiles": [
+          {
+            "name": "Cockatrice",
+            "id": "298e-cb11-35df-9cb6",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Stabbing Beak and Talons",
+            "id": "4db3-893f-1fbf-168d",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Beast",
+            "id": "d41a-b25c-5f5e-2ed2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Petrifying Gaze",
+            "id": "fa04-5ed5-a533-3ef1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army,) Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a visible enemy unit within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each model in the target unit. For each 6, inflict 1 mortal damage on the target. If any damage points are allocated to the target by this ability, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "db9f-65d0-4dcf-4015",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Beast", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Cockatrice: 60mm\nRegiment Options: Beast\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cygor",
+        "id": "d61d-b0cf-de52-9cb9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "fff8-a150-4ce3-0ccc", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "475a-9618-ec20-1608", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "WARHERD", "id": "f017-3c41-e570-43ef", "hidden": false, "primary": false, "targetId": "fbe8-b04c-8f86-d987"},
+          {"name": "MONSTER", "id": "ffc5-4ce1-176b-13d4", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Cygor",
+            "id": "b9de-17dc-21e8-193f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Desecrated Boulder",
+            "id": "92e0-f17a-e89c-eaf7",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "1", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "2", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3+3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Massive Horns",
+            "id": "6e06-2cc5-1317-2af1",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-MANIFESTATION (+1 Rend), Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "fdd4-cab5-77d7-8c9b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Massive Horns is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Soul-eater",
+            "id": "58b2-0b0c-d8c1-08e6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "This unit can use UNBIND abilities as if it had WIZARD (1). Each time this unit unbinds a spell, inflict D3 mortal damage on the caster.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Consume Endless Spell",
+            "id": "26de-4692-923d-c015",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an ENDLESS SPELL within 9\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 2D6. If the roll exceeds the target's Banishment characteristic:\nThe target is banished.\nHeal (X) this unit, where X is an amount equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d3ee-cdff-eec0-0a36",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Cygor: 120 × 92mm\nRegiment Options: Monster\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Doomblast Dirgehorn",
+        "id": "93e6-caa6-20d5-2a40",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "7598-81f8-2d5e-c94b", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "46e7-a514-0b45-6470", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "ENDLESS SPELL", "id": "37a8-95d5-810d-b403", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "MANIFESTATION", "id": "d25b-2f61-63a3-dfd4", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "9378-5604-0ff2-47ca", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Doomblast Dirgehorn",
+            "id": "4b64-91d9-d9eb-707f",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Booming Cacophony",
+            "id": "8ff9-d339-d7d4-a83e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When this MANIFESTATION is set up, the range of this ability is 6\". Subtract 1 from wound rolls for attacks made by enemy units while they are within range of this MANIFESTATION's ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Louder and Louder",
+            "id": "e8dc-98e0-be7d-779d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Increase the range of this MANIFESTATION's 'Booming Cacophony' ability by 6\". This effect can be applied multiple times to this MANIFESTATION and is cumulative. If this MANIFESTATION is removed from play, this effect no longer applies.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "1d39-1a2a-4bf3-6b11",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Doomblast Dirgehorn: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Doombull",
+        "id": "3e4f-fdc5-f764-5e53",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "a958-7717-1aae-e9d7", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "1f0b-4ff6-6613-e109", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "WARHERD", "id": "467a-5492-263d-5692", "hidden": false, "primary": false, "targetId": "fbe8-b04c-8f86-d987"},
+          {"name": "HERO", "id": "da27-b94f-f699-e6db", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "89b8-4d72-247d-6e8e", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 170}],
+        "profiles": [
+          {
+            "name": "Doombull",
+            "id": "1bb7-c22c-d8e6-6cbb",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Slaughterer's Axe",
+            "id": "721f-68ed-8df5-dc20",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Alphabeast Horns",
+            "id": "65b0-42c4-8652-3013",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Alpha Charge",
+            "id": "29c1-57c8-53f8-5814",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Slaughterer's Call",
+            "id": "98dd-de9e-a178-44eb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly WARHERD unit that is not in combat and is wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the target, to a maximum of 3.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "f61e-5986-d723-c59f",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Doombull: 50mm\nRegiment Options: 0-1 %000013865Herd Alpha%, Any %000002678Beasts of Chaos%\nNotes: This HERO can join an eligible regiment as a Herd Alpha.\nThis unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Ogor Shaggoth",
+        "id": "ba8e-f5cd-1910-f4ff",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "9217-dd7d-92d6-b90b", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "2d26-4ea7-3e22-a6a9", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "THUNDERSCORN", "id": "295a-5709-5788-34a3", "hidden": false, "primary": false, "targetId": "8ea6-aa73-36b4-795b"},
+          {"name": "HERO", "id": "7f18-e152-4205-2541", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "MONSTER", "id": "e618-e9cd-e497-a10c", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"},
+          {"name": "WIZARD (1)", "id": "8339-eb95-5b4c-c229", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 220}],
+        "profiles": [
+          {
+            "name": "Dragon Ogor Shaggoth",
+            "id": "3e0c-5d48-7894-def4",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Crackling Bolts",
+            "id": "bc4e-c8ef-99a1-92c6",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "12\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2D6", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "3+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Crit (2 Hits), Shoot in Combat", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Storm-forged Axe",
+            "id": "088f-d0c4-8f63-64be",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Scion of the Primordial Storm",
+            "id": "f656-1d91-8a8d-326c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Reaction - Reaction: Opponent declared a Spell ability - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit or a friendly Dragon Ogors unit wholly within 12\" of this unit was picked to be the target of that spell, roll a dice. On a 4+, ignore the effect of that spell on this unit or that friendly unit. This unit can use this ability more than once per phase but only once per SPELL ability.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Beneath The Tempest",
+            "id": "504b-2837-50a4-06a3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick each enemy unit in combat with this unit to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 2+, Heal (X) this unit, where X is an amount equal to the roll. Then, roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "9a53-fdd1-a69c-4e57",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Dragon Ogor Shaggoth: 90 × 52mm\nRegiment Options: 0-1 %000013865Herd Alpha%, Any %000002678Beasts of Chaos%\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Dragon Ogors",
+        "id": "8d1f-b4bd-6153-ce2f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "3c47-88c1-7cce-85b8", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "063d-05eb-2f39-910d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "THUNDERSCORN", "id": "82cf-5015-6835-5b2b", "hidden": false, "primary": false, "targetId": "8ea6-aa73-36b4-795b"},
+          {"name": "CAVALRY", "id": "a734-4a06-4a85-1372", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}],
+        "profiles": [
+          {
+            "name": "Dragon Ogors",
+            "id": "d177-01fa-9148-bad0",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Storm-forged Weapons",
+            "id": "221a-4111-41f7-1b4a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Raking Foreclaws",
+            "id": "6beb-ee6e-f737-7645",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Speed Of An Avalanche",
+            "id": "000a-b5e5-04f7-c4bc",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit did not charge this turn and is in combat with an enemy unit that charged this turn, roll a dice. On a 4+, this unit has STRIKE-FIRST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5472-99dc-4726-d7e1",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Cavalry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 3\nBase Size: Dragon Ogors: 90 × 52mm\nRegiment Options: Cavalry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "6f50-0545-403f-e43b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "4872-6a20-8ad5-185f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}]
+          }
+        ]
+      },
+      {
+        "name": "Ghorgon",
+        "id": "ac98-cf9e-3bcb-49a7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "045d-78b2-bde9-48dd", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "0c6c-3884-802d-9936", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "WARHERD", "id": "13ce-6c01-258d-7398", "hidden": false, "primary": false, "targetId": "fbe8-b04c-8f86-d987"},
+          {"name": "MONSTER", "id": "74d2-c230-8f57-334c", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 180}],
+        "profiles": [
+          {
+            "name": "Ghorgon",
+            "id": "001e-98f4-74bc-fe25",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Butchering Blades",
+            "id": "f936-c1e0-b0a6-1ec5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "7", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend), Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Huge Slavering Maw",
+            "id": "69dc-1dde-586a-3c99",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D6", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Battle Damaged",
+            "id": "180c-1795-3582-d137",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Butchering Blades is 4.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Swallow Whole",
+            "id": "ac5a-7235-53db-b603",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll exceeds the target's Health characteristic:\n1 model in the target unit is slain.\nHeal (X) this unit, where X is an amount equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "fb23-6370-064d-cab0",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Ghorgon: 120 × 92mm\nRegiment Options: Monster\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gors",
+        "id": "d493-a7a9-48f9-bf45",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "0dd2-bb79-a5f9-067c", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "2ad8-56d7-5fb7-56bf", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "155e-7ceb-d156-70f1", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CHAMPION", "id": "d399-8bc7-d14e-f9de", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "4739-1cd9-7a30-18aa", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "04ed-407c-6ae7-a365", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "c7a8-568d-5234-5921", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Gors",
+            "id": "f1ea-74de-ea95-c3bf",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Hacking Blades",
+            "id": "d1de-e500-0aef-15de",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Gor Stampede",
+            "id": "ae19-d94e-c447-2487",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit charged this phase, pick an enemy non-HERO INFANTRY unit that has fewer models than this unit and is within 1\" of it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Roll a dice. On a 3+, the target has STRIKE-LAST for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "d74a-73b4-95f1-55e3",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Gors: 32mm\nRegiment Options: Brayherd, Infantry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "8474-f7a4-6976-a006",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "0b20-f7fd-6094-a908",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}]
+          }
+        ]
+      },
+      {
+        "name": "Grashrak's Despoilers",
+        "id": "5b5b-15c8-b1b3-f65f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "71de-e17e-6fa1-7922", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "e8ed-6f10-dbc1-25e2", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "5c21-2b06-3c42-8343", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CHAMPION", "id": "3356-65a9-43a5-c25b", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "f020-d513-4bc3-a6dc", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "UNIQUE", "id": "7958-71ca-2556-6a0d", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
+          {"name": "LEGENDS", "id": "fd30-9012-e3f3-4584", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
+        ],
+        "constraints": [
+          {
+            "id": "39ea-805c-cf5d-8183",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
+        "profiles": [
+          {
+            "name": "Grashrak's Despoilers",
+            "id": "92f8-eb74-fb80-8867",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "8\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Despoiler Shortbow",
+            "id": "99b2-78fc-1773-6dea",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "15\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "4+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Despoiler Weapons",
+            "id": "9360-d60e-5b38-53a5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Violent Despoilers",
+            "id": "ccb8-b599-3bfb-c050",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to hit rolls for this unit's attacks while it is wholly outside friendly territory.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Grashrak Fellhoof",
+            "id": "0c5b-ad40-f0c5-ca83",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "While this unit's Grashrak Fellhoof is on the battlefield, it has WIZARD (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "2838-43ce-dfb3-10ce",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 6\nBase Size: Grashrak Fellhoof and Draknar: 32mm; Murghoth Half-Horn, Khorsh 'the Sneak', Ushkor, Gnarl: 25mm\nNotes: This unit cannot be reinforced.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Great Bray-Shaman",
+        "id": "f264-7365-b37b-15bf",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "74f3-daf2-d100-f065", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "42b2-b494-8319-7f57", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "3411-6ce7-6aac-4e97", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "HERO", "id": "7d9a-8366-b477-c4e3", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
+          {"name": "INFANTRY", "id": "d31a-2988-411d-710f", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "WIZARD (1)", "id": "be46-73fc-457f-a90d", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
+        "profiles": [
+          {
+            "name": "Great Bray-Shaman",
+            "id": "1ce3-6a5f-3a8f-2b59",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "5", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Fetish Staff",
+            "id": "c2fd-bc8e-0d77-9bbd",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Infuse With Bestial Vigour",
+            "id": "88c3-405d-dc94-d74a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, the target can use a RUN ability and still use CHARGE abilities later in the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "6904-0c36-9e4c-397a",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry Hero", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Great Bray-Shaman: 32mm\nRegiment Options: 0-1 %000013865Herd Alpha%, 0-1 %000010815Beast%, Any %000002677Brayherd%\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herdstone",
+        "id": "7af6-1565-85c2-69e9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "568f-5b74-b6ba-4999", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "473e-99d1-30b3-1ff4", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "FACTION TERRAIN", "id": "adb1-5288-9472-c2dc", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Herdstone",
+            "id": "5073-2c6e-800d-4184",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "-", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "14", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "0", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Entropic Lodestone",
+            "id": "c370-664d-4ae2-e33e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "From the second battle round onwards, add 1 to the Rend characteristic of melee weapons used by friendly BEASTS OF CHAOS units while they are wholly within 24\" of this terrain feature.\n\nIf this terrain feature is wholly within 18\" of the centre of the battlefield, this ability affects all friendly BEASTS OF CHAOS units on the battlefield instead of those wholly within 24\" of it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e251-609b-4871-31ce",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Faction Terrain", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Herdstone: Use model", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jabberslythe",
+        "id": "9904-f368-4a44-c24b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "1ce9-f9de-80dc-af39", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "6f97-213b-5012-84db", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "FLY", "id": "d350-e94a-ef45-8442", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MONSTER", "id": "a64d-6ea6-178a-66d6", "hidden": false, "primary": false, "targetId": "cdb6-30a5-5bcc-2026"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 190}],
+        "profiles": [
+          {
+            "name": "Jabberslythe",
+            "id": "0ec3-01dc-dcb1-4832",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "12", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Slythey Tongue",
+            "id": "ca8b-9094-d3e3-71c4",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "8\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "3", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "2+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "1", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "D3", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "Shoot in Combat, Companion", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Vorpal Claws and Tail",
+            "id": "9ed1-7a50-9083-811a",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Aura of Madness",
+            "id": "1aea-196d-c458-ba02",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Roll a D3. On a 2+, pick up to a number of enemy units equal to the roll that are within 9\" of this unit to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, each time the unmodified hit roll for a combat attack made by the target is 1, inflict 1 mortal damage on the target after the FIGHT ability has been resolved.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5d74-1fe5-62ff-31e6",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Monster", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Jabberslythe: 120 × 92mm\nRegiment Options: Monster\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ravening Direflock",
+        "id": "4688-e937-2015-8114",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "36a1-147f-dd47-42d0", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "9300-aec5-5106-9404", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "ENDLESS SPELL", "id": "4e81-c5aa-03f3-9b8e", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "FLY", "id": "01b0-9c45-19bc-b881", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MANIFESTATION", "id": "bdc2-2fd4-23e9-e97e", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "c64b-29d5-6bc7-095b", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Ravening Direflock",
+            "id": "fe48-c7e7-5da9-9bf1",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "16\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "7", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Murderous Beaks",
+            "id": "130f-8251-b989-1f1f",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Multiple Parts",
+            "id": "25ec-53e0-3cc7-dc20",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "When a number of damage points equal to this MANIFESTATION's Health characteristic are allocated to it, this MANIFESTATION is destroyed and all of its parts are removed from play.\n\nEach time this MANIFESTATION moves, each of its parts must end within 1\" of at least 1 other part.\n\nEach part of this MANIFESTATION is armed with Murderous Beaks.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Harbingers of Dark Omens",
+            "id": "f938-dfa0-dc93-65e7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Subtract 5 from the control scores of enemy units while they are within 12\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ead1-0ab6-607d-0416",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 3\nBase Size: Ravening Direflock: 40mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Razorgor",
+        "id": "d7a9-8e06-37ed-8285",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "a8d8-f8cd-482a-0912", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "96cb-c084-e094-96e2", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "BEAST", "id": "53de-5d47-4bdc-114f", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 70}],
+        "profiles": [
+          {
+            "name": "Razorgor",
+            "id": "8b4b-7a50-8afb-0f84",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Large Tusks and Hooves",
+            "id": "62fd-3255-9178-7ba5",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Beast",
+            "id": "f9c0-6846-78a7-3cef",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Feed On Mangled Remains",
+            "id": "0ee9-3917-b799-a666",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time this unit uses a FIGHT ability, after that FIGHT ability has been resolved, Heal (D3) this unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5eb6-1bd9-4df7-05b7",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Beast", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Razorgor: 75 × 42mm\nRegiment Options: Beast\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tuskgor Chariots",
+        "id": "a467-b2fd-1c46-89bb",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "2fba-a895-f11f-3ce7", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "75d7-a650-f51e-1fd2", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "29c5-c4d3-68e8-3ece", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "WAR MACHINE", "id": "3177-9133-365d-1c21", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
+        "profiles": [
+          {
+            "name": "Tuskgor Chariots",
+            "id": "9e0f-ff60-a182-4b2d",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "7", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Despoiler Weapons",
+            "id": "2672-15e0-9650-4728",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Tuskgors' Iron-hard Tusks",
+            "id": "91da-ba86-475a-1c05",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "5+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Companion", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Tuskgor Charge",
+            "id": "1ea1-9e47-def3-5b24",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "475b-76eb-ff59-32cb",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "War Machine", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 1\nBase Size: Tuskgor Chariots: 105 × 70mm\nRegiment Options: Brayherd, War Machine\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ungor Raiders",
+        "id": "9802-bd12-2c54-bc93",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "2d78-c573-2c76-e3d2", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "02f8-b6f7-880f-29d4", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "13d9-beb7-ae59-ef36", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CHAMPION", "id": "9557-5a68-35b9-d9bc", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "4770-8015-1b33-0156", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "ea45-3512-80e3-9aff", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "8c74-4a3b-d09a-1e2e", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Ungor Raiders",
+            "id": "a433-2904-f6a3-21ef",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Raider Bow",
+            "id": "c3cb-1310-eee3-6350",
+            "hidden": false,
+            "typeId": "d6e3-c330-54cd-1315",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {"name": "Range", "$text": "18\"", "typeId": "c8e2-81fa-be55-95ad"},
+              {"name": "Attacks", "$text": "2", "typeId": "a768-8563-5056-92ed"},
+              {"name": "Hit", "$text": "4+", "typeId": "e6ec-d615-6794-743b"},
+              {"name": "Wound", "$text": "5+", "typeId": "9ed4-c4af-2bb8-3035"},
+              {"name": "Rend", "$text": "-", "typeId": "9e02-41f2-6e2d-ab49"},
+              {"name": "Damage", "$text": "1", "typeId": "ec32-6bcb-45ae-a06d"},
+              {"name": "Ability", "$text": "-", "typeId": "14dd-b281-bb59-3f99"}
+            ]
+          },
+          {
+            "name": "Jagged Shank",
+            "id": "c7ad-b04e-b81b-61e9",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Hidden Volley",
+            "id": "7dc2-2311-23f1-0968",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If this unit is in reserve in ambush, pick a non-HERO enemy unit within 12\" of a battlefield edge to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the number of models in this unit. For each 6, inflict 1 mortal damage on the target. Then, in your next movement phase, set up this unit on the battlefield using the 'Beastherd Ambush' ability. If it is not possible to do so, it is destroyed.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "5b98-261b-38b0-8202",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Ungor Raiders: 25mm\nRegiment Options: Brayherd, Infantry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "bfa4-bf31-1743-57c5",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "497a-2279-7eb0-ca95",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Ungors",
+        "id": "b1f6-a864-6f16-9b1f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "202b-c28a-11dc-34fe", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "BRAYHERD", "id": "30bc-15d7-2731-4d7d", "hidden": false, "primary": false, "targetId": "928b-b3ba-2e60-9728"},
+          {"name": "CHAOS", "id": "4d85-3577-2e40-fc2e", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "CHAMPION", "id": "2d5b-7f96-8165-abf0", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
+          {"name": "INFANTRY", "id": "a876-cd7f-380c-3ff2", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "MUSICIAN (1/10)", "id": "2470-d3c3-5093-3661", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
+          {"name": "STANDARD BEARER (1/10)", "id": "1fbf-3533-bd96-5174", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
+        "profiles": [
+          {
+            "name": "Ungors",
+            "id": "ef4d-a64c-790b-fa05",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Gnarled Weapon",
+            "id": "484f-d80b-b500-5080",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Crit (2 Hits)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Fleet of Hoof",
+            "id": "d3c5-a23f-5d4c-2b5e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If this unit is in combat, roll a dice. On a 3+, this unit can immediately use the 'Retreat' ability as if it were your movement phase without any mortal damage being inflicted on it.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "e4fe-4191-f91b-fb4b",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Infantry", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Unit Size: 10\nBase Size: Ungors: 25mm\nRegiment Options: Brayherd, Infantry\nNotes: This unit will move to Warhammer Legends on 1 June 2025.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Reinforced",
+            "id": "1b68-0a09-bfc7-318c",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "65fe-88f1-099d-b43a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}]
+          }
+        ]
+      },
+      {
+        "name": "Wildfire Taurus",
+        "id": "eaae-4c7b-8e38-9a08",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "BEASTS OF CHAOS", "id": "5359-b2ab-89da-6c7f", "hidden": false, "primary": false, "targetId": "87ca-fb9c-d81e-90cb"},
+          {"name": "CHAOS", "id": "6d76-fa29-3955-e3db", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
+          {"name": "ENDLESS SPELL", "id": "73a6-5b22-6ac5-a22b", "hidden": false, "primary": false, "targetId": "8433-bd29-e785-f2b1"},
+          {"name": "FLY", "id": "0133-92ad-6bfa-d119", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
+          {"name": "MANIFESTATION", "id": "6e14-b049-ff5a-335e", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"},
+          {"name": "WARD (6+)", "id": "afbf-8a06-ddc1-4861", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Wildfire Taurus",
+            "id": "6d9c-2bba-4029-4115",
+            "hidden": false,
+            "typeId": "b25b-4b84-ca43-bd58",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "Move", "$text": "12\"", "typeId": "c69a-de32-7a66-b8ae"},
+              {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
+              {"name": "Control", "$text": "8", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "6+", "typeId": "6e78-0031-6187-88a3"}
+            ]
+          },
+          {
+            "name": "Taurine Horns",
+            "id": "f491-1d4d-0352-98de",
+            "hidden": false,
+            "typeId": "efc5-2391-d26b-1c01",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
+            ]
+          },
+          {
+            "name": "Trail of Destruction",
+            "id": "23c1-82a9-b43f-7656",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "If this unit charged this phase, pick an enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a number of dice equal to the unmodified charge roll. For each 4+, inflict 1 mortal damage on the target. If any damage points are allocated to the target by this ability, the target has STRIKE-LAST for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "Battle Profile",
+            "id": "ed69-827a-5d4f-4ad8",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "Endless Spell", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Unit Size: 1\nBase Size: Wildfire Taurus: 105 × 70mm", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          }
+        ]
       }
-    ],
-    "sharedSelectionEntries": []
+    ]
   }
 }

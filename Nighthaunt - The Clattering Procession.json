@@ -3,102 +3,795 @@
     "name": "Nighthaunt - The Clattering Procession",
     "id": "478e-6d25-980f-483e",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "fd8a-48a3-0a19-104e", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "88a8-9160-53e8-3ab3", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Nighthaunt - Library", "id": "c2ef-3dc7-591d-a491", "importRootEntries": false, "targetId": "1a00-0c68-0e2d-d776", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "fd8a-48a3-0a19-104e",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Clattering Procession",
+        "id": "0ab0-c4a5-8446-242e",
+        "hidden": false,
+        "import": true,
+        "targetId": "2900-c532-bdb5-7161",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "af39-35ab-7ba2-79d2", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "88a8-9160-53e8-3ab3",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "e413-b097-24c6-4e96",
+        "hidden": false,
+        "import": true,
+        "targetId": "9cfb-c655-ce5a-4f81",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "5015-af2b-69b8-576b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "c2ef-3dc7-591d-a491",
-        "name": "Nighthaunt - Library",
-        "targetId": "1a00-0c68-0e2d-d776",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "f44e-421c-3f63-db4c",
+        "hidden": false,
+        "import": true,
+        "targetId": "1712-47c4-66b4-2d71",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "ac7a-6e41-0813-6311", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Awlrach the Drowner",
+        "id": "d567-8f68-6ff9-aeae",
+        "hidden": false,
+        "import": true,
+        "targetId": "51ba-1787-21cf-4456",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "df62-ad91-25a2-c7b8", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Black Coach",
+        "id": "51fc-d035-26e8-2b29",
+        "hidden": false,
+        "import": true,
+        "targetId": "e0a9-b3bc-f85f-9c3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4875-3b7c-0872-565f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bladegheist Revenants",
+        "id": "0440-ea76-1332-580f",
+        "hidden": false,
+        "import": true,
+        "targetId": "201d-45af-2fa9-c7be",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e6e6-1552-f172-b1da", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cairn Wraith",
+        "id": "7bd6-a89f-d5ce-71f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "d61e-92a4-9224-74f6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e5cd-ddcf-696e-4a68", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0f5c-bcd8-b5b0-f9cf", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "11c1-00c7-98fa-6013", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Chainghasts",
+        "id": "fa58-63a1-6ccf-b157",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a02-3d0d-4cd9-96b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b4f6-ea03-8461-f165", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chainrasps",
+        "id": "a593-f9b3-6870-965c",
+        "hidden": false,
+        "import": true,
+        "targetId": "e54f-471b-5892-8e05",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4749-7232-48c4-9c13", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Craventhrone Guard",
+        "id": "c855-b609-db38-4358",
+        "hidden": false,
+        "import": true,
+        "targetId": "c459-4a0a-2941-93a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2fe9-e6a8-9999-6bc8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadblade Harrows",
+        "id": "1abd-443d-f26a-1c21",
+        "hidden": false,
+        "import": true,
+        "targetId": "500d-d44a-c432-7c32",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c460-38aa-737e-c002", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadscythe Harridans",
+        "id": "2927-22bc-6028-3599",
+        "hidden": false,
+        "import": true,
+        "targetId": "0e7b-1a83-80d6-c4af",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "33c8-25fc-5d07-85fd", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Glaivewraith Stalkers",
+        "id": "e4dd-b103-9979-0cb3",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fb5-bd91-de04-35ad",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2364-45d2-f74a-06a6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grimghast Reapers",
+        "id": "696b-0114-35b4-1d61",
+        "hidden": false,
+        "import": true,
+        "targetId": "399e-07fd-c276-9969",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "adda-fdf6-7593-13d5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Guardian of Souls",
+        "id": "54be-4f10-a233-638e",
+        "hidden": false,
+        "import": true,
+        "targetId": "d631-fa19-3bd1-1105",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cd14-0d2b-8d42-ebea", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c51b-e111-3abb-8301", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8869-870d-7e93-66b5", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hexwraiths",
+        "id": "35d9-469a-6c1e-a00f",
+        "hidden": false,
+        "import": true,
+        "targetId": "794c-886b-923b-8b3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9281-5727-28bb-ca66", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Knight of Shrouds",
+        "id": "7779-b152-d0ae-648c",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b64-943b-4723-c0ec",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ea7b-96d2-ad75-ad8c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "98e1-6336-f758-baa5", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0224-27f1-edd6-3767", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Knight of Shrouds on Ethereal Steed",
+        "id": "f021-5605-4f7f-06b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "c272-624e-921e-356d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3b11-719a-ef10-839f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2c9f-4d53-b95c-dbd6", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1df4-a83b-8150-7ec0", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Krulghast Cruciator",
+        "id": "6a13-9cbe-4082-5094",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d4d-503a-a928-fc81",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "34da-af5c-aa3b-06ea", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "44f1-cb5c-5479-9386", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3ea4-6faf-6f77-66f6", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Kurdoss Valentian, the Craven King",
+        "id": "d075-c1dc-59de-b23f",
+        "hidden": false,
+        "import": true,
+        "targetId": "a703-0996-9262-3c35",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ea9f-ccd6-aeb3-8f7b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lady Olynder, Mortarch of Grief",
+        "id": "98f2-3730-8c09-fe0a",
+        "hidden": false,
+        "import": true,
+        "targetId": "38a2-8d68-3f33-5eea",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "82c4-da07-646d-b070", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lord Executioner",
+        "id": "bdb0-ae47-52e0-42f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "b533-bb29-83c9-0673",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d0b0-b620-d776-7903", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0020-3dc8-866d-4d93", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "badd-a103-2a7a-6805", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord Vitriolic",
+        "id": "ff71-93f2-6d0e-eb44",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b2e-652c-684d-766b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8e1c-eebb-ee97-0b63", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "34f5-8e2f-32c3-e8f8", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1358-54e2-8aa0-41d4", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Mortalis Terminexus",
+        "id": "a7d1-bf8c-fe1e-3b26",
+        "hidden": false,
+        "import": true,
+        "targetId": "b602-e49e-4fed-5390",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "cd73-7fcb-668d-780f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Myrmourn Banshees",
+        "id": "0d83-c078-4e95-8ddf",
+        "hidden": false,
+        "import": true,
+        "targetId": "0744-4849-bd34-947f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a740-b9fc-1e2a-b1eb", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "525d-5123-fff5-3fad",
+        "hidden": false,
+        "import": true,
+        "targetId": "02ee-e33c-3140-4733",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ce82-ea70-0279-0efa", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Nexus of Grief",
+        "id": "13b0-0c05-7a0d-add4",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a16-2c63-e142-803d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "2595-e785-e061-d240", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Pyregheists",
+        "id": "5194-c840-48fb-73ae",
+        "hidden": false,
+        "import": true,
+        "targetId": "552a-1e09-4a7c-ec8a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e119-b710-4882-31aa", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Reikenor the Grimhailer",
+        "id": "bb1f-ec3e-6d69-c51d",
+        "hidden": false,
+        "import": true,
+        "targetId": "5664-2b51-9975-232a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "22c5-6d2f-90ba-eee0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Black Coach",
+        "id": "6ff3-71a4-1582-76dd",
+        "hidden": false,
+        "import": true,
+        "targetId": "d3a0-2975-e9ea-6753",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6c41-9145-72d5-53d3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Spirit Hosts",
+        "id": "14ce-fd4a-9e24-fa76",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a59-2ea5-ef58-8f79",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6883-b2a0-4ee7-df4f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Black Coach",
+        "id": "5d52-f5b4-7324-8631",
+        "hidden": false,
+        "import": true,
+        "targetId": "64f1-22ee-b612-b621",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cbce-2444-6d2a-3c73", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Kurdoss Valentian, the Craven King",
+        "id": "940b-22a5-6ab5-70b9",
+        "hidden": false,
+        "import": true,
+        "targetId": "e1a6-56e0-4f3f-70c9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9c20-618a-bd42-c449", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scriptor Mortis",
+        "id": "2ed0-a4c7-db6b-3a8d",
+        "hidden": false,
+        "import": true,
+        "targetId": "21f7-7355-c6c4-a541",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6bab-8c71-86a3-4444", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7764-b155-0d9d-e25a", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3d7b-5255-ff8f-d907", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Shyish Reaper",
+        "id": "e89a-4521-3fb2-dc8a",
+        "hidden": false,
+        "import": true,
+        "targetId": "a600-b6ec-86d7-84ac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "47d2-449a-1253-385f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Spirit Hosts",
+        "id": "c76b-9451-18eb-4cf9",
+        "hidden": false,
+        "import": true,
+        "targetId": "f92a-473f-0cae-e126",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f56f-5a24-71c5-2019", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spirit Torment",
+        "id": "7397-bcc3-cd82-94b6",
+        "hidden": false,
+        "import": true,
+        "targetId": "7501-094c-65b5-39a0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "12b7-ea85-a499-310d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ca3c-ce10-ad3d-071a", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "41c2-874c-c443-160f", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Headsmen's Curse",
+        "id": "4801-d26b-c2d5-bea4",
+        "hidden": false,
+        "import": true,
+        "targetId": "d576-4c9c-29b4-8ad1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9abf-9624-dd37-48b4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thorns of the Briar Queen",
+        "id": "1f66-ac29-660b-3826",
+        "hidden": false,
+        "import": true,
+        "targetId": "c180-62b2-ac1c-b2f7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dc34-f72a-6ca7-c107", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tomb Banshee",
+        "id": "7e52-5dea-d57f-a0d9",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e16-c8ab-002b-7617",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8c1a-0002-17bf-55fd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6ae5-2e9a-07af-22c5", "hidden": false, "import": true, "targetId": "11c0-e54c-33ec-3d63", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c82a-b848-47a3-86f7", "hidden": false, "import": true, "targetId": "18f1-9be5-d4e5-d19b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vault of Souls",
+        "id": "b873-bb6d-b9ea-7688",
+        "hidden": false,
+        "import": true,
+        "targetId": "5bd1-e994-abcc-7933",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "0513-1710-10e4-f367", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "0550-8131-012f-edb7",
-        "name": "Battle Traits: Nighthaunt - The Clattering Procession",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Clattering Procession",
+        "id": "2900-c532-bdb5-7161",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "f5b0-ab60-352a-578f",
-            "type": "min",
-            "value": 1,
+            "id": "5536-5e47-331a-fb62",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "d605-edb0-70ad-8008",
-            "type": "max",
-            "value": 1,
+            "id": "c4a3-2123-404b-e96f",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "d7cb-ed6d-d3b9-6b19",
-            "name": "Nighthaunt - The Clattering Procession Battle Traits",
+            "name": "ETHEREAL",
+            "id": "163c-8f25-029f-6f34",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Ignore negative modifiers to save rolls for friendly NIGHTHAUNT units.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE SPEED OF DEATH",
+            "id": "d5b7-458f-9f45-f502",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "Pick a friendly CLATTERING PROCESSION unit that used a CHARGE or RETREAT ability this turn, is not in combat and is wholly within 9\" of a battlefield edge to use this ability.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Nighthaunt - The Clattering Procession."
-              }
+                "$text": "Remove that unit from the battlefield and set it up again wholly within 9\" of a battlefield edge and more than 3\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "SPECTRAL SWIFTNESS",
+            "id": "438f-cf84-ab2d-7111",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly CLATTERING PROCESSION unit that is in combat to use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "That unit can move a distance up to its Move characteristic. It can pass through other models and the combat ranges of enemy units, but it cannot end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Move, Retreat", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PITILESS REAPERS",
+            "id": "c7fb-eaba-5514-7d5c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CLATTERING PROCESSION unit that passed across any enemy units this phase to use this ability, then pick 1 of those enemy units to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each model in the CLATTERING PROCESSION unit that passed across the target. Add 1 to the roll if any friendly CLATTERING PROCESSION Black Coaches passed across the target this phase. For each 6+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "30b2-8feb-225f-6438",
-        "name": "Battle Traits: Nighthaunt - The Clattering Procession",
+        "name": "Heroic Traits",
+        "id": "11c0-e54c-33ec-3d63",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "0550-8131-012f-edb7",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "13f4-13f0-cb9d-3e6a",
-            "name": "Configuration",
+            "id": "906a-181e-fcca-0e6b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "758f-030b-5c4a-4918",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "SILENT OVERSEER",
+            "id": "3430-e0e7-2cef-f92a",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SILENT OVERSEER",
+                "id": "7bfc-8d2e-e539-b58b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick up to 3 friendly CLATTERING PROCESSION units wholly within 12\" of this unit to be the targets.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, the targets can use CHARGE abilities even if they used a RETREAT ability in the same turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "18f1-9be5-d4e5-d19b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "8a16-7192-d593-14d6",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "14b3-53d1-a65e-c657",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "TALISMAN OF THE NADIR",
+            "id": "a0ec-f3ff-6bd0-5a57",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TALISMAN OF THE NADIR",
+                "id": "5eba-c098-3b26-2aa6",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Reaction - Reaction: Opponent declared a SPELL ability - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If a friendly CLATTERING PROCESSION unit wholly within 12\" of this unit was picked to be the target of that spell, this unit can use the 'Unbind' ability as if it had WIZARD (1). Add 1 to the unbinding roll for that ability.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "9cfb-c655-ce5a-4f81",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "2e62-4474-c2e2-7988",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3741-235f-9209-c5d9",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (The Clattering Procession)",
+            "id": "ea1f-155d-8a01-9f8b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SPECTRAL LASHES",
+                "id": "e92b-fb9b-c3a2-fbef",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "4", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CLATTERING PROCESSION WIZARD to cast this spell, pick a visible friendly CLATTERING PROCESSION unit wholly within 12\" of them and that has not been picked to be the target of this ability this turn to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Add 2\" to the target's Move characteristic for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "FELL RIDERS",
+                "id": "0914-d841-3fdf-ff48",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CLATTERING PROCESSION WIZARD to cast this spell, pick the caster and up to 1 other visible friendly CLATTERING PROCESSION unit wholly within 12\" of them to be the targets, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "You can re-roll run rolls and charge rolls for the targets for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "1712-47c4-66b4-2d71",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "281c-fd0b-a39f-4813",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "b5b1-b3d0-dcff-fcb7",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (The Clattering Procession)",
+            "id": "0c78-6aa4-e225-d1ba",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON SHYISH REAPER",
+                "id": "a641-185d-45b6-0031",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Shyish Reaper on the battlefield, pick a friendly CLATTERING PROCESSION WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Shyish Reaper wholly within 9\" of the caster, visible to them and more than 9\" from all enemy units.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

@@ -3,102 +3,823 @@
     "name": "Nighthaunt - The Eternal Nightmare",
     "id": "ef6e-d5d3-4838-508f",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "9e21-5a30-6a64-079b", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "aa5c-ac26-c28a-e0b5", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Nighthaunt - Library", "id": "ea71-adb9-2c1a-7b0c", "importRootEntries": false, "targetId": "1a00-0c68-0e2d-d776", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "9e21-5a30-6a64-079b",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Eternal Nightmare",
+        "id": "14c7-28d1-5c52-7a9a",
+        "hidden": false,
+        "import": true,
+        "targetId": "d346-b038-e325-e5c3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "c93b-26b6-f8f9-fba2", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "aa5c-ac26-c28a-e0b5",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "fbb7-8fb4-7143-c591",
+        "hidden": false,
+        "import": true,
+        "targetId": "9363-468c-5711-fc1d",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "77e6-44e6-d9b1-a19d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "ea71-adb9-2c1a-7b0c",
-        "name": "Nighthaunt - Library",
-        "targetId": "1a00-0c68-0e2d-d776",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "1efc-2177-26dc-7c53",
+        "hidden": false,
+        "import": true,
+        "targetId": "d943-5197-1d86-4972",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "0ac8-47c6-d847-84d0", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Awlrach the Drowner",
+        "id": "c775-fca2-b0b5-8b74",
+        "hidden": false,
+        "import": true,
+        "targetId": "51ba-1787-21cf-4456",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e8de-c6d0-9c41-c836", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Black Coach",
+        "id": "e913-4af1-067e-bfd8",
+        "hidden": false,
+        "import": true,
+        "targetId": "e0a9-b3bc-f85f-9c3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1dac-d422-ae0f-dbef", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bladegheist Revenants",
+        "id": "d6fc-7a92-7c84-fb91",
+        "hidden": false,
+        "import": true,
+        "targetId": "201d-45af-2fa9-c7be",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ae97-7a42-cc2a-bcaa", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cairn Wraith",
+        "id": "1647-e3a8-25c0-b88a",
+        "hidden": false,
+        "import": true,
+        "targetId": "d61e-92a4-9224-74f6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3748-71ba-abf4-0cae", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b90d-bd86-7597-c79c", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "fec6-d6ee-09c1-329e", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Chainghasts",
+        "id": "ae01-d21f-cab7-651c",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a02-3d0d-4cd9-96b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f496-9fba-abb9-5690", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chainrasps",
+        "id": "c2f4-5c8b-d9ec-4958",
+        "hidden": false,
+        "import": true,
+        "targetId": "e54f-471b-5892-8e05",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1786-d6a0-759e-6da0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Craventhrone Guard",
+        "id": "b1bd-4a07-d4c7-02e1",
+        "hidden": false,
+        "import": true,
+        "targetId": "c459-4a0a-2941-93a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8728-e53e-ff1f-967a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadblade Harrows",
+        "id": "7688-7d7f-23ad-8057",
+        "hidden": false,
+        "import": true,
+        "targetId": "500d-d44a-c432-7c32",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fcb7-2506-b82f-7333", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dreadscythe Harridans",
+        "id": "1ef2-5159-ea15-fdac",
+        "hidden": false,
+        "import": true,
+        "targetId": "0e7b-1a83-80d6-c4af",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3833-e05c-ae34-f26f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Glaivewraith Stalkers",
+        "id": "96c4-1ac1-c058-d076",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fb5-bd91-de04-35ad",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a615-71aa-f736-ac78", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grimghast Reapers",
+        "id": "ba17-ab3a-f3f8-d076",
+        "hidden": false,
+        "import": true,
+        "targetId": "399e-07fd-c276-9969",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0704-6c14-48aa-a72b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Guardian of Souls",
+        "id": "cd5f-ebb2-be53-949c",
+        "hidden": false,
+        "import": true,
+        "targetId": "d631-fa19-3bd1-1105",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "86d6-a021-db5a-c7e7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "15f4-2d6d-8bed-fcc2", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b91c-cdf7-04e9-6278", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hexwraiths",
+        "id": "9111-75e7-bee9-3857",
+        "hidden": false,
+        "import": true,
+        "targetId": "794c-886b-923b-8b3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9321-a56c-3148-984e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Knight of Shrouds",
+        "id": "8425-ab41-753d-d27d",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b64-943b-4723-c0ec",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1e72-dd81-7fe4-3e85", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a645-d3d9-d704-290b", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "752f-ef60-9f45-7e15", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Knight of Shrouds on Ethereal Steed",
+        "id": "da7f-3246-1617-1ac1",
+        "hidden": false,
+        "import": true,
+        "targetId": "c272-624e-921e-356d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b35c-38de-efae-9797", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "da0b-7b68-cda3-1747", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0b4a-6267-41d2-fd68", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Krulghast Cruciator",
+        "id": "e0bd-9711-0cd4-c9e2",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d4d-503a-a928-fc81",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cc0f-db55-f1b0-afb8", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c6c6-adb7-b576-3831", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "34a6-405a-c244-952a", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Kurdoss Valentian, the Craven King",
+        "id": "d6c2-dae2-2f9f-c9bb",
+        "hidden": false,
+        "import": true,
+        "targetId": "a703-0996-9262-3c35",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8c13-71c6-90d0-9972", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lady Olynder, Mortarch of Grief",
+        "id": "a129-303f-bec6-f370",
+        "hidden": false,
+        "import": true,
+        "targetId": "38a2-8d68-3f33-5eea",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d8ad-6dae-1760-f96a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lord Executioner",
+        "id": "d79f-98dd-c3b8-eb88",
+        "hidden": false,
+        "import": true,
+        "targetId": "b533-bb29-83c9-0673",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9ca3-6810-513a-5799", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ecc5-1633-61eb-5049", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5b6b-ff9d-d12b-1ac9", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord Vitriolic",
+        "id": "df5d-ab53-4431-b326",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b2e-652c-684d-766b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "481c-5da2-960e-1fce", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "f705-e411-bde5-e12d", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "fa2b-4b93-1f00-5110", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Mortalis Terminexus",
+        "id": "b28c-4300-e1ef-8c32",
+        "hidden": false,
+        "import": true,
+        "targetId": "b602-e49e-4fed-5390",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "e883-5fbc-a086-5cfb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Myrmourn Banshees",
+        "id": "f94d-4fdc-a255-b655",
+        "hidden": false,
+        "import": true,
+        "targetId": "0744-4849-bd34-947f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e945-2f5b-bc86-d213", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "b011-dc40-66fe-15b8",
+        "hidden": false,
+        "import": true,
+        "targetId": "02ee-e33c-3140-4733",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8a6d-64d2-f424-5f51", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Nexus of Grief",
+        "id": "328c-7e97-1dab-e81d",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a16-2c63-e142-803d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "7568-9e58-30e8-5bb2", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Pyregheists",
+        "id": "3954-1871-c241-2722",
+        "hidden": false,
+        "import": true,
+        "targetId": "552a-1e09-4a7c-ec8a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f7de-ebc4-ff67-139b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Reikenor the Grimhailer",
+        "id": "3487-1f03-8150-5c26",
+        "hidden": false,
+        "import": true,
+        "targetId": "5664-2b51-9975-232a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ce8d-da3f-5c4a-27a4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Black Coach",
+        "id": "13d2-8859-3375-6885",
+        "hidden": false,
+        "import": true,
+        "targetId": "d3a0-2975-e9ea-6753",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ce1d-829f-97d5-7410", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Spirit Hosts",
+        "id": "7025-8b1e-383c-07c4",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a59-2ea5-ef58-8f79",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d249-38d4-ad49-446b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Black Coach",
+        "id": "fc16-cfb3-621b-ec14",
+        "hidden": false,
+        "import": true,
+        "targetId": "64f1-22ee-b612-b621",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8643-e4af-ebdd-6913", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Kurdoss Valentian, the Craven King",
+        "id": "11dd-3e08-99f1-94fd",
+        "hidden": false,
+        "import": true,
+        "targetId": "e1a6-56e0-4f3f-70c9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d7a5-59c1-3ca9-050c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scriptor Mortis",
+        "id": "bfff-4b79-2eb7-886c",
+        "hidden": false,
+        "import": true,
+        "targetId": "21f7-7355-c6c4-a541",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "84b5-c2d9-bf13-173c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "576f-7b75-be09-f77e", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2658-893e-a2a2-1041", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Shyish Reaper",
+        "id": "9756-97ff-808c-1bee",
+        "hidden": false,
+        "import": true,
+        "targetId": "a600-b6ec-86d7-84ac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "df5a-93d0-d132-250b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Spirit Hosts",
+        "id": "49de-51e2-338f-eb7a",
+        "hidden": false,
+        "import": true,
+        "targetId": "f92a-473f-0cae-e126",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7d8d-cf17-cd88-34cc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spirit Torment",
+        "id": "7451-a668-ee1f-1192",
+        "hidden": false,
+        "import": true,
+        "targetId": "7501-094c-65b5-39a0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "22ef-5f3c-6f9b-c37a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "9ba1-7695-4773-91d0", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "d503-011b-bc37-9677", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Headsmen's Curse",
+        "id": "cbb5-e9f1-3a00-070a",
+        "hidden": false,
+        "import": true,
+        "targetId": "d576-4c9c-29b4-8ad1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a179-cce4-0c7a-8c5d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thorns of the Briar Queen",
+        "id": "8963-bdba-9cb0-60e7",
+        "hidden": false,
+        "import": true,
+        "targetId": "c180-62b2-ac1c-b2f7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "205e-449d-641b-ed76", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tomb Banshee",
+        "id": "b0da-c51a-eeb3-108a",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e16-c8ab-002b-7617",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8050-d111-205d-06b2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "23f3-c1e9-790c-033a", "hidden": false, "import": true, "targetId": "298f-6a37-75b8-492e", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "d674-73d9-6ecb-38ae", "hidden": false, "import": true, "targetId": "dc4f-36f3-07a4-d17a", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vault of Souls",
+        "id": "38c7-63d8-47b4-1765",
+        "hidden": false,
+        "import": true,
+        "targetId": "5bd1-e994-abcc-7933",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "36c7-ca6f-3d62-df86", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "bd81-d762-ecf5-598c",
-        "name": "Battle Traits: Nighthaunt - The Eternal Nightmare",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Eternal Nightmare",
+        "id": "d346-b038-e325-e5c3",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "e4d3-7bf2-b76b-9e2f",
-            "type": "min",
-            "value": 1,
+            "id": "76c3-af66-86af-2a1a",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "ab5e-1adc-6629-c72c",
-            "type": "max",
-            "value": 1,
+            "id": "9ec0-aba7-8549-ef75",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "9f82-9a53-d818-baa9",
-            "name": "Nighthaunt - The Eternal Nightmare Battle Traits",
+            "name": "ETHEREAL",
+            "id": "4295-f857-d870-aedb",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Ignore negative modifiers to save rolls for friendly NIGHTHAUNT units, excluding Nagash.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GATHER POWER",
+            "id": "5339-ae28-0991-9cb8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "The following effects apply to the friendly Nagash during the first and second battle rounds, as shown:\n\nBattle Round 1:\nHis Move characteristic is '-' and he cannot make pile-in moves.\nHe has WARD (3+).\nHe has a Control characteristic of 1.\nAlakanash and Zefet-nebtar each have an Attacks characteristic of 2 instead of 4.\n\nBattle Round 2:\nHis Move characteristic is 6\".\nHe cannot end a move more than 6\" from the ritual site.\nHe has WARD (4+<span",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE RITUAL BEGINS",
+            "id": "d0f1-4785-7578-ab3f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You must use this ability to set up the friendly Nagash. Pick a friendly Nexus of Grief wholly within friendly territory to be the ritual site.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Nighthaunt - The Eternal Nightmare."
-              }
+                "$text": "Set up the friendly Nagash within 1\" of the ritual site and wholly within friendly territory. After you have done so, he has been deployed. That Nexus of Grief is the ritual site for the rest of the battle.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "UNHOLY VESSEL",
+            "id": "dbb7-de3e-da4d-d47c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "The ritual site has WARD (4+) and cannot use the 'Hungry Crypts' ability.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "e200-e2e8-4c40-1d83",
-        "name": "Battle Traits: Nighthaunt - The Eternal Nightmare",
+        "name": "Heroic Traits",
+        "id": "298f-6a37-75b8-492e",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "bd81-d762-ecf5-598c",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "cb01-6c6e-41ea-7a02",
-            "name": "Configuration",
+            "id": "3d57-2a99-67ea-d977",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "e463-de8a-8649-974c",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "DAMNED VESSEL",
+            "id": "7afb-4529-a6cf-23c6",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DAMNED VESSEL",
+                "id": "c923-3190-b101-7785",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Each time you declare a SPELL ability for a friendly Nagash within 18\" of this unit, you can measure the range and visibility of that SPELL ability from this unit instead of that Nagash.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "dc4f-36f3-07a4-d17a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "fff3-5cb1-d8aa-dc4d",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d02e-64a5-ce8e-f56b",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "THE SEAL OF NAGASH",
+            "id": "0d07-bab5-b366-d026",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THE SEAL OF NAGASH",
+                "id": "f7f0-6f47-5c01-096b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Allocate 3 damage points to this unit (ward rolls cannot be made for those damage points). Then, Heal (3) the friendly Nagash.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "9363-468c-5711-fc1d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1b79-efe5-3fcb-94ab",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "dba8-0705-4712-1c33",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (The Eternal Nightmare)",
+            "id": "8b8d-26a0-0e9a-2c06",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DIVINE TERROR",
+                "id": "8135-1546-b2c7-f2c4",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "5", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ETERNAL NIGHTMARE WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Subtract 3 from the target's control score for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "THE WILL OF NAGASH",
+                "id": "b80a-5686-d19f-d08d",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "8", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ETERNAL NIGHTMARE WIZARD to cast this spell, pick a visible friendly ETERNAL NIGHTMARE INFANTRY unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, if the unmodified hit roll or unmodified wound roll for an attack that targets the target unit is 1-3, the attack fails and the attack sequence ends.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "d943-5197-1d86-4972",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "fe3f-13d9-de06-c9a4",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "0ccc-b187-8b3a-d5ca",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (The Eternal Nightmare)",
+            "id": "c5b1-52f8-ce5d-fc4b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON SHYISH REAPER",
+                "id": "a206-9b2a-ae42-9416",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Shyish Reaper on the battlefield, pick a friendly ETERNAL NIGHTMARE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Shyish Reaper wholly within 9\" of the caster, visible to them and more than 9\" from all enemy units.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON MORTALIS TERMINEXUS",
+                "id": "241c-a034-efdf-a91c",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Mortalis Terminexus on the battlefield, pick a friendly ETERNAL NIGHTMARE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Mortalis Terminexus wholly within 18\" of the caster and visible to them.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON VAULT OF SOULS",
+                "id": "d0df-32ba-34d1-8b33",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Vault of Souls on the battlefield, pick a friendly ETERNAL NIGHTMARE WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Vault of Souls wholly within 18\" of the caster and visible to them.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

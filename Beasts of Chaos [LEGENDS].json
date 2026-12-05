@@ -3,223 +3,996 @@
     "name": "Beasts of Chaos [LEGENDS]",
     "id": "a431-e8f8-9872-e812",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "f1fc-9298-7fd0-e11f", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "564a-a452-14e8-7d9a", "importRootEntries": true, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Beasts of Chaos - Library", "id": "5c62-4b3a-69cd-1b9b", "importRootEntries": false, "targetId": "34aa-337a-b7aa-dae5", "type": "catalogue"},
+      {"name": "۞ Regiments of Renown", "id": "3f2c-035c-218a-5973", "importRootEntries": false, "targetId": "8918-bd44-e80c-b168", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ascension", "id": "54da-1a08-f280-f738", "importRootEntries": false, "targetId": "d1b3-d1b4-0a83-0f2c", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Blighted Wilds", "id": "1d24-6ceb-a917-2a24", "importRootEntries": false, "targetId": "04c7-c4c0-86ff-0e76", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ravaged Coast", "id": "2152-4956-a6ea-0ef7", "importRootEntries": false, "targetId": "9449-158c-1315-ceb9", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "f1fc-9298-7fd0-e11f",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Beasts of Chaos",
+        "id": "c645-ed9c-f07c-bf4e",
+        "hidden": false,
+        "import": true,
+        "targetId": "7829-83b5-e917-7bef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "c653-a9d7-4df3-35ab", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "564a-a452-14e8-7d9a",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Spell Lore",
+        "id": "12fb-436d-e5ae-b555",
+        "hidden": false,
+        "import": true,
+        "targetId": "a82c-f287-0a07-822a",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "e5fa-ce32-20ef-a04a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "5c62-4b3a-69cd-1b9b",
-        "name": "Beasts of Chaos - Library",
-        "targetId": "34aa-337a-b7aa-dae5",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Battle Formations",
+        "id": "7699-9bc4-59fd-1407",
+        "hidden": false,
+        "import": true,
+        "targetId": "7c8e-33d7-1ca8-0f93",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "57a2-eaa6-fdc5-bdf6", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "3f2c-035c-218a-5973",
-        "name": "۞ Regiments of Renown",
-        "targetId": "8918-bd44-e80c-b168",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "eced-69c4-5186-2aef",
+        "hidden": false,
+        "import": true,
+        "targetId": "617a-43b9-ab93-523a",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "f05b-881a-8e64-aa64", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "54da-1a08-f280-f738",
-        "name": "✦ Path to Glory - Ascension",
-        "targetId": "d1b3-d1b4-0a83-0f2c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Beastlord",
+        "id": "d790-6c55-d782-f951",
+        "hidden": false,
+        "import": true,
+        "targetId": "c63f-50a1-2102-1427",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "84ba-96e6-aa70-d7ea", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c6dd-f64a-8dce-4a48", "hidden": false, "import": true, "targetId": "e8d2-6e8f-4a3d-e3dd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0006-af6f-0642-fe80", "hidden": false, "import": true, "targetId": "9f35-2938-e7c0-8b25", "type": "selectionEntryGroup"}
+        ]
       },
       {
-        "id": "1d24-6ceb-a917-2a24",
-        "name": "✦ Path to Glory - Blighted Wilds",
-        "targetId": "04c7-c4c0-86ff-0e76",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Beasts of Chaos Chaos Spawn",
+        "id": "9487-b361-5fe3-069c",
+        "hidden": false,
+        "import": true,
+        "targetId": "0d25-acb8-5b4c-3178",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "eb74-be7a-ac01-d7a1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       },
       {
-        "id": "2152-4956-a6ea-0ef7",
-        "name": "✦ Path to Glory - Ravaged Coast",
-        "targetId": "9449-158c-1315-ceb9",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Bestigors",
+        "id": "b5c0-4e93-c899-4023",
+        "hidden": false,
+        "import": true,
+        "targetId": "aaea-8eb7-e29c-2e8a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6db7-0e8b-1061-dbf8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bullgors",
+        "id": "90e9-0f71-ff9b-8530",
+        "hidden": false,
+        "import": true,
+        "targetId": "6e13-f6e5-8b59-fbae",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f26c-e048-add9-e9a2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Centigors",
+        "id": "0988-3000-474b-ed08",
+        "hidden": false,
+        "import": true,
+        "targetId": "04f2-8ba6-cba0-0567",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "327f-ac2b-4792-b1a9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chaos Gargant",
+        "id": "9d5b-8240-293b-6e91",
+        "hidden": false,
+        "import": true,
+        "targetId": "a5a4-e1c4-e2fc-3029",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e519-a1ee-d4fd-3f71", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chaos Warhounds",
+        "id": "60b7-7396-57e6-b00b",
+        "hidden": false,
+        "import": true,
+        "targetId": "e53c-9c36-e008-5f61",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8dad-4d53-d8b5-825f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Chimera",
+        "id": "ba3d-55bb-bdd9-f64e",
+        "hidden": false,
+        "import": true,
+        "targetId": "45c5-28d5-73b6-c9c4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4b5a-924d-ec72-881a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cockatrice",
+        "id": "afd3-7efb-bb36-2b1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "54da-6c93-2f0c-0112",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ff34-9704-a2a1-20e9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cygor",
+        "id": "4d77-b561-8715-87ad",
+        "hidden": false,
+        "import": true,
+        "targetId": "d61d-b0cf-de52-9cb9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f47e-bb94-cd03-0a0f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Doomblast Dirgehorn",
+        "id": "0096-9a5f-9048-1dc4",
+        "hidden": false,
+        "import": true,
+        "targetId": "93e6-caa6-20d5-2a40",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "c3fd-a7e1-17e4-f36a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "aebc-f8c2-f648-ef6b", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Doombull",
+        "id": "cdfa-af0f-e982-698f",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e4f-fdc5-f764-5e53",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9679-b335-3c1c-5b93", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e5d5-3525-bcc4-88d5", "hidden": false, "import": true, "targetId": "e8d2-6e8f-4a3d-e3dd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ca86-f1e3-5e5c-1ef3", "hidden": false, "import": true, "targetId": "9f35-2938-e7c0-8b25", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Dragon Ogor Shaggoth",
+        "id": "cafa-cd29-2cf9-0994",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba8e-f5cd-1910-f4ff",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d99c-d4e3-9715-a96d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c269-2efb-f768-912c", "hidden": false, "import": true, "targetId": "e8d2-6e8f-4a3d-e3dd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7db8-c6c2-5903-1902", "hidden": false, "import": true, "targetId": "9f35-2938-e7c0-8b25", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Dragon Ogors",
+        "id": "8242-77cc-e81a-c2df",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d1f-b4bd-6153-ce2f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "80a2-1346-1278-9529", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ghorgon",
+        "id": "1595-42df-e4cf-6db3",
+        "hidden": false,
+        "import": true,
+        "targetId": "ac98-cf9e-3bcb-49a7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e46f-abff-ed0e-c4fe", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gors",
+        "id": "927e-e9b4-b8e1-bc15",
+        "hidden": false,
+        "import": true,
+        "targetId": "d493-a7a9-48f9-bf45",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3b31-5f98-4dda-6284", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grashrak's Despoilers",
+        "id": "ead1-571d-45a9-ca76",
+        "hidden": false,
+        "import": true,
+        "targetId": "5b5b-15c8-b1b3-f65f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5d36-2032-c504-bc35", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Great Bray-Shaman",
+        "id": "2fea-7542-6092-c1e1",
+        "hidden": false,
+        "import": true,
+        "targetId": "f264-7365-b37b-15bf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "521a-c9db-1f22-6666", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "dad0-6509-6bc7-afc2", "hidden": false, "import": true, "targetId": "e8d2-6e8f-4a3d-e3dd", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7bc2-c37d-ea2d-e88c", "hidden": false, "import": true, "targetId": "9f35-2938-e7c0-8b25", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Herdstone",
+        "id": "0be8-9921-4e0b-c578",
+        "hidden": false,
+        "import": true,
+        "targetId": "7af6-1565-85c2-69e9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "b79f-bb5e-c09c-9188", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Jabberslythe",
+        "id": "edc6-b4ed-c7a6-9501",
+        "hidden": false,
+        "import": true,
+        "targetId": "9904-f368-4a44-c24b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d9df-84a8-a4a5-9d2c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ravening Direflock",
+        "id": "2538-074e-2282-993b",
+        "hidden": false,
+        "import": true,
+        "targetId": "4688-e937-2015-8114",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "1050-2b4c-d830-d514", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "29a9-2074-9245-a153", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Razorgor",
+        "id": "c760-7cac-4c43-596c",
+        "hidden": false,
+        "import": true,
+        "targetId": "d7a9-8e06-37ed-8285",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c2aa-2f39-1031-bb7c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tuskgor Chariots",
+        "id": "0626-7975-fb33-19d0",
+        "hidden": false,
+        "import": true,
+        "targetId": "a467-b2fd-1c46-89bb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e29a-0106-f1b9-00f2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ungor Raiders",
+        "id": "4cab-e583-aa25-c92f",
+        "hidden": false,
+        "import": true,
+        "targetId": "9802-bd12-2c54-bc93",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2fc9-0671-baad-48de", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ungors",
+        "id": "2726-1a7d-63a0-6280",
+        "hidden": false,
+        "import": true,
+        "targetId": "b1f6-a864-6f16-9b1f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0a55-3bf2-af36-78ab", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Wildfire Taurus",
+        "id": "241c-4095-d584-daf4",
+        "hidden": false,
+        "import": true,
+        "targetId": "eaae-4c7b-8e38-9a08",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Configuration", "id": "3127-a938-6f03-216a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "MANIFESTATION", "id": "9f87-d225-364b-d522", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "fe6a-21ab-e07b-16af",
-        "name": "Battle Traits: Beasts of Chaos [LEGENDS]",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Beasts of Chaos",
+        "id": "7829-83b5-e917-7bef",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "ec4d-2ab4-649b-aea0",
-            "type": "min",
-            "value": 1,
+            "id": "a753-f5fc-7af5-bbc4",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "5ff8-10b2-99a5-172f",
-            "type": "max",
-            "value": 1,
+            "id": "7599-49d4-ab6e-8f12",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "b2c5-f289-6ec0-2a67",
-            "name": "Beasts of Chaos [LEGENDS] Battle Traits",
+            "name": "MASTERS OF THE WILDERNESS",
+            "id": "7328-0647-2f0b-3f94",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly BEASTS OF CHAOS unit that has not been deployed.", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Beasts of Chaos [LEGENDS]."
-              }
+                "$text": "Set up that unit in reserve in ambush. It has now been deployed.\n\nDesigner's Note: Any number of friendly BEASTS OF CHAOS units can start the battle in reserve – even your entire Beasts of Chaos army!",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
             ]
-          }
-        ]
-      }
-    ],
-    "entryLinks": [
-      {
-        "id": "6101-eb63-fad3-5ec4",
-        "name": "Battle Traits: Beasts of Chaos [LEGENDS]",
-        "hidden": false,
-        "import": true,
-        "targetId": "fe6a-21ab-e07b-16af",
-        "type": "selectionEntry",
-        "categoryLinks": [
+          },
           {
-            "id": "7dc7-cf12-2ce4-8c13",
-            "name": "Configuration",
+            "name": "BEASTHERD AMBUSH",
+            "id": "3fa2-7b16-3ba4-084e",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
-          }
-        ]
-      },
-      {
-        "id": "4e5b-89b2-9401-e54b",
-        "name": "Battle Formation",
-        "hidden": false,
-        "import": true,
-        "targetId": "39b2-71f3-c0b5-0624",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly BEASTS OF CHAOS unit that is in ambush.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Set up that unit on the battlefield wholly within 9\" of a battlefield edge and more than 9\" from all enemy units.\n\nFor the rest of the turn, add 1 to charge rolls for that unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
           {
-            "id": "4ea1-c6af-e354-f7de",
-            "name": "Configuration",
+            "name": "RITUALS OF RUIN",
+            "id": "4ef7-51e9-4f8b-6130",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects:\n\nWarping Curse: Pick an enemy unit within 12\" of a friendly BEASTS OF CHAOS HERO or, if there is a friendly BEASTS OF CHAOS HERO in reserve, within 12\" of a battlefield edge to be the target. Then, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.\n\nBrand of Wild Fury: Pick a friendly BEASTS OF CHAOS unit wholly within 12\" of a friendly BEASTS OF CHAOS <span c",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
           }
         ]
       }
     ],
     "sharedSelectionEntryGroups": [
       {
-        "id": "39b2-71f3-c0b5-0624",
-        "name": "Battle Formation",
-        "hidden": false,
+        "name": "Heroic Traits",
+        "id": "e8d2-6e8f-4a3d-e3dd",
         "collective": false,
+        "hidden": false,
         "import": true,
         "constraints": [
           {
-            "id": "f248-5c03-3c51-6949",
-            "type": "max",
-            "value": 1,
+            "id": "2099-8d55-5fa9-9536",
             "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "parent",
             "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
-          },
-          {
-            "id": "7c52-06be-82b5-5148",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "parent",
-            "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
-          },
-          {
-            "id": "9327-fa56-9b08-85c3",
             "type": "max",
-            "value": 1,
+            "value": 1
+          },
+          {
+            "id": "0409-09da-3dc0-92f0",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "selectionEntries": [
           {
-            "id": "9469-690a-2535-fc98",
-            "name": "Beasts of Chaos Battle Formation (Placeholder)",
-            "type": "upgrade",
-            "hidden": false,
+            "name": "DEATH-GRIP",
+            "id": "8cf3-0a6d-3234-0552",
             "collective": false,
+            "hidden": false,
             "import": true,
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "df1c-9cfa-2ada-6b99",
-                "value": 0
-              }
-            ],
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
             "profiles": [
               {
-                "id": "b36c-f5e4-2f3f-a16b",
-                "name": "Beasts of Chaos Battle Formation (Placeholder)",
+                "name": "DEATH-GRIP",
+                "id": "35f5-1bbc-0ef0-c496",
                 "hidden": false,
-                "typeId": "0f83-b827-0d7c-0997",
-                "typeName": "Ability (Passive)",
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
                 "characteristics": [
                   {
-                    "name": "Keywords",
-                    "typeId": "7d47-42fb-682d-b9a3",
-                    "$text": "-"
+                    "name": "Timing",
+                    "$text": "Reaction - Once Per Turn, Reaction: Opponent declared a Shoot ability that targeted a friendly Beasts of Chaos unit - Shooting Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If that friendly BEASTS OF CHAOS unit is not in combat and is wholly within 18\" of this unit, after the SHOOT ability has been resolved, that friendly unit can move 2D6\". It can move into combat.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BESTIAL CUNNING",
+            "id": "048b-cdf4-ecaa-265c",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BESTIAL CUNNING",
+                "id": "f62c-0f37-2487-673b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick up to 3 friendly BEASTS OF CHAOS units wholly within 12\" of this unit that were set up this turn using the 'Beastherd Ambush' ability to be the targets.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
                   },
                   {
                     "name": "Effect",
-                    "typeId": "6966-e542-1f6d-1e32",
-                    "$text": "Replace with Beasts of Chaos Battle Formations."
-                  }
+                    "$text": "Each target can immediately move D3\". The targets cannot move into combat during any part of that move.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "PROPAGATOR OF RUIN",
+            "id": "06f9-9df6-4188-bb32",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "PROPAGATOR OF RUIN",
+                "id": "bbd8-f814-ab33-5afd",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "While this unit is on the battlefield, you can use the 'Rituals of Ruin' ability twice per turn in your hero phase instead of once per turn. You cannot pick the same effect more than once per turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "9f35-2938-e7c0-8b25",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1ab8-68b5-9dc7-7b7a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "b379-7d2f-703e-7557",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "SLITHERWRACK HELM",
+            "id": "51fb-655d-0b42-f112",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SLITHERWRACK HELM",
+                "id": "7f38-647b-834e-8e82",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Subtract 1 from charge rolls for enemy units while they are within 12\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "GNARLSTAFF OF MORGHUR",
+            "id": "c64e-6ef6-a2ce-e03c",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "GNARLSTAFF OF MORGHUR",
+                "id": "0efd-c929-47fc-fdfb",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a visible enemy unit within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Roll a dice. On a 2+, ward rolls cannot be made for the target for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BRAYBLAST TRUMPET",
+            "id": "71f8-34fd-380a-98b7",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BRAYBLAST TRUMPET",
+                "id": "1622-ddd1-455a-cf85",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly non-UNIQUE BEASTS OF CHAOS INFANTRY or non-CAVALRY unit that started the battle with 2 or more models and that has been destroyed to be the target.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice. On a 4+, set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of a battlefield edge and more than 9\" from all enemy units.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "a82c-f287-0a07-822a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "8101-1cff-5cb0-d12e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "2205-132f-8769-f1ca",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Lore of the Twisted Wilds",
+            "id": "fd67-d167-82a6-be43",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VILETIDE",
+                "id": "1844-2038-cd08-9923",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Inflict D3 mortal damage on the target. In addition, until the start of your next turn, the target cannot use commands.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "VICIOUS STRANGLETHORNS",
+                "id": "14e2-a844-2321-f49d",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "8", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn:\nHalve the target's Move characteristic.\nSubtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "DEVOLVE",
+                "id": "7186-786c-c3c2-b7a3",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, pick a visible enemy non-HERO unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn:\nThe target unit has a maximum control score of 1.\nThe target cannot use commands.\nEach time the target moves, if the caster is on the battlefield, the target must end that move no further from the caster than it was at the start of the move.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battle Formations",
+        "id": "7c8e-33d7-1ca8-0f93",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "94ef-57e0-ebc4-f90a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "55aa-589d-81fd-db51",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "41b3-0a48-98aa-d1a7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Hungering Warherd",
+            "id": "5d0b-8ade-3ea8-3be0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BLOODGREED",
+                "id": "8314-62e0-a084-d02e",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick each friendly WARHERD unit that used a FIGHT ability this turn to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Heal (3) each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Almighty Beastherd",
+            "id": "8f4a-9c85-7ca2-1faa",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ARCH-DESPOILERS",
+                "id": "e761-58b1-b0fd-d6bf",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to hit rolls for combat attacks made by friendly BEASTS OF CHAOS units that target an enemy unit that is contesting an objective you do not control.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Marauding Brayherd",
+            "id": "b679-2138-cb5c-00b4",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "FIENDS OF THE WILDS",
+                "id": "e10d-6e2b-cdb0-a425",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Once Per Turn (Army), Reaction: You declared a Charge ability for a friendly %000002677Brayherd% unit - Charge Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Change one of the dice in the charge roll to a 4.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Thunderscorn Stormherd",
+            "id": "6269-b9c8-c1a9-ea52",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "RAGING STORM",
+                "id": "d574-d55e-de8c-9fc2",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick each friendly THUNDERSCORN unit on the battlefield to be the friendly targets, then pick each enemy unit in combat with any friendly THUNDERSCORN units to be the enemy targets.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Heal (1) each friendly target. Then, roll a D3 for each enemy target, if any. On a 2+, inflict an amount of mortal damage on the enemy target equal to the roll.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "617a-43b9-ab93-523a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d818-6d68-7790-8e02",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1ca0-ad17-9425-1106",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Bestial Manifestations",
+            "id": "7b88-2613-5519-52cf",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON WILDFIRE TAURUS",
+                "id": "bed2-f033-d922-a9ac",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Wildfire Taurus on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Wildfire Taurus wholly within 18\" of the caster and more than 9\" from all enemy units.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Summon, Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON RAVENING DIREFLOCK",
+                "id": "12b0-484d-92dc-03fa",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Ravening Direflock on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Ravening Direflock wholly within 18\" of the caster and more than 9\" from all enemy units. A Ravening Direflock has 3 parts that must each be set up within 1\" of at least 1 other part.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Summon, Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SUMMON DOOMBLAST DIRGEHORN",
+                "id": "adf8-acbe-cb69-4b9b",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Doomblast Dirgehorn on the battlefield, pick a friendly BEASTS OF CHAOS WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up a Doomblast Dirgehorn wholly within 18\" of the caster.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Summon, Spell", "typeId": "1296-6f2d-1b50-b550"}
                 ]
               }
             ]

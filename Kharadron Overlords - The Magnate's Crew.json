@@ -3,102 +3,613 @@
     "name": "Kharadron Overlords - The Magnate's Crew",
     "id": "4f39-5d12-584f-8ea6",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "278c-f956-32ca-7fd6", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "8305-467f-ce4e-1a1d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Kharadron Overlords - Library", "id": "3ad1-ca63-0d4e-78c0", "importRootEntries": false, "targetId": "0782-ad46-8649-8ca7", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "278c-f956-32ca-7fd6",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Magnate's Crew",
+        "id": "9764-5fa1-1c05-232e",
+        "hidden": false,
+        "import": true,
+        "targetId": "b121-9471-2cd9-a10b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "3119-e41f-9f99-5fe3", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "8305-467f-ce4e-1a1d",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aether-Khemist",
+        "id": "4586-c5ce-7bbf-cf80",
+        "hidden": false,
+        "import": true,
+        "targetId": "a80f-d0d3-04d1-871a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "69fa-4404-d70a-9347", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "15eb-48df-4cc8-b286", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ee52-ce92-e888-56b2", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
       },
       {
-        "id": "3ad1-ca63-0d4e-78c0",
-        "name": "Kharadron Overlords - Library",
-        "targetId": "0782-ad46-8649-8ca7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aetheric Navigator",
+        "id": "3005-e34e-0540-cea8",
+        "hidden": false,
+        "import": true,
+        "targetId": "f34b-e677-8e8b-51fa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "dad4-10ef-1b98-e957", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c00b-f17f-ed9e-839a", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b2e1-6ecf-5603-549c", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Admiral",
+        "id": "feab-047f-2abe-bca8",
+        "hidden": false,
+        "import": true,
+        "targetId": "7848-e793-c5ce-7ff4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "649a-ab10-3ec1-9e9d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6800-d16a-7011-2ef1", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c68c-f05d-1c5a-37a1", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Company",
+        "id": "4119-47b6-3168-8dc2",
+        "hidden": false,
+        "import": true,
+        "targetId": "2f62-e568-41b8-1bf5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ec23-0de2-953b-218f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Frigate",
+        "id": "6074-0cbe-d8f1-61f0",
+        "hidden": false,
+        "import": true,
+        "targetId": "0fba-388b-3129-12cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ec73-91d5-41ac-dfa5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Ironclad",
+        "id": "a8b1-3e05-f027-2a1d",
+        "hidden": false,
+        "import": true,
+        "targetId": "c14d-fdfa-5898-97da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a694-439d-a6a3-160b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Auto-Endrin",
+        "id": "9991-3b65-e16b-49c2",
+        "hidden": false,
+        "import": true,
+        "targetId": "45aa-50e9-b0f3-ac98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5d05-6eb8-b7f0-89aa", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+        "id": "8780-8e89-3a6b-949c",
+        "hidden": false,
+        "import": true,
+        "targetId": "c619-a53f-4cbc-355c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "de94-8d73-f390-cd37", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Codewright",
+        "id": "7d4a-40ce-d419-4617",
+        "hidden": false,
+        "import": true,
+        "targetId": "55b9-a73b-81d4-e371",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3eca-818b-8dc4-bae5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "f3f5-788e-baae-2376", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "07b1-63d0-d8d8-f41d", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Drekki Flynt",
+        "id": "1820-b682-27ee-570b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f62e-8a0b-7d33-9949",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "434e-363e-2644-335d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Endrinmaster with Dirigible Suit",
+        "id": "5d88-e16c-76a2-4107",
+        "hidden": false,
+        "import": true,
+        "targetId": "1eb9-c612-b4fd-18da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cdb2-3392-9149-b1d5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "262d-4eba-57a1-b54d", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "6ac2-4072-1bec-ac59", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinmaster with Endrinharness",
+        "id": "8944-7e51-b81c-1ada",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b53-cffb-fa24-3539",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f83b-1070-4503-6d82", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a4ce-cf10-8b34-50f1", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "9970-62c1-ee74-9b99", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinriggers",
+        "id": "5693-a41a-edd6-66f6",
+        "hidden": false,
+        "import": true,
+        "targetId": "54a6-b905-8cb1-be56",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c9b1-1569-5ec0-dc98", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grombrindal, The White Dwarf",
+        "id": "026b-c8a9-6367-df40",
+        "hidden": false,
+        "import": true,
+        "targetId": "650d-ee88-bf24-b043",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a428-a920-87f9-e5ba", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Grundstok Gunhauler",
+        "id": "600a-f367-76df-1889",
+        "hidden": false,
+        "import": true,
+        "targetId": "36cd-284c-0f00-422f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7901-4fd9-d6be-ae14", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grundstok Thunderers",
+        "id": "f8c1-41f2-81df-6070",
+        "hidden": false,
+        "import": true,
+        "targetId": "c4d6-3da3-c195-45ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1cc7-8118-9e9d-746e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Null-Khemist",
+        "id": "e156-53b3-4c0a-e81d",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b3c-867b-2253-0874",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "45f9-d952-a8af-ec72", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2584-be82-b1b0-e005", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f1d5-a405-60d5-25ce", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Endrinriggers",
+        "id": "c081-919b-2a7f-b18c",
+        "hidden": false,
+        "import": true,
+        "targetId": "43fd-428d-ecf2-ad2e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c0fa-349e-422a-445e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Null-Khemist",
+        "id": "7130-6898-6712-4a4f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ede2-d5f6-c477-2047",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6903-363b-e33e-4446", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6fb4-a66b-4957-9d38", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2d7b-b5a0-ecfc-5afd", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Codewright",
+        "id": "5962-d81b-e2aa-3060",
+        "hidden": false,
+        "import": true,
+        "targetId": "fb1e-0cc4-6834-3d6a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1e25-a51e-784c-e5d4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b8c7-9cc5-4bb7-9674", "hidden": false, "import": true, "targetId": "7116-d371-26b8-37a6", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0143-d5c5-e4df-76ce", "hidden": false, "import": true, "targetId": "86b6-6665-12aa-d9cc", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Grundstok Gunhauler",
+        "id": "8be9-c0c4-e9a3-7ee0",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed3f-084f-c2c1-a570",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0244-bad8-47b7-660a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Skywardens",
+        "id": "e538-e662-8025-67cf",
+        "hidden": false,
+        "import": true,
+        "targetId": "1064-b8d6-9414-0496",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8e43-529c-de9d-3737", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thundrik's Profiteers",
+        "id": "00e7-0293-0e87-68f1",
+        "hidden": false,
+        "import": true,
+        "targetId": "5900-0ba8-c404-c2fb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ac1c-0702-bf09-4733", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Harpoon Crew",
+        "id": "b4d9-bb66-5cc8-246f",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d82-7261-2c8e-6f7e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1026-320a-428e-6d0f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Salvagers",
+        "id": "5ed8-b2a5-10f8-e553",
+        "hidden": false,
+        "import": true,
+        "targetId": "138d-b990-e028-21ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "155e-7122-16a0-bc9b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Zontari Endrin Dock",
+        "id": "d3e7-1ac6-8f65-4cce",
+        "hidden": false,
+        "import": true,
+        "targetId": "8658-65e4-7aa2-6e52",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "126e-59c7-b6f1-b2b8", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "2792-45f2-4b4a-f2ab",
-        "name": "Battle Traits: Kharadron Overlords - The Magnate's Crew",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Magnate's Crew",
+        "id": "b121-9471-2cd9-a10b",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "f6d7-116e-9965-8597",
-            "type": "min",
-            "value": 1,
+            "id": "009e-4d96-4acc-9812",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "9f81-f762-6d78-4b6e",
-            "type": "max",
-            "value": 1,
+            "id": "9f6c-0081-28e0-09a9",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "6b0f-d0e4-89f3-b75e",
-            "name": "Kharadron Overlords - The Magnate's Crew Battle Traits",
+            "name": "LOYALTY TO THE MAGNATE",
+            "id": "c00d-7963-f69f-2d5e",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "While a friendly Brokk Grungsson is wholly within the combat range of another friendly MAGNATE'S CREW INFANTRY unit, both those units have WARD (5+).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PAY YOUR DEBTS",
+            "id": "a46f-4beb-cc8b-0bb7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit on the battlefield or in reserve to be indebted.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to wound rolls for combat attacks made by friendly MAGNATE'S CREW units that target the indebted unit.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "BOLD MOVES",
+            "id": "8970-ec80-fefb-b20a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick any number of friendly MAGNATE'S CREW INFANTRY units that are in combat to be the targets. Make an emergency launch roll of 3D6 for each target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Kharadron Overlords - The Magnate's Crew."
-              }
+                "$text": "Each target can move a distance up to the value of its emergency launch roll. It can move through the combat ranges of any enemy units but cannot end that move in combat with an enemy unit that it was not in combat with at the start of the phase.\n\nThe target(s) cannot use CHARGE abilities for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Move", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "CUTTING-EDGE ENDRINPACKS",
+            "id": "4761-008a-088f-0c74",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 2 friendly MAGNATE'S CREW INFANTRY units that are wholly within 9\" of a friendly MAGNATE'S CREW SKYVESSEL to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, each target can use CHARGE abilities even if it used a RUN ability in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "INVICTUNITE-LINED HULL",
+            "id": "76a7-8df4-37fb-213e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Enemy Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly MAGNATE'S CREW SKYVESSEL to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a D3. For the rest of the turn, subtract X from the Rend characteristic of weapons used for attacks that target that SKYVESSEL, where X is equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "CONSTANT BARRAGE",
+            "id": "19e5-da8d-6189-50e3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy unit that had any damage points allocated to it this phase by a friendly MAGNATE'S CREW unit's attacks to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, each time the target ends a move within 10\" of any friendly MAGNATE'S CREW units, roll a D3. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "a1f0-e665-09a6-6b4a",
-        "name": "Battle Traits: Kharadron Overlords - The Magnate's Crew",
+        "name": "Heroic Traits",
+        "id": "7116-d371-26b8-37a6",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "2792-45f2-4b4a-f2ab",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "94dd-7505-e0d1-ba92",
-            "name": "Configuration",
+            "id": "b66c-c09e-251b-55ac",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "daf0-b0dd-c588-1b31",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "MASTER OF DISCIPLINE",
+            "id": "0e9d-47dc-f86e-5315",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MASTER OF DISCIPLINE",
+                "id": "6428-3033-d0ca-b0c2",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Each time a friendly MAGNATE'S CREW INFANTRY unit wholly within 12\" of this unit uses the 'Redeploy' command, you can re-roll the dice.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FLANKING FIRE",
+            "id": "7df2-b233-d466-5006",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "FLANKING FIRE",
+                "id": "5620-c536-8dba-744a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to hit rolls for shooting attacks made by friendly MAGNATE'S CREW SKYVESSELS that target an enemy unit in combat with this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "86b6-6665-12aa-d9cc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "57d8-92da-6804-aad2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "aec2-619b-f425-dd79",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "AERODYNAMISM",
+            "id": "6b8c-6a04-c99f-2700",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "AERODYNAMISM",
+                "id": "66ce-47f9-c7b8-427c",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If this unit moved this turn, subtract 1 from hit rolls for attacks that target this unit for the rest of the turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "GUNS FOR ALL OCCASIONS",
+            "id": "8c47-d9a8-31d1-2248",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "GUNS FOR ALL OCCASIONS",
+                "id": "05a4-4d13-ba72-4f2a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Inflict D3 mortal damage on the target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
           }
         ]
       }

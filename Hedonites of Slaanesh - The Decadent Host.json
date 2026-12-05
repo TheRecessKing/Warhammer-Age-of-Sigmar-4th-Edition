@@ -3,102 +3,885 @@
     "name": "Hedonites of Slaanesh - The Decadent Host",
     "id": "92d4-ba2a-22fe-fb6b",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "3331-c707-e584-4459", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "1f66-2df5-0a96-7bd7", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Hedonites of Slaanesh - Library", "id": "4fdc-cc1d-c943-a2c4", "importRootEntries": false, "targetId": "2711-ac69-10b5-6486", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "3331-c707-e584-4459",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Decadent Host",
+        "id": "ac28-4043-4a73-8199",
+        "hidden": false,
+        "import": true,
+        "targetId": "3f69-c628-d07b-036a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "44da-c947-ad64-cc58", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "1f66-2df5-0a96-7bd7",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "f9b6-270a-a889-b8af",
+        "hidden": false,
+        "import": true,
+        "targetId": "5f58-aeec-1288-55b1",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "4176-20c8-faf3-89cc", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "4fdc-cc1d-c943-a2c4",
-        "name": "Hedonites of Slaanesh - Library",
-        "targetId": "2711-ac69-10b5-6486",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "32bf-65b8-bfa5-fff9",
+        "hidden": false,
+        "import": true,
+        "targetId": "3bdd-9eeb-24d8-76dd",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "01b5-b1d6-a6a2-abb9", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Bladebringer, Herald on Exalted Chariot",
+        "id": "c71e-c899-ac1d-83a4",
+        "hidden": false,
+        "import": true,
+        "targetId": "49d7-739f-ff38-ee67",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6a03-d284-fd44-b3d7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "8708-1ef3-ef12-34a4", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f4d1-2f0f-259b-5302", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bladebringer, Herald on Hellflayer",
+        "id": "2bd0-fb3a-b2bc-2341",
+        "hidden": false,
+        "import": true,
+        "targetId": "bb81-e5b1-f32b-6a7a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7379-13db-f7c6-f8df", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "8f92-de75-1b2b-c067", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "68f7-2348-45f5-6213", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bladebringer, Herald on Seeker Chariot",
+        "id": "a8ad-5465-1b08-db3d",
+        "hidden": false,
+        "import": true,
+        "targetId": "dc8c-0add-b308-409c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5a1d-9db4-c94d-72f5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6974-15b1-99b9-2d5b", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5641-353d-3356-5251", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Blissbarb Archers",
+        "id": "1889-c0fd-10fb-227b",
+        "hidden": false,
+        "import": true,
+        "targetId": "3f5b-ce25-cf0a-7a90",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "df80-8897-b928-e140", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Blissbarb Seekers",
+        "id": "f683-88a3-7249-3aba",
+        "hidden": false,
+        "import": true,
+        "targetId": "fe14-1628-0c0c-6bf5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e630-3b07-2cb1-be55", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Contorted Epitome",
+        "id": "2c1c-794a-150c-88a8",
+        "hidden": false,
+        "import": true,
+        "targetId": "a7db-99a0-7edf-ffdc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a14e-02f1-297b-3ff5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "1c45-46d4-7563-9bae", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5826-b1a0-78f9-a969", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Daemonettes",
+        "id": "350a-41e2-d386-171d",
+        "hidden": false,
+        "import": true,
+        "targetId": "a41f-f0e5-5bbc-c64d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "152d-2d04-e50f-9cce", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dexcessa, the Talon of Slaanesh",
+        "id": "4ed7-e7f2-aba1-2a9c",
+        "hidden": false,
+        "import": true,
+        "targetId": "f997-3fca-1bc2-30ca",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1ade-e88d-69cc-fe1a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Dreadful Visage",
+        "id": "f46d-afe1-64bc-fa0c",
+        "hidden": false,
+        "import": true,
+        "targetId": "62bb-10a0-548e-5e1d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "3696-b94e-05c2-744c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Exalted Chariot",
+        "id": "9263-9cfa-d605-6a3c",
+        "hidden": false,
+        "import": true,
+        "targetId": "064e-3a69-c01a-830d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "497b-964d-429c-c293", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Fane of Slaanesh",
+        "id": "fa3a-a96d-db23-abba",
+        "hidden": false,
+        "import": true,
+        "targetId": "f418-b3ad-0774-05eb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "3b1a-f76c-69fa-8ac5", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Fiends",
+        "id": "1842-b0d1-54cc-454a",
+        "hidden": false,
+        "import": true,
+        "targetId": "76fb-26c0-2d96-cb91",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3769-8975-64e6-0baf", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Glutos Orscollion, Lord of Gluttony",
+        "id": "fc5a-d89f-636f-27b7",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a2c-51d1-99af-72dc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d181-4f97-5b9d-5cd7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Hellflayer",
+        "id": "6ba4-e208-6ebc-6e62",
+        "hidden": false,
+        "import": true,
+        "targetId": "7851-fe0a-4262-f5ca",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cf7c-add1-5ec9-e079", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hellstriders",
+        "id": "0b29-b3f1-b333-f149",
+        "hidden": false,
+        "import": true,
+        "targetId": "8578-679f-6c5a-28b7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "55c7-c2f3-a9ee-0ad4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Infernal Enrapturess, Herald of Slaanesh",
+        "id": "a1a9-2f8e-c073-a895",
+        "hidden": false,
+        "import": true,
+        "targetId": "78f4-9a7f-3483-bfab",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6527-5460-af14-6fac", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "bdee-e3ee-a222-097e", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "be7a-19d9-aed9-30d5", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Keeper of Secrets",
+        "id": "ed8e-1939-36a7-91c6",
+        "hidden": false,
+        "import": true,
+        "targetId": "f369-a74d-753c-d6a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9167-8169-ef92-5237", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3a39-0de8-6eda-3c6c", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "e69d-cb87-6af0-6b1d", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord of Hubris",
+        "id": "d737-a96f-25af-3482",
+        "hidden": false,
+        "import": true,
+        "targetId": "8206-a1f2-f270-f4b3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "03df-2fb3-662b-78c6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6121-fc16-8d8d-b780", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7938-cee6-7ed9-caf2", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord of Hysteria",
+        "id": "6aea-10ba-1947-a1ad",
+        "hidden": false,
+        "import": true,
+        "targetId": "e78a-9100-fcf8-9a9c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "12b7-056b-bbfb-f60b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "d907-5204-778c-d864", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "af55-0606-2350-58cc", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Lord of Pain",
+        "id": "b13e-97b8-6a8a-6d8a",
+        "hidden": false,
+        "import": true,
+        "targetId": "8fa2-d03c-ffff-d0c2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6638-f65d-e82c-8050", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "f6d0-ff58-3779-cfbd", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f87a-61dd-3e99-cbea", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Mesmerising Mirror",
+        "id": "f2fc-40f8-fa5c-e268",
+        "hidden": false,
+        "import": true,
+        "targetId": "4d36-b875-793b-7483",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "afa7-1ff8-3b0e-ead8", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Myrmidesh Painbringers",
+        "id": "01e0-21e5-a63e-8abc",
+        "hidden": false,
+        "import": true,
+        "targetId": "11f7-c248-fded-2726",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dcf4-be18-d7b7-e189", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Blissbarb Seekers",
+        "id": "a9ef-b573-7cbd-f4fc",
+        "hidden": false,
+        "import": true,
+        "targetId": "3080-b398-5e1c-61b0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "63d6-3545-05c1-c839", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Infernal Enrapturess, Herald of Slaanesh",
+        "id": "74d9-4866-2949-fb97",
+        "hidden": false,
+        "import": true,
+        "targetId": "2396-7907-91fb-4939",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e9f9-dd0b-1d57-31bd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7b2a-8336-6c8a-325d", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ec21-9fbf-c536-af2a", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Slaangor Fiendbloods",
+        "id": "feef-df6b-f62b-d848",
+        "hidden": false,
+        "import": true,
+        "targetId": "aea9-f3b0-1f6d-4b52",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0d3c-cf40-a24b-413f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Syll'Esske, the Vengeful Allegiance",
+        "id": "060d-448c-30c6-f6f4",
+        "hidden": false,
+        "import": true,
+        "targetId": "aa11-d516-c1aa-5a5d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cb73-0299-fe32-ad79", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Seeker Chariot",
+        "id": "49d2-4b97-7cf1-fc1a",
+        "hidden": false,
+        "import": true,
+        "targetId": "d830-ce34-da16-795d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "896c-ecb1-a245-e13d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Seekers",
+        "id": "c5f4-fce5-2bb0-6ec1",
+        "hidden": false,
+        "import": true,
+        "targetId": "543d-5ca7-ec63-b122",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b04f-bcb7-4bc8-22c1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Shalaxi Helbane",
+        "id": "33e6-6a95-4bae-bfd5",
+        "hidden": false,
+        "import": true,
+        "targetId": "919c-b354-714d-3104",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d9f9-cd3c-7b73-9527", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Shardspeaker of Slaanesh",
+        "id": "da78-661d-7b7b-0a09",
+        "hidden": false,
+        "import": true,
+        "targetId": "0757-0aed-8a0a-12e3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "45e3-16f6-84a8-0550", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6e7c-467e-5df7-20ca", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bf27-648a-9d05-cfe8", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Sigvald, Prince of Slaanesh",
+        "id": "a041-1448-1270-da83",
+        "hidden": false,
+        "import": true,
+        "targetId": "246d-e99c-eb1b-6f25",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "83f8-0fbc-d664-9136", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Slaangor Fiendbloods",
+        "id": "20a3-0c40-a0f3-332c",
+        "hidden": false,
+        "import": true,
+        "targetId": "2687-1cca-7078-18ed",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dec8-829c-6071-70f0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Slickblade Seekers",
+        "id": "585d-096d-effc-7338",
+        "hidden": false,
+        "import": true,
+        "targetId": "22e1-a1ef-af59-070c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "141f-e6ef-7936-7b7e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Syll'Esske, the Vengeful Allegiance",
+        "id": "0e81-2350-e706-4086",
+        "hidden": false,
+        "import": true,
+        "targetId": "0b72-2a55-ede4-5cb8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1b61-8ca1-ff81-5c69", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Symbaresh Twinsouls",
+        "id": "8aef-70bf-a03f-3748",
+        "hidden": false,
+        "import": true,
+        "targetId": "7320-951f-c314-254e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "18e4-85ca-5910-5126", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Synessa, the Voice of Slaanesh",
+        "id": "dba2-a587-0f68-b699",
+        "hidden": false,
+        "import": true,
+        "targetId": "ad0b-443d-b92f-657e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6b6c-f798-2e34-e5aa", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "The Dread Pageant",
+        "id": "e7b1-09ed-60e0-fdf4",
+        "hidden": false,
+        "import": true,
+        "targetId": "cde3-d64a-f2aa-2879",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "97eb-1527-0dd8-d554", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Masque",
+        "id": "9e88-d180-01bc-639c",
+        "hidden": false,
+        "import": true,
+        "targetId": "a3c0-247a-5f5c-4fe2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "475b-cb59-afeb-23f4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "The Thricefold Discord",
+        "id": "7eb8-fdf7-aab8-37ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "9adf-e01f-1897-629e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5daa-78a8-2422-2c01", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thricefold Discord",
+        "id": "2600-298b-5395-e8d7",
+        "hidden": false,
+        "import": true,
+        "targetId": "1def-b0e1-36f4-fea0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b781-b6fd-dc82-4b31", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0cbe-11fe-b4f6-544d", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5e8e-3a32-098b-a2ca", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Viceleader, Herald of Slaanesh",
+        "id": "649b-f383-3c7c-c96e",
+        "hidden": false,
+        "import": true,
+        "targetId": "be89-adce-e609-12c0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "eb46-5e62-0fa3-909d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ac22-5168-b711-fa1b", "hidden": false, "import": true, "targetId": "886f-2b0f-c682-1484", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ed50-14e0-e83b-b214", "hidden": false, "import": true, "targetId": "5401-e719-4502-981b", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Wheels of Excruciation",
+        "id": "1f7f-958f-fcc6-8679",
+        "hidden": false,
+        "import": true,
+        "targetId": "dbdb-c9f2-f21e-d16b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a289-cc06-361e-8a27", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "9ec1-430f-9a1e-55f0",
-        "name": "Battle Traits: Hedonites of Slaanesh - The Decadent Host",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Decadent Host",
+        "id": "3f69-c628-d07b-036a",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "25ad-0bb2-42de-203d",
-            "type": "min",
-            "value": 1,
+            "id": "f6d0-cfde-25f0-2e88",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "92d3-f343-dd96-eb2f",
-            "type": "max",
-            "value": 1,
+            "id": "eb88-e617-8439-6a1a",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "3739-4b62-6cad-e34d",
-            "name": "Hedonites of Slaanesh - The Decadent Host Battle Traits",
+            "name": "PERFECTION MADE MANIFEST",
+            "id": "8277-e3f6-1062-241f",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "Pick the friendly Sigvald to use this ability then pick a visible unit (friendly or enemy) within 3\" of him to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Hedonites of Slaanesh - The Decadent Host."
-              }
+                "$text": "Inflict D3 mortal damage on the target. For each model slain by this ability this turn, add 2 to the Attacks characteristic of the friendly Sigvald's melee weapons for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE PRINCE IN THE MIRROR",
+            "id": "35b0-0c02-5ffb-286d",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If the friendly Sigvald has been destroyed, pick him to be the target. He can be replaced even if he is a replacement unit.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit identical to the target wholly within 6\" of a friendly Contorted Epitome and not in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PETULANT WRATH",
+            "id": "6d61-9e49-3cd3-ebbf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If the friendly Sigvald is not in combat and did not charge this turn, pick him to use this ability, then pick another friendly DECADENT HOST unit within 1\" of him to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Inflict D6 mortal damage on the target. Before removing any slain models from play, remove the friendly Sigvald from the battlefield then set him up again within 1\" of the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "INFERNAL HANDMAIDENS",
+            "id": "c59c-1ec9-a8e4-f7d6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While the friendly Sigvald is within 3\" of and visible to any friendly DECADENT HOST DAEMON units, add 1 to wound rolls for combat attacks made by those DAEMON units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ALL FOR THE PRINCE",
+            "id": "ee50-0c26-b8c4-53ba",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While the friendly Sigvald is within the combat range of another friendly DECADENT HOST SYBARITE unit:\nHe has WARD (2+).\nEach time you make a successful ward roll for him, allocate 1 damage point to another friendly DECADENT HOST unit within his c",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "IMPORTANT PEOPLE HAVE IMPORTANT PLACES TO BE",
+            "id": "6210-5324-ac86-ac72",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "If the friendly Sigvald is not contesting an objective, he can move 2D6\" but must end that move contesting an objective. He can move through the combat ranges of enemy units but cannot end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "34e2-a972-c94b-7624",
-        "name": "Battle Traits: Hedonites of Slaanesh - The Decadent Host",
+        "name": "Heroic Traits",
+        "id": "886f-2b0f-c682-1484",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "9ec1-430f-9a1e-55f0",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "c6f6-5ead-17c8-63e5",
-            "name": "Configuration",
+            "id": "f5b7-fe77-86e1-8e94",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c454-2956-8378-d165",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "PROTÉGÉ",
+            "id": "230f-a872-600c-8214",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "PROTÉGÉ",
+                "id": "4cb7-7879-8e4e-e9da",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Once Per Battle (Army), Reaction: You declared the '%000024690The Prince in the Mirror%' ability - Movement Phase",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "You can set up a replacement Sigvald within 1\" of this unit instead of within 6\" of a friendly Contorted Epitome. If you do so, after setting up that replacement unit, this unit is automatically destroyed.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "5401-e719-4502-981b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "ecb7-f99f-3933-6fe2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "b644-f3aa-cfdc-f123",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "MIRROR-PLATE",
+            "id": "32ea-4bb6-45f1-06a3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MIRROR-PLATE",
+                "id": "afed-6166-8e2c-3f2d",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Weapons used by this unit have a maximum Attacks characteristic of 1.\n\nWhile this unit is within 3\" of and visible to the friendly Sigvald, add 20 to the friendly Sigvald's control score.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "5f58-aeec-1288-55b1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "34dd-65e1-5e3e-626c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "a4a3-e72f-9563-c4aa",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (The Decadent Host)",
+            "id": "0265-f757-6cc7-3771",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DIVERTING EXCRUCIATION",
+                "id": "d324-60c5-94e7-a686",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly DECADENT HOST WIZARD to cast this spell, pick a visible friendly Sigvald wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Heal (D3) the target.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "VISIONS OF ETERNAL BLISS",
+                "id": "b773-2ea6-9ffc-3d65",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly DECADENT HOST WIZARD to cast this spell, pick a visible friendly Sigvald wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, the target scores critical hits on unmodified hit rolls of 5+.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "3bdd-9eeb-24d8-76dd",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "6032-a644-83e1-f541",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "c4c1-06e5-b9b9-0309",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (The Decadent Host)",
+            "id": "f2a9-bd67-105a-9793",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON MANIFESTATIONS OF DEPRAVITY",
+                "id": "dbda-b872-9f11-2387",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {"name": "Declare", "$text": "Pick a friendly DECADENT HOST WIZARD to cast this spell, then make a casting roll of 2D6.", "typeId": "2cec-272a-3f3b-8090"},
+                  {
+                    "name": "Effect",
+                    "$text": "Pick a friendly HEDONITES OF SLAANESH MANIFESTATION that is not on the battlefield and that was not removed from play earlier in the same turn.\n\nIf you picked a Dreadful Visage or Wheels of Excruciation, <a href=\"/aos4/the-rules/the-core-rules/#Setting-Up-Unit",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

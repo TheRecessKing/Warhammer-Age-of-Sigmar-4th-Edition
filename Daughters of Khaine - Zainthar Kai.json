@@ -3,102 +3,765 @@
     "name": "Daughters of Khaine - Zainthar Kai",
     "id": "426c-f3a9-3d26-b390",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "12fc-e88b-3abf-49e0", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "795a-48f9-2c34-e45e", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Daughters of Khaine - Library", "id": "0bc2-3fe0-ee1d-5661", "importRootEntries": false, "targetId": "be6b-2f7a-50be-862c", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "12fc-e88b-3abf-49e0",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Zainthar Kai",
+        "id": "edec-3e00-d622-1fa5",
+        "hidden": false,
+        "import": true,
+        "targetId": "3726-d0e3-f8fc-b4e6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "d723-ddc0-0e15-c4fb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "795a-48f9-2c34-e45e",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "cc91-02a2-e499-8ede",
+        "hidden": false,
+        "import": true,
+        "targetId": "2928-b6a3-1a8e-3996",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "cc06-2203-475f-0a50", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "0bc2-3fe0-ee1d-5661",
-        "name": "Daughters of Khaine - Library",
-        "targetId": "be6b-2f7a-50be-862c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "74a6-971b-6574-f43a",
+        "hidden": false,
+        "import": true,
+        "targetId": "ab01-226c-faab-fc70",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "64c7-b800-ac03-c702", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Avatar of Khaine",
+        "id": "a620-c8ea-f471-379a",
+        "hidden": false,
+        "import": true,
+        "targetId": "39ac-846a-c487-2136",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "ad90-ef33-8c19-41da", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Bladewind",
+        "id": "7f25-d09f-c771-b93b",
+        "hidden": false,
+        "import": true,
+        "targetId": "3615-c991-ac26-b6f5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "56c0-51f0-e532-bc2a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Blood Hags",
+        "id": "20ff-e50a-3a2c-4d2e",
+        "hidden": false,
+        "import": true,
+        "targetId": "4ddb-b8e1-bad1-449c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "228f-699e-edb2-f5a2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Blood Sisters",
+        "id": "b5b8-a4f2-05f3-06fb",
+        "hidden": false,
+        "import": true,
+        "targetId": "9da5-a9ec-f929-8831",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1643-d1bc-70cf-f2fd", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Blood Stalkers",
+        "id": "a70d-a98a-ce16-0882",
+        "hidden": false,
+        "import": true,
+        "targetId": "6d81-35e4-a459-024c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c1fc-7b53-c8ac-5930", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bloodwrack Medusa",
+        "id": "e435-5251-e3bb-e7d7",
+        "hidden": false,
+        "import": true,
+        "targetId": "8698-8238-9340-b401",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "24ab-b007-b7f4-90ef", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "13a5-be32-0b3f-7687", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "6b32-2250-4f67-ab9d", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Shrine",
+        "id": "1c08-d7bc-f2f7-2e66",
+        "hidden": false,
+        "import": true,
+        "targetId": "9218-75d8-f6f9-eafa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f55f-7961-134f-2d56", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3919-b509-a7bf-ace6", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c165-8a14-39b9-2170", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Viper",
+        "id": "f24a-0e13-7308-e2c3",
+        "hidden": false,
+        "import": true,
+        "targetId": "e694-5e06-1011-0569",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "4447-3468-c809-e147", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Doomfire Warlocks",
+        "id": "abb7-4275-586a-bd44",
+        "hidden": false,
+        "import": true,
+        "targetId": "30e9-768f-763f-c79b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d1c2-7861-29c4-7253", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gryselle's Arenai",
+        "id": "aed7-5326-4f47-832c",
+        "hidden": false,
+        "import": true,
+        "targetId": "46cf-448b-8c58-e3b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "676a-89f2-2706-71d2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hag Queen",
+        "id": "0e1c-8560-3307-2bb2",
+        "hidden": false,
+        "import": true,
+        "targetId": "0187-97fb-49c9-7508",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9e93-053c-5c47-052d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "61ea-de37-8712-9975", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1175-a962-c16b-d502", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hag Queen on Cauldron of Blood",
+        "id": "05ee-ddff-db4f-891a",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a74-848e-c9dd-17da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1d88-1717-61e1-a0db", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2ad4-7282-5367-eca7", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "5994-73d0-20ae-196c", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Heart of Fury",
+        "id": "be52-187c-6481-c698",
+        "hidden": false,
+        "import": true,
+        "targetId": "8e16-639b-ed4d-a9b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a0fc-a9f2-7b9a-9b12", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "High Gladiatrix",
+        "id": "ddb7-c1b6-5525-a466",
+        "hidden": false,
+        "import": true,
+        "targetId": "80c4-59eb-24a1-2074",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f4fe-237a-756c-03de", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2149-cd01-84fa-d960", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c0e4-efe9-866f-4315", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Khainite Shadowstalkers",
+        "id": "fbaf-75fc-5a89-1737",
+        "hidden": false,
+        "import": true,
+        "targetId": "083d-7b10-9e58-3da7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c57d-ad16-264b-5fd0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Khinerai Heartrenders",
+        "id": "0c2e-8e7d-78e7-b0f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "ddcb-ecf4-0c6d-21a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d5e8-7b76-a9f8-c13e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Khinerai Lifetakers",
+        "id": "d108-ec1d-80ed-c856",
+        "hidden": false,
+        "import": true,
+        "targetId": "a7f7-9d1b-0ece-667a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "be49-52ac-dd8b-a9a2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Knives of the Crone",
+        "id": "2171-78bd-8f40-a2db",
+        "hidden": false,
+        "import": true,
+        "targetId": "479d-5146-4149-faf0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0df4-87e8-17de-a347", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Krethusa the Croneseer",
+        "id": "c9a7-bf4b-df14-080c",
+        "hidden": false,
+        "import": true,
+        "targetId": "ebc6-9091-fbd5-620f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ce6f-29aa-a8d7-cf72", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Maleneth Witchblade",
+        "id": "4d13-b940-b475-0703",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b77-2f0d-1944-57d4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4ccc-8962-be14-fdcd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Melusai Ironscale",
+        "id": "6191-0a60-05bb-1877",
+        "hidden": false,
+        "import": true,
+        "targetId": "8845-c65a-e355-f07a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a153-583d-93c6-63ab", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "dd56-0f63-f4cc-8866", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "6221-2a98-6388-a4e6", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Morathi-Khaine",
+        "id": "bf45-df9a-cb43-e171",
+        "hidden": false,
+        "import": true,
+        "targetId": "33c3-1d31-e6f8-6bc6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e578-431e-ed86-d50a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Morgwaeth's Blade-coven",
+        "id": "d1e5-4938-b277-e24f",
+        "hidden": false,
+        "import": true,
+        "targetId": "a22c-46ac-59d4-0939",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "407c-e59c-86e4-5f4d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Khainite Shadowstalkers",
+        "id": "94db-7884-536b-939b",
+        "hidden": false,
+        "import": true,
+        "targetId": "24ff-054a-de4a-3a64",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2ceb-cdca-8fe5-1160", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Melusai Ironscale",
+        "id": "d904-45b9-b3f2-7491",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e82-0958-5e17-126d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d206-d04c-2b11-e9cc", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "761a-19a9-409c-9d72", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bdeb-becf-c5d5-f441", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Bloodwrack Shrine",
+        "id": "72e3-57a9-ae91-b147",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e85-5486-e1d1-93da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c016-9b84-8749-e87d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3673-b4b1-ad3a-aa9e", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a17b-fc07-b3a8-0cfa", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Krethusa the Croneseer",
+        "id": "e1ab-e88f-3e8b-bb80",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a01-1877-0ece-1d9f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0d89-d58c-aa43-876c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Shrine of Dark Tribute",
+        "id": "b5d7-89ab-e81f-ecb9",
+        "hidden": false,
+        "import": true,
+        "targetId": "9fdb-c234-2550-e6c4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "7e61-162a-0cc0-b529", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Sisters of Slaughter",
+        "id": "f7be-9c27-1ca2-29c2",
+        "hidden": false,
+        "import": true,
+        "targetId": "b834-cb65-237c-d3c8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0c5b-3923-bfa4-06cc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Slaughter Queen",
+        "id": "ddf4-229b-5048-f447",
+        "hidden": false,
+        "import": true,
+        "targetId": "17c8-ff80-8dcb-b2a4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "dc65-4ed2-ce73-d9d3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "2c15-54b6-fd3a-b60a", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0b7a-db2b-cc5e-0407", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Slaughter Queen on Cauldron of Blood",
+        "id": "010e-9dd4-f260-5d51",
+        "hidden": false,
+        "import": true,
+        "targetId": "68a0-087b-efdb-29c1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "71ed-5c5a-7f62-80c1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7c8b-6c21-b3ac-25a3", "hidden": false, "import": true, "targetId": "b47c-aaf7-2e77-4916", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3641-9ed6-12b7-e64b", "hidden": false, "import": true, "targetId": "c627-eaa8-7ab9-bcfa", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Shadeborn",
+        "id": "8a81-f39e-00dd-d1d2",
+        "hidden": false,
+        "import": true,
+        "targetId": "2e70-d141-89a1-abae",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a673-f6e3-639f-aca2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Shadow Queen",
+        "id": "de1d-c241-1d15-a4bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d52-de1f-b2be-a956",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "916d-3b3d-572c-3acc", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Witch Aelves",
+        "id": "54fd-4759-5628-0108",
+        "hidden": false,
+        "import": true,
+        "targetId": "178e-2dea-0c30-053a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "02d5-8509-18bf-8827", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "2dac-987d-5414-9cda",
-        "name": "Battle Traits: Daughters of Khaine - Zainthar Kai",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Zainthar Kai",
+        "id": "3726-d0e3-f8fc-b4e6",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "9012-fe51-8b9a-c288",
-            "type": "min",
-            "value": 1,
+            "id": "44c0-4b6e-4c0d-d42b",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "16d3-10b2-ec52-0b14",
-            "type": "max",
-            "value": 1,
+            "id": "9d49-368c-76a5-1125",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "3a0c-89d7-9a15-cdb9",
-            "name": "Daughters of Khaine - Zainthar Kai Battle Traits",
+            "name": "DARK MAJESTY",
+            "id": "fb84-3227-74a7-ae80",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Daughters of Khaine - Zainthar Kai."
-              }
+                "$text": "If the unmodified hit roll for an attack made by a non-HERO unit that targets the friendly Morathi-Khaine is 1-4, the attack fails and the attack sequence ends.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE BLOOD SAINTS",
+            "id": "f4a8-037a-2fa0-1ddf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While the friendly Shadow Queen is wholly within 6\" of a friendly non-HERO ZAINTHAR KAI unit, both that Shadow Queen and that non-HERO unit have WARD (5+).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "MATRIARCH OF THE ZAINTHAR KAI",
+            "id": "0568-c1de-7694-3559",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick the friendly Morathi-Khaine to use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following effects:\nUntil the start of your next turn, this unit has a Move characteristic of 12\" and has FLY.\nThis unit can use the 'Iron Heart of Khaine' ability as if you had performed a blood rite.\nPick a visible enemy unit within 18\" of this unit to be the target. For the rest of the turn, the target's attacks cannot score critical hits (treat them as regular hits instead).\nPick a friendly non-UNIQUE ZAINTHAR KAI HERO that has been destroyed to be the target. Set up a <a",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "CURSED HERITAGE",
+            "id": "e814-2ceb-b234-60a7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick each enemy unit in combat with any NON-UNIQUE ZAINTHAR KAI units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Inflict D3 mortal damage on each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "5b43-5b5d-fa18-a8e1",
-        "name": "Battle Traits: Daughters of Khaine - Zainthar Kai",
+        "name": "Heroic Traits",
+        "id": "b47c-aaf7-2e77-4916",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "2dac-987d-5414-9cda",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "dc65-22aa-0502-30a1",
-            "name": "Configuration",
+            "id": "b59d-7685-49d6-4708",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "feb1-9cdb-ad59-9b64",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "KHAINE'S INHERITOR",
+            "id": "1ba2-3721-0d70-b657",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "KHAINE'S INHERITOR",
+                "id": "fd38-00e1-954d-da5e",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a visible enemy unit within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a D3. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nHalve the target's Move characteristic until the start of your next turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "c627-eaa8-7ab9-bcfa",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "4c19-be5d-0224-9662",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "dc3d-5ade-5665-4b10",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "AMULET OF THE BLADED QUEEN",
+            "id": "c221-258a-2374-9471",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "AMULET OF THE BLADED QUEEN",
+                "id": "1bb1-5448-1851-0b8a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "This unit has WARD (5+). Add 1 to save rolls for this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "2928-b6a3-1a8e-3996",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d110-c3ca-8d22-8ebe",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "42ec-6fe3-3375-ddf3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Zainthar Kai)",
+            "id": "63cb-d224-079a-cd1f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MANIFESTATIONS OF MURDER",
+                "id": "2427-2bf6-e103-f1b4",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6.\nBloodwrack Viper\nBladewind\nHeart of Fury",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If you picked a Bloodwrack Viper or Bladewind, set it up wholly within 12\" of the caster, <a href=\"/aos4/the-rules/the-core-rules/#Visibilit",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "ab01-226c-faab-fc70",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "eed0-5230-9c9b-1720",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1756-bf0e-9583-7f60",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Zainthar Kai)",
+            "id": "0788-09d7-8c68-cb0d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ETHEREAL GRACE",
+                "id": "12a5-6a6d-d29b-2579",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Add 2\" to the target's Move characteristic for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "ON WINGS OF SHADOW",
+                "id": "33fd-0378-d0ca-d756",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Remove the target from the battlefield and set it up again on the battlefield more than 9\" from all enemy units.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "SPEED OF THE SCÁTHBORN",
+                "id": "e175-06f4-7cab-6910",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZAINTHAR KAI WIZARD to cast this spell, pick a visible friendly ZAINTHAR KAI unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "The target has STRIKE-FIRST for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

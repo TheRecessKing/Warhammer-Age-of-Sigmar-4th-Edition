@@ -3,102 +3,754 @@
     "name": "Lumineth Realm-lords - Aelementiri Conclave",
     "id": "183b-4e05-16cb-24c8",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "d67b-c829-af69-4999", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "6852-8807-88bc-3767", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Lumineth Realm-lords - Library", "id": "548c-a114-a233-f483", "importRootEntries": false, "targetId": "5d83-ebb6-b410-49b5", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "d67b-c829-af69-4999",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Aelementiri Conclave",
+        "id": "43ec-8b21-33fc-089e",
+        "hidden": false,
+        "import": true,
+        "targetId": "18db-7022-71bb-63b0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "9f5c-719b-0513-c4fc", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "6852-8807-88bc-3767",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "9c5f-cf2a-de76-d722",
+        "hidden": false,
+        "import": true,
+        "targetId": "c22c-5498-60e6-ae94",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "485b-7a5e-4afe-239a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "548c-a114-a233-f483",
-        "name": "Lumineth Realm-lords - Library",
-        "targetId": "5d83-ebb6-b410-49b5",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "8ec5-c32f-54f2-a232",
+        "hidden": false,
+        "import": true,
+        "targetId": "050a-ba51-f36f-2297",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "6ce1-0e79-6fda-4695", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Alarith Spirit of the Mountain",
+        "id": "89fc-9593-0bb5-a0de",
+        "hidden": false,
+        "import": true,
+        "targetId": "e10e-8ce4-1fee-06bf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "89f1-cdb6-dccb-98ea", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Alarith Stoneguard",
+        "id": "7fd3-451d-9d1b-7d76",
+        "hidden": false,
+        "import": true,
+        "targetId": "de58-0c85-f658-576d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2900-1fd3-48b4-78f1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Alarith Stonemage",
+        "id": "6889-aa40-a4b5-05f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "faf1-532b-ab86-4430",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "263a-df7a-0266-79c4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6ac1-847d-67cb-189e", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "dce2-595e-75b8-3bc3", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Archmage Teclis and Celennar, Spirit of Hysh",
+        "id": "3785-ee99-37b2-f941",
+        "hidden": false,
+        "import": true,
+        "targetId": "1ce2-845d-6da1-4272",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "eea7-3950-d2fa-37c9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Avalenor, The Stoneheart King",
+        "id": "1597-664b-6767-7987",
+        "hidden": false,
+        "import": true,
+        "targetId": "b4ab-487d-d0c5-34bc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4586-9e0f-627c-62d0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Ellania and Ellathor, Eclipsian Warsages",
+        "id": "368a-e99c-01c3-a423",
+        "hidden": false,
+        "import": true,
+        "targetId": "8041-3f38-550a-58f0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "db5b-5b06-2079-7656", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Hurakan Spirit of the Wind",
+        "id": "9122-819e-8c4e-99c7",
+        "hidden": false,
+        "import": true,
+        "targetId": "9ffc-280f-13e2-5f63",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2d2e-a742-3541-0b4f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hurakan Windchargers",
+        "id": "650a-4cd8-327a-0385",
+        "hidden": false,
+        "import": true,
+        "targetId": "1fc3-cade-b455-9f09",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7c2d-e725-2474-51d5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hurakan Windmage",
+        "id": "14bc-9462-45ef-2a6c",
+        "hidden": false,
+        "import": true,
+        "targetId": "4cca-3460-f975-bfa6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a7d1-ead1-fcdb-722f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "9e2f-6379-059f-1b54", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1d6a-e9e5-e0d7-bad2", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hyshian Twinstones",
+        "id": "3e05-dddd-b9af-6cab",
+        "hidden": false,
+        "import": true,
+        "targetId": "0096-51b0-6fe8-1d29",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "1ea8-51aa-7f8a-df2a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Lyrior Uthralle, Warden of Ymetrica",
+        "id": "8959-8c30-a6f9-a345",
+        "hidden": false,
+        "import": true,
+        "targetId": "841b-8a94-a3e9-3115",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c7ac-b5c6-624c-9aed", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Myari's Purifiers",
+        "id": "cb41-feaa-0ee6-86e5",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ce1-0e0b-1f00-1a75",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "70dc-54e4-d7a7-c2a4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Rune of Petrification",
+        "id": "edd4-1c13-5cbf-8b04",
+        "hidden": false,
+        "import": true,
+        "targetId": "29f2-48a7-c37d-1236",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "16c5-1278-0530-1619", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Sanctum of Amyntok",
+        "id": "5651-e733-8b68-3536",
+        "hidden": false,
+        "import": true,
+        "targetId": "9502-d895-e7b3-f40b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "121b-64a7-fa06-2fbd", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Scinari Calligrave",
+        "id": "67d8-08c5-3f3f-4834",
+        "hidden": false,
+        "import": true,
+        "targetId": "1b00-a97f-ed3a-62d8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "41c0-1c9b-22e5-5d36", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "936d-5260-9644-4580", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c417-0357-4e06-c4e8", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scinari Cathallar",
+        "id": "6eb5-63c4-0860-1423",
+        "hidden": false,
+        "import": true,
+        "targetId": "8190-678e-9c5b-8cb9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1037-5de5-268e-cf24", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "dc57-07f6-685f-3f86", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2c4e-f0aa-e232-eff2", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scinari Enlightener",
+        "id": "2078-c084-e111-c70f",
+        "hidden": false,
+        "import": true,
+        "targetId": "9776-fbca-7706-0e84",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ab43-e224-0787-8078", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "4db7-a141-66fe-bfc4", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "aa79-f884-dd7e-85b3", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scinari Loreseeker",
+        "id": "36a0-2a78-82b1-3d78",
+        "hidden": false,
+        "import": true,
+        "targetId": "8cd8-a6ec-5923-faa8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8cf8-f36d-628b-eb34", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "f88d-6684-896e-caa4", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "6964-da81-369f-bb34", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Alarith Stonemage",
+        "id": "d54c-6443-c5db-e359",
+        "hidden": false,
+        "import": true,
+        "targetId": "383c-73c9-d604-e65d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ef03-b46a-051a-2d4a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3599-4526-abdd-12ef", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3043-ff28-deb9-712e", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Scinari Loreseeker",
+        "id": "ae70-c052-cd87-9ae4",
+        "hidden": false,
+        "import": true,
+        "targetId": "4dd8-f01d-8715-46e2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b290-1c58-cd88-5a03", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "73c4-ffc1-1e9f-1dc7", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c337-198e-4671-e5bc", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran The Light of Eltharion",
+        "id": "3e68-39c7-efc7-1199",
+        "hidden": false,
+        "import": true,
+        "targetId": "4d9b-1804-4f33-e453",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0c01-e597-8fd5-c820", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Vanari Bannerblade",
+        "id": "fb87-0851-dc3e-a478",
+        "hidden": false,
+        "import": true,
+        "targetId": "4606-a72d-8f34-2806",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1f7b-c639-e498-f28c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "dc7d-f308-9229-6106", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8943-6cb5-b1ea-e9ca", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Sevireth, Lord of the Seventh Wind",
+        "id": "370f-b384-0a4e-7e36",
+        "hidden": false,
+        "import": true,
+        "targetId": "1564-6345-2d78-07cd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5ca8-1a99-28b8-ad03", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Shrine Luminor",
+        "id": "466f-df1f-4afe-6ce4",
+        "hidden": false,
+        "import": true,
+        "targetId": "2c3e-8c71-4038-09c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "685b-58d5-2b88-7c5c", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "The Light of Eltharion",
+        "id": "3a15-8abd-bd8b-a7da",
+        "hidden": false,
+        "import": true,
+        "targetId": "5d8a-3b79-d203-fc7e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e1fe-ace1-8782-065a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Thyrielle's Zephyrites",
+        "id": "ba8b-eaae-98a4-49b8",
+        "hidden": false,
+        "import": true,
+        "targetId": "ca22-de4b-26a0-179b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1a9a-ca4d-181c-b0ca", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vanari Auralan Sentinels",
+        "id": "ff0e-3f30-7c69-12d2",
+        "hidden": false,
+        "import": true,
+        "targetId": "c58e-bda1-55bc-e549",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a65f-4de0-605c-d2af", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vanari Auralan Wardens",
+        "id": "a30d-5611-8fbf-80e9",
+        "hidden": false,
+        "import": true,
+        "targetId": "9d4e-def7-4836-f201",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5969-bde8-c0d2-4b0a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vanari Bannerblade",
+        "id": "26fe-7c22-28da-05e4",
+        "hidden": false,
+        "import": true,
+        "targetId": "9aed-d00c-fd80-b7f6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fd2a-fa5e-39fa-4954", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5897-138c-cf70-c5f4", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a8b1-b92d-438f-9d58", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vanari Bladelords",
+        "id": "e0c5-a403-5276-f0b2",
+        "hidden": false,
+        "import": true,
+        "targetId": "cddb-ec8d-d45f-4c79",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4ef9-2d0d-a266-397d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vanari Dawnriders",
+        "id": "76b0-c144-133a-264a",
+        "hidden": false,
+        "import": true,
+        "targetId": "6378-538f-57c2-7cd9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d5ef-834f-6313-7831", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vanari Lord Regent",
+        "id": "f6c1-e772-b921-86c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "6781-00d5-e180-503c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8128-a654-83ad-b61e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "3537-ea9b-05f9-48ae", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "541a-756b-cd76-166b", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vanari Lord Regent on Lightcourser",
+        "id": "1484-6de0-b16e-c1f2",
+        "hidden": false,
+        "import": true,
+        "targetId": "e358-f8c5-e64d-88c6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7457-68af-4a84-1f5a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "146c-f595-fe90-442b", "hidden": false, "import": true, "targetId": "0535-3508-dbad-1699", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f2c0-0d1e-d46c-e911", "hidden": false, "import": true, "targetId": "4730-76ba-8e3a-835e", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vanari Starshard Ballista",
+        "id": "9d45-2334-ad76-9e11",
+        "hidden": false,
+        "import": true,
+        "targetId": "fdf0-6222-870e-0be3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5a13-75e4-e75a-8a55", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ydrilan Riverblades",
+        "id": "8781-dfe1-2e01-bd9b",
+        "hidden": false,
+        "import": true,
+        "targetId": "3dcc-32b1-c923-3b13",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "293a-5ae5-6cfe-5937", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "008d-d72a-2205-72d8",
-        "name": "Battle Traits: Lumineth Realm-lords - Aelementiri Conclave",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Aelementiri Conclave",
+        "id": "18db-7022-71bb-63b0",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "1fee-63d8-5d3d-be07",
-            "type": "min",
-            "value": 1,
+            "id": "0437-416b-3916-2fdf",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "7bf8-0d79-58b7-9297",
-            "type": "max",
-            "value": 1,
+            "id": "dcf2-7617-fb54-a369",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "c82d-9713-2219-9d3e",
-            "name": "Lumineth Realm-lords - Aelementiri Conclave Battle Traits",
+            "name": "WORLD RUNES",
+            "id": "8264-7b12-dc90-6e42",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "Add 1 Alaithi, Rune of the Mountain to your library for each friendly ALARITH unit on the battlefield.\n\nAdd 1 Oreali, Rune of the Wind to your library for each friendly HURAKAN unit on the battlefield.\n\nAdd 1 Ydriliqi, Rune of the River to your library for each friendly YDRILAN unit on the battlefield.\n\nYou can have a maximum of 6 of each type of rune in your library.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "DEPICT RUNE",
+            "id": "5309-97e6-b9ca-a0c8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle Round (Army), Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "You must use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Remove all runes from your battle scripture. Then, pick any number of runes to remove from your library and depict them on your battle scripture. Runes removed from your library in this way are removed for the rest of the battle.\n\nDesigner's Note: Runes are used to activate powerful abilities on your units' warscrolls.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ENTREAT SPIRITS",
+            "id": "6eb3-7dae-065a-14a7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You can use this ability if you have 3 or more runes in your library. Pick a friendly non-UNIQUE MONSTER unit that has been destroyed to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Lumineth Realm-lords - Aelementiri Conclave."
-              }
+                "$text": "Remove any 3 runes from your library. Then, set up a replacement unit identical to the target wholly within 6\" of a terrain feature and more than 9\" from all enemy units. Allocate 6 damage points to the replacement unit (ward rolls cannot be made for those damage points).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE REALMS FIGHT BACK",
+            "id": "4a37-d5e3-4446-ac3b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a terrain feature. Then, pick an enemy unit within 6\" of that terrain feature to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a D3 and apply the corresponding effect for the rest of the turn.\n\n1. Eruption of Earth: Inflict 3 mortal damage on the target.\n2. Howling Winds: Subtract 5 from the target's control score.\n3. Flash Flood: The target has STRIKE-LAST.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "354a-c923-c525-bf9c",
-        "name": "Battle Traits: Lumineth Realm-lords - Aelementiri Conclave",
+        "name": "Heroic Traits",
+        "id": "0535-3508-dbad-1699",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "008d-d72a-2205-72d8",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "11e7-91fa-c48a-6ca5",
-            "name": "Configuration",
+            "id": "8a7a-97f2-4d0a-712b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "476a-bee4-0cbc-05f5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "WORLD-MAGE",
+            "id": "8f10-1214-38b2-8e64",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "WORLD-MAGE",
+                "id": "d876-13cb-ab8d-c1d0",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Add 1 to casting rolls for this unit for each unique rune depicted on your battle scripture.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "4730-76ba-8e3a-835e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "6da8-dd64-713b-fa9d",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "8335-e725-ff60-9311",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "AELEMENTOR FOCUS",
+            "id": "4ec8-917a-e262-feb0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "AELEMENTOR FOCUS",
+                "id": "68dd-c057-2e3b-93dc",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a terrain feature to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Measure the range and visibility of the next SPELL ability used by this unit from the target instead of from this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "c22c-5498-60e6-ae94",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "82a6-1427-0804-2cf8",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d9c5-bc7d-266e-f24e",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Aelementiri Conclave)",
+            "id": "6ac9-01e4-9785-6c92",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "CYCLE MANIFESTATION",
+                "id": "0c01-afac-047c-fd0b",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly AELEMENTIRI CONCLAVE WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6.\nSanctum of Amyntok\nHyshian Twinstones\nRune of Petrification",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately <a href=\"/aos4/the-rules/the-core-rules/#Banishin",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "050a-ba51-f36f-2297",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "df2b-9be6-2f81-1ef0",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "f04d-c778-9db0-1730",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Aelementiri Conclave)",
+            "id": "2005-c0fc-556f-40f1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VEXING SPIRITS",
+                "id": "8b29-73f6-6f03-5998",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly AELEMENTIRI CONCLAVE WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "For the rest of the turn, the target cannot use commands.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

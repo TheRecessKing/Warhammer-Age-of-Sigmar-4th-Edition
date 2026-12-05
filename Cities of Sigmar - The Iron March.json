@@ -3,102 +3,1265 @@
     "name": "Cities of Sigmar - The Iron March",
     "id": "6986-4ba3-53aa-f98d",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "3409-755e-3763-5098", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "91b8-a888-d7f6-5dbe", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Cities of Sigmar - Library", "id": "b20f-fc03-cc47-0dfb", "importRootEntries": false, "targetId": "5369-5164-6695-2939", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "3409-755e-3763-5098",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: The Iron March",
+        "id": "01f1-298f-c5f7-1756",
+        "hidden": false,
+        "import": true,
+        "targetId": "4b90-5184-b4ca-fc44",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "e744-8427-9c5d-fbe2", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "91b8-a888-d7f6-5dbe",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Prayer Lore",
+        "id": "422d-83a4-a933-a29b",
+        "hidden": false,
+        "import": true,
+        "targetId": "2528-8379-ce87-7fb7",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "382b-6540-b3e1-8b68", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "b20f-fc03-cc47-0dfb",
-        "name": "Cities of Sigmar - Library",
-        "targetId": "5369-5164-6695-2939",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Commanders of The Iron March",
+        "id": "1464-e9c9-3323-60b0",
+        "hidden": false,
+        "import": true,
+        "targetId": "a778-6de3-077f-9122",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "316e-7091-6534-dd12", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Engineers of The Iron March",
+        "id": "4952-e32f-5ab7-6d3c",
+        "hidden": false,
+        "import": true,
+        "targetId": "abec-a863-258b-93c7",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "1583-4f69-a783-e034", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Iron March Auxiliaries",
+        "id": "1430-1ffa-be12-bf2f",
+        "hidden": false,
+        "import": true,
+        "targetId": "c729-5aef-82dd-5fec",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "6091-7932-7680-7a5d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Alchemite Warforger",
+        "id": "3a0f-9ed0-c984-f846",
+        "hidden": false,
+        "import": true,
+        "targetId": "f2ec-d8b0-c541-9fa7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4bc2-934a-65a7-9589", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Allies of the Free Cities Auric Hearthguard",
+        "id": "6c12-85df-5f3f-3d3c",
+        "hidden": false,
+        "import": true,
+        "targetId": "338b-c389-f229-773a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f1d3-ad46-0b49-b6dc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Allies of the Free Cities Vanari Auralan Sentinels",
+        "id": "b447-46a8-32fd-39fe",
+        "hidden": false,
+        "import": true,
+        "targetId": "cd06-108d-f157-abc2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "769e-3e14-9203-c6cf", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Allies of the Free Cities Vanari Auralan Wardens",
+        "id": "c87e-ddc4-50c5-cee5",
+        "hidden": false,
+        "import": true,
+        "targetId": "475e-61ee-6727-1355",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6787-9da0-9691-c425", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Allies of the Free Cities Vulkyn Flameseekers",
+        "id": "9d60-ad5d-bf6d-f640",
+        "hidden": false,
+        "import": true,
+        "targetId": "9d32-082d-b944-dadc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0fef-ab4c-1765-e7ef", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Amethyst Knellmage",
+        "id": "059c-acfb-2a70-823c",
+        "hidden": false,
+        "import": true,
+        "targetId": "88d4-7c85-c3fa-da97",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "37f0-b3da-acde-764c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Aqshian Pyrocaster",
+        "id": "27a6-3d9d-5b1c-1425",
+        "hidden": false,
+        "import": true,
+        "targetId": "665e-31de-1435-1965",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "50aa-ad8e-5b6d-199a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Assassin",
+        "id": "59a3-0d63-5507-dbdb",
+        "hidden": false,
+        "import": true,
+        "targetId": "acd6-ae40-a67e-92c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6d20-552d-ee99-b3a5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Battlemage",
+        "id": "b4d8-e922-0726-c34f",
+        "hidden": false,
+        "import": true,
+        "targetId": "b6a8-480b-c024-c8f5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8d0f-ef84-4ca7-5dc9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Battlemage on Celestial Hurricanum",
+        "id": "ac9e-48bc-9d38-2b33",
+        "hidden": false,
+        "import": true,
+        "targetId": "bc61-2667-ad29-f4ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "66e6-82b2-b7fc-2bd3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Battlemage on Griffon",
+        "id": "8872-a3e1-48eb-27a9",
+        "hidden": false,
+        "import": true,
+        "targetId": "d81f-e36a-5f14-40d1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0fd9-dee0-d750-66aa", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Battlemage on Luminark of Hysh",
+        "id": "d51a-904a-4282-50dc",
+        "hidden": false,
+        "import": true,
+        "targetId": "c5d1-caed-1d18-3204",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "be8a-d648-27e8-37f2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Black Ark Corsairs",
+        "id": "0f74-d239-793d-00e7",
+        "hidden": false,
+        "import": true,
+        "targetId": "62bd-be33-14e4-1c94",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2757-b91c-fda3-573b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Black Ark Fleetmaster",
+        "id": "7a40-3918-c118-aa10",
+        "hidden": false,
+        "import": true,
+        "targetId": "462d-87c9-0e26-c1a6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e0c3-7df9-17d0-646c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Black Guard",
+        "id": "f6ad-d6cb-991a-7b4d",
+        "hidden": false,
+        "import": true,
+        "targetId": "4055-995c-b5b4-563b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9ebc-a0e1-efd2-a695", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bleakswords",
+        "id": "0920-3490-a84a-cbb5",
+        "hidden": false,
+        "import": true,
+        "targetId": "fbf8-aaf9-6c77-adb0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "946a-1397-0d2e-f02c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bren Tylis, the Renegade Saint",
+        "id": "7484-562c-c66e-a8a0",
+        "hidden": false,
+        "import": true,
+        "targetId": "3b53-a486-c1bc-5ca3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "64c0-2ce1-c12b-b3c8", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Brethren of the Bolt",
+        "id": "eb19-6712-fc1e-e413",
+        "hidden": false,
+        "import": true,
+        "targetId": "d37a-e1a7-1181-536c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "968a-5b57-4aac-e801", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Callis and Toll",
+        "id": "8fd4-6d05-f7c9-d9f8",
+        "hidden": false,
+        "import": true,
+        "targetId": "7707-801f-eac8-24dd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6621-ff0e-9b89-b47b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Cannonade Cogfort",
+        "id": "e783-d819-56b7-daff",
+        "hidden": false,
+        "import": true,
+        "targetId": "b3d1-45a9-096f-94d1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bda5-b4d3-257e-4882", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Celestial Hurricanum",
+        "id": "b2ad-64d3-419c-81b3",
+        "hidden": false,
+        "import": true,
+        "targetId": "7f4c-e7a6-262a-1afe",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cbd8-e47d-ebdb-4335", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Cogsmith",
+        "id": "88aa-f989-3a0f-6cc0",
+        "hidden": false,
+        "import": true,
+        "targetId": "6786-de50-8128-a930",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8e80-d243-3889-2223", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Conqueror Cogfort",
+        "id": "5303-9e20-586d-e40f",
+        "hidden": false,
+        "import": true,
+        "targetId": "588b-c62d-f5b2-8441",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4a3a-5087-5217-574e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Dark Riders",
+        "id": "64dd-b6f0-4356-a298",
+        "hidden": false,
+        "import": true,
+        "targetId": "49dc-944e-f9aa-a557",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f4c7-5873-91ed-f87c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Darkshards",
+        "id": "13ae-02a4-6da2-1fcb",
+        "hidden": false,
+        "import": true,
+        "targetId": "24fe-a470-46bc-4aaa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "46df-493a-0795-38f5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dawners Triumph",
+        "id": "4fb5-0791-fe65-1a03",
+        "hidden": false,
+        "import": true,
+        "targetId": "d577-252f-77c0-8aa1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "4192-3f97-ca0f-aed3", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Drakespawn Chariot",
+        "id": "54db-2a88-d477-828a",
+        "hidden": false,
+        "import": true,
+        "targetId": "f104-f535-78dd-fcb9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c4f1-c401-e13e-7c84", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Drakespawn Knights",
+        "id": "0c34-f6dd-930d-cc8c",
+        "hidden": false,
+        "import": true,
+        "targetId": "fa43-9306-b301-d98e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e8e2-8cce-ba33-374d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Drasher Vorn, the Rampaging Beast",
+        "id": "7935-0788-8f4b-647b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f0e4-d14c-dc08-2d6c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "32f8-8af3-2ea6-b9ba", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Dreadlord on Black Dragon",
+        "id": "20c7-fedc-96c0-e3d0",
+        "hidden": false,
+        "import": true,
+        "targetId": "37b2-cff2-1a60-46b5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e315-0f41-38c0-0b23", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Dreadspears",
+        "id": "1dca-1d31-0c15-c849",
+        "hidden": false,
+        "import": true,
+        "targetId": "1fe2-e813-78a7-05b3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0c45-a58c-1aa2-9385", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Drolf Ironhead, the Grizzled Explorer",
+        "id": "6ceb-277f-d9cc-1ff1",
+        "hidden": false,
+        "import": true,
+        "targetId": "a3e5-a681-18ca-77c2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5fad-ba59-b577-4ce9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Edmark Valoran, the Manticore Knight",
+        "id": "a6a2-3bdb-71e4-7843",
+        "hidden": false,
+        "import": true,
+        "targetId": "d928-e79c-32e5-d1dc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5b99-ffbb-5911-f57a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Erasmus Zonn, the Enlightened One",
+        "id": "aede-82f1-0e7c-4879",
+        "hidden": false,
+        "import": true,
+        "targetId": "f901-2c85-e3a0-502e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a1db-62b5-5eb9-0294", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Executioners",
+        "id": "b7dc-3cad-cca1-9495",
+        "hidden": false,
+        "import": true,
+        "targetId": "a18e-9260-61fa-ed0d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1f3f-d6c4-8f7a-4eff", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Flagellants",
+        "id": "30a9-b665-9f20-ff0b",
+        "hidden": false,
+        "import": true,
+        "targetId": "19ca-2fa9-77d4-0c63",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3f88-683a-17f1-b040", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Cavalier-Marshal",
+        "id": "37b3-8d16-d415-4013",
+        "hidden": false,
+        "import": true,
+        "targetId": "d5b9-67f0-c26a-b487",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d8e0-7f6c-d862-7dd0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Freeguild Cavaliers",
+        "id": "ed34-6f91-4c24-dd98",
+        "hidden": false,
+        "import": true,
+        "targetId": "0b45-e925-6172-e1e7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6217-43df-437a-964f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Command Corps Adjutants",
+        "id": "2172-5dc4-2962-0f91",
+        "hidden": false,
+        "import": true,
+        "targetId": "bfb1-ca06-dda8-0afc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c486-de06-1747-c1b8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Command Corps Auxiliaries",
+        "id": "6640-04bb-2677-32ee",
+        "hidden": false,
+        "import": true,
+        "targetId": "997c-ef2d-7684-68ba",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "778f-cbe9-7cb8-45d6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Command Corps Whisperblade",
+        "id": "2637-55f7-6275-73b4",
+        "hidden": false,
+        "import": true,
+        "targetId": "3dae-513f-b928-e726",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e289-3498-4461-3971", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Fusiliers",
+        "id": "ba61-e496-f537-2ba5",
+        "hidden": false,
+        "import": true,
+        "targetId": "c9d8-a1d1-617b-1899",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dbda-417a-d336-c28e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Gallants",
+        "id": "d833-e8bf-360f-44b1",
+        "hidden": false,
+        "import": true,
+        "targetId": "932b-9b10-e51d-2cff",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "596c-f241-16f0-1a7c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Grenadiers",
+        "id": "38f7-5b87-ed87-cbf7",
+        "hidden": false,
+        "import": true,
+        "targetId": "3435-3ef3-ec16-1b54",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3485-2692-42ad-214a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Freeguild Marshal and Relic Envoy",
+        "id": "7fef-923d-5b34-a369",
+        "hidden": false,
+        "import": true,
+        "targetId": "1c68-2a77-39c6-be48",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bd78-4703-43e2-3cf0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Freeguild Marshal on Griffon",
+        "id": "3c19-79b5-e370-0451",
+        "hidden": false,
+        "import": true,
+        "targetId": "d648-f1fe-385d-9e90",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6713-afc5-6f99-4255", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Freeguild Steelhelms",
+        "id": "a10a-3b5d-4915-5f0d",
+        "hidden": false,
+        "import": true,
+        "targetId": "e298-46c6-78b0-fe9f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a755-493f-6289-ecd7", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Fusil-Major on Ogor Warhulk",
+        "id": "a561-3ae4-76fe-88a5",
+        "hidden": false,
+        "import": true,
+        "targetId": "3410-0dde-da4c-ac5e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8b2a-000f-6f8f-5d98", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Galen and Doralia ven Denst",
+        "id": "41cd-a441-095a-995e",
+        "hidden": false,
+        "import": true,
+        "targetId": "562e-5e4e-42ec-e5b2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "89ee-ffe7-3436-1110", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gate Gargants",
+        "id": "b82b-b135-c086-79e1",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a94-6ed6-4d6b-d83d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "831c-3e1c-e622-55dd", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grombrindal, The White Dwarf",
+        "id": "83e7-5199-b04e-674d",
+        "hidden": false,
+        "import": true,
+        "targetId": "7756-1025-b3b5-8aeb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1404-5b4f-17a1-389e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gyrobomber",
+        "id": "761e-90aa-0c7e-5c6e",
+        "hidden": false,
+        "import": true,
+        "targetId": "e118-418c-e455-2e4d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3adb-21e0-82f9-b55a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gyrocopter",
+        "id": "d30e-a690-f95c-902d",
+        "hidden": false,
+        "import": true,
+        "targetId": "171a-dd6e-c7f3-3439",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a199-ea48-504d-0508", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hammerers",
+        "id": "1ae5-5ab6-c884-3d3e",
+        "hidden": false,
+        "import": true,
+        "targetId": "442e-a846-db0c-4d76",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a3a8-b4ce-670c-8eb0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hexbane's Hunters",
+        "id": "6a8e-2383-3965-7ec7",
+        "hidden": false,
+        "import": true,
+        "targetId": "abf8-12b5-31d3-bfa7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d900-861d-fa3f-f60e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Immolator Cogfort",
+        "id": "89ac-2b2e-56ec-66e3",
+        "hidden": false,
+        "import": true,
+        "targetId": "b522-faf5-81e3-04e6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "788d-fbed-026f-a7ff", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Inara Sion, the Cleansing Blade",
+        "id": "c02b-356d-d966-ee1a",
+        "hidden": false,
+        "import": true,
+        "targetId": "b179-91ec-5380-98cd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "350b-91f4-6684-c59d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Ironbreakers",
+        "id": "4e9a-51f1-547b-aa5c",
+        "hidden": false,
+        "import": true,
+        "targetId": "df47-093c-d7ff-58b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "605d-7b04-2139-ecc1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Irondrakes",
+        "id": "1064-d4cf-b656-0925",
+        "hidden": false,
+        "import": true,
+        "targetId": "69c5-ac3e-2c4c-b10c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3295-29f2-c13b-f8b2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ironweld Great Cannon",
+        "id": "5a74-961c-1689-080c",
+        "hidden": false,
+        "import": true,
+        "targetId": "f3e5-afb8-9b66-42e6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5125-16a7-036d-5c70", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Jacobus Vyne, the Jade Wizard",
+        "id": "5fbf-42c0-7184-1f9d",
+        "hidden": false,
+        "import": true,
+        "targetId": "3195-bfe8-c568-30fd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3a87-577a-6754-b35e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Jorvan Kreel, Heir of the Kraken",
+        "id": "bba7-fbe6-6af0-b29d",
+        "hidden": false,
+        "import": true,
+        "targetId": "f884-dba9-d58a-3b3a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7aa8-f7e0-6294-0538", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Kharibdyss",
+        "id": "d8c4-5da3-7565-60a0",
+        "hidden": false,
+        "import": true,
+        "targetId": "736f-f90a-41ca-54d4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d280-04e9-c215-0327", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Linebreaker Cogfort",
+        "id": "059c-51e2-ab1b-4c4f",
+        "hidden": false,
+        "import": true,
+        "targetId": "a0ea-521d-e65c-ca20",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c9fa-74c0-8f76-34ac", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Longbeards",
+        "id": "0491-5310-e763-9e4d",
+        "hidden": false,
+        "import": true,
+        "targetId": "0886-37a6-b327-d5ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e4b3-2431-76a1-f1df", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Luminark of Hysh",
+        "id": "4098-37b2-235f-670b",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b52-fc42-8f74-41e4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "89da-25c4-6792-c6ba", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Mallus Forgepriest",
+        "id": "8dd3-0b25-345b-5ac4",
+        "hidden": false,
+        "import": true,
+        "targetId": "1ae0-1468-178e-8fb6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2442-b61c-2cc0-8a8e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Pontifex Zenestra, Matriarch of the Great Wheel",
+        "id": "98ab-7010-4fed-16b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "bf8a-5559-fb96-0f11",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0653-b408-d2dc-a7b1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Runelord",
+        "id": "13ef-b06f-9b6b-6ee4",
+        "hidden": false,
+        "import": true,
+        "targetId": "5447-093e-3074-3771",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3d4d-e538-b234-9878", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Alchemite Warforger",
+        "id": "6d60-2580-2b57-febe",
+        "hidden": false,
+        "import": true,
+        "targetId": "ece6-f72f-6c3b-1e1f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8d65-1191-6b54-50e1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Pontifex Zenestra, Matriarch of the Great Wheel",
+        "id": "1a03-213e-9449-6216",
+        "hidden": false,
+        "import": true,
+        "targetId": "d42d-63e5-7b98-005c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "1596-2003-b829-8d1c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Freeguild Cavaliers",
+        "id": "60c4-95eb-ccb6-f4dc",
+        "hidden": false,
+        "import": true,
+        "targetId": "683d-dda3-9c5b-f099",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3779-7da9-15d2-0941", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Pontifex Zenestra",
+        "id": "4cd2-36d2-a575-c581",
+        "hidden": false,
+        "import": true,
+        "targetId": "ca69-52e7-e4f4-8034",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c61a-7b3a-6f76-40c2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourgerunner Chariot",
+        "id": "d9c6-ac7b-51f3-8e36",
+        "hidden": false,
+        "import": true,
+        "targetId": "a206-1ee9-00e3-9c4e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e620-be6c-6624-933b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Sorceress",
+        "id": "841b-7a7d-2fd2-4f16",
+        "hidden": false,
+        "import": true,
+        "targetId": "ea38-b027-98f0-e9ac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "687f-45dd-984c-2365", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Sorceress on Black Dragon",
+        "id": "6336-dfd0-5af4-9057",
+        "hidden": false,
+        "import": true,
+        "targetId": "a8e8-2db4-b9b0-0b25",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8129-16ae-750f-f4f6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Steam Tank",
+        "id": "fb8e-8899-70d0-0239",
+        "hidden": false,
+        "import": true,
+        "targetId": "12ea-6d2c-048a-cfb9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "036d-cbf2-09b8-9ad4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Steam Tank Commander",
+        "id": "f6c1-be72-3b38-549e",
+        "hidden": false,
+        "import": true,
+        "targetId": "0f91-4b27-9e9f-4da2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "aeed-f100-4edd-6aa4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Tahlia Vedra, Lioness of the Parch",
+        "id": "df82-acf8-5865-b9f8",
+        "hidden": false,
+        "import": true,
+        "targetId": "1517-a554-8940-576c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7670-31b7-7c3d-83d2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Toll's Companions",
+        "id": "1f8f-2d95-7c92-362f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ce1b-696b-79a7-7a9a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1e33-fa18-342e-0543", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "War Hydra",
+        "id": "ac01-7163-f27f-5bd9",
+        "hidden": false,
+        "import": true,
+        "targetId": "0fc7-695e-7e37-461b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9c26-002f-2a70-1c69", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Warden King",
+        "id": "b144-1a58-0714-9c9a",
+        "hidden": false,
+        "import": true,
+        "targetId": "dfed-d48c-6875-286e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "deea-b0d5-5ad6-804d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Wildercorps Hunters",
+        "id": "32a6-57de-dbe4-ac72",
+        "hidden": false,
+        "import": true,
+        "targetId": "2951-cc92-bdbe-27dc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "07c6-8c2d-39c1-9997", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Wisper",
+        "id": "75f1-c509-5b1a-addd",
+        "hidden": false,
+        "import": true,
+        "targetId": "464a-8a86-ff52-6688",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "626d-b211-4282-1362", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "719f-2e91-4055-a7d5",
-        "name": "Battle Traits: Cities of Sigmar - The Iron March",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: The Iron March",
+        "id": "4b90-5184-b4ca-fc44",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "7c25-cebd-e3e1-28c4",
-            "type": "min",
-            "value": 1,
+            "id": "f0b8-2838-ff71-2cc3",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "66ff-d10f-6393-ad2c",
-            "type": "max",
-            "value": 1,
+            "id": "f950-8af3-9490-381a",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "1661-8e57-0487-fac2",
-            "name": "Cities of Sigmar - The Iron March Battle Traits",
+            "name": "FORM UP, IRON MARCH!",
+            "id": "95cb-e9e0-7dcc-656a",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "Pick a friendly IRON MARCH unit to use this ability, then pick either 1 or 2 other visible friendly IRON MARCH units wholly within 12\" of it to be the targets.\n\nThe unit using this ability and the targets:\ncannot be under orders.\nmust each be a different unit type.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Cities of Sigmar - The Iron March."
-              }
+                "$text": "For the rest of the battle round, the unit using this ability and the targets are under orders.\n\nDesigner's Note: 'Unit type' refers to the name of the warscroll (Core Rules, 4.0), e.g. 'Cannonade Cogfort<",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "637d-db0c-f0da-4869",
-        "name": "Battle Traits: Cities of Sigmar - The Iron March",
+        "name": "Prayer Lore",
+        "id": "2528-8379-ce87-7fb7",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "719f-2e91-4055-a7d5",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "0170-440e-5d5d-6b5b",
-            "name": "Configuration",
+            "id": "2560-31b4-4669-b358",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "2809-5c4e-c806-1c25",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Prayer Lore (The Iron March)",
+            "id": "8217-cd10-0ccc-68e8",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THE CHANT OF IRON",
+                "id": "15fa-860b-026f-9bfc",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly IRON MARCH PRIEST to chant this prayer, pick either a visible enemy unit within 18\" of them or a visible friendly IRON MARCH unit that is wholly within 12\" of them and that has not been picked to be the target of this ability this turn to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If you picked an enemy unit:\nIf the chanting roll was 8+, you can pick another eligible enemy unit to be a second target.\nSubtract 2\" from each target's Move characteristic until the start of your next turn.\n\nIf you picked a friendly unit,",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Commanders of The Iron March",
+        "id": "a778-6de3-077f-9122",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "54bc-2b17-fc3e-f83a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "4945-9a94-f5e8-f5a4",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "CASTELLAN-CAPTAIN VYAN PHILSIN",
+            "id": "c196-9392-f115-8e57",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "CASTELLAN-CAPTAIN VYAN PHILSIN",
+                "id": "5db2-b86a-8319-0129",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to wound rolls for combat attacks made by friendly IRON MARCH INFANTRY units while they are wholly within 12\" of this unit and under orders.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "COMMODORE DE GRAÇON",
+            "id": "f9ca-0e8e-03f1-4855",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "COMMODORE DE GRAÇON",
+                "id": "af09-e4f4-8be7-1878",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "This unit and up to 1 other friendly IRON MARCH WAR MACHINE within this unit's combat range can use the 'Normal Move' ability as if it were your movement phase.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "CASTELLAN-CAPTAIN REGAN VANDERCLOUD",
+            "id": "f185-4328-e91d-be8b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "CASTELLAN-CAPTAIN REGAN VANDERCLOUD",
+                "id": "310f-e4ee-a4d6-37c4",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "If this unit charged this turn, pick a visible enemy unit within 1\" of it to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a D3. On a 2+:\nInflict an amount of mortal damage on the target equal to the roll.\nThe target has a maximum control score of 1 for the rest of the turn.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Engineers of The Iron March",
+        "id": "abec-a863-258b-93c7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1dec-ab34-d51e-3d53",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "f432-1972-25a7-851b",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "ENGINEER KIRSTA LOUDREN",
+            "id": "509c-5a46-2a94-dc3b",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ENGINEER KIRSTA LOUDREN",
+                "id": "379c-ffbf-053f-0b81",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If this unit is destroyed, before removing it from play, roll a dice for each visible unit (friendly and enemy) within its combat range. On a 3+, inflict an amount of mortal damage on that unit equal to the roll.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ENGINEER GURREN ASHBROW",
+            "id": "4953-09b6-d708-5c81",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ENGINEER GURREN ASHBROW",
+                "id": "9e7d-08da-0c12-259d",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Each time this unit uses the 'Rally' command, you can make 3 additional rally rolls of D6.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "ENGINEER BARTEL HOLST",
+            "id": "6d0e-3952-df69-edf5",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ENGINEER BARTEL HOLST",
+                "id": "72c6-89eb-8544-9214",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "This unit has WARD (6+) and STRIKE-LAST.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Iron March Auxiliaries",
+        "id": "c729-5aef-82dd-5fec",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "0ec3-db84-8a13-145b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "f0e1-9673-5f14-c1bd",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "BATTLE-PRIEST SOLANTRA WHYL",
+            "id": "5b1c-75e3-5e29-260f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BATTLE-PRIEST SOLANTRA WHYL",
+                "id": "659d-86f9-9b95-05b3",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "This unit has PRIEST (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BROADMOORE AND LOUSE",
+            "id": "d0f0-90bb-b735-6d9d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "BROADMOORE AND LOUSE",
+                "id": "035e-3d4c-3d4d-118b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Add 2 to the Attacks characteristic of this unit's Crew's Leadshotters. In addition, if this unit is destroyed, before removing it from play, roll a dice. On a 3+, you can set up a Freeguild Marshal and Relic Envoy wholly within 6\" of this unit and not in combat. That unit has the IRON MARCH keyword.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "MASTER SAPPER GAVELOCK FISKE",
+            "id": "981c-9904-c68d-2016",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "MASTER SAPPER GAVELOCK FISKE",
+                "id": "e4f4-565b-5263-3ad3",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "This unit's ranged weapons have Anti-FACTION TERRAIN (+1 Rend) and Anti-WAR MACHINE (+1 Rend).", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
           }
         ]
       }

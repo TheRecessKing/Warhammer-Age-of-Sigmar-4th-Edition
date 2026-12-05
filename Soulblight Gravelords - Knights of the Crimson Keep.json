@@ -3,102 +3,987 @@
     "name": "Soulblight Gravelords - Knights of the Crimson Keep",
     "id": "bad1-71ea-39f6-1eb7",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "3bea-37b6-d492-c85d", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "c010-eaa3-6972-00b4", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Soulblight Gravelords - Library", "id": "fac1-c48b-adb9-dc2a", "importRootEntries": false, "targetId": "f672-f1dd-5a81-7e71", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "3bea-37b6-d492-c85d",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Knights of the Crimson Keep",
+        "id": "6657-3fcc-7b59-7500",
+        "hidden": false,
+        "import": true,
+        "targetId": "ff69-cd98-fd6b-4aa8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "bf68-7ab5-b31b-c733", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "c010-eaa3-6972-00b4",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "63d5-59c0-ac80-3515",
+        "hidden": false,
+        "import": true,
+        "targetId": "1986-1ea4-5c7b-44d2",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "6acd-d6a5-0bea-ac65", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "fac1-c48b-adb9-dc2a",
-        "name": "Soulblight Gravelords - Library",
-        "targetId": "f672-f1dd-5a81-7e71",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "4b72-3e2c-2bec-0532",
+        "hidden": false,
+        "import": true,
+        "targetId": "4789-ce76-a7b6-74c9",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "ddff-bfda-4e9c-8c0a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Askurgan Trueblades",
+        "id": "186e-5179-5297-9f07",
+        "hidden": false,
+        "import": true,
+        "targetId": "db6b-0fab-829f-cefc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9cbd-fa27-fe2b-a64f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Barrow Guard",
+        "id": "b5d6-810f-9188-3539",
+        "hidden": false,
+        "import": true,
+        "targetId": "e4d4-aacd-b883-8454",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d06b-2f82-3e11-0df1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Barrow Knights",
+        "id": "9aa7-d77b-61db-4ffc",
+        "hidden": false,
+        "import": true,
+        "targetId": "b510-64d0-5e6c-9c89",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "31b2-054d-be97-2f4b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Belladamma Volga, First of the Vyrkos",
+        "id": "4ca4-5710-e3ee-7f43",
+        "hidden": false,
+        "import": true,
+        "targetId": "2358-7bcf-73ad-0dd0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c7e6-71a4-d61e-229b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Blades of the Hollow King",
+        "id": "7680-9deb-2c2d-296d",
+        "hidden": false,
+        "import": true,
+        "targetId": "fdc0-96f8-e15b-3e9e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0656-1c95-6a39-1228", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Blood Knights",
+        "id": "62b7-a073-b4af-5dd9",
+        "hidden": false,
+        "import": true,
+        "targetId": "7cbd-5506-173f-de98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9347-e736-a005-5e3f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bloodseeker Palanquin",
+        "id": "fc21-c2ea-091e-175b",
+        "hidden": false,
+        "import": true,
+        "targetId": "c611-946d-6dd8-8fc5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bd30-e71d-147a-f6f1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "528e-b87e-dafb-9708", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "739f-e9d5-5156-cfea", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Cado Ezechiar, The Hollow King",
+        "id": "1c41-e4b3-f595-cb45",
+        "hidden": false,
+        "import": true,
+        "targetId": "f1e0-d757-7e99-1576",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "55a9-6545-d0ae-bf1a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Corpse Cart",
+        "id": "fc56-34c2-b7bc-2fad",
+        "hidden": false,
+        "import": true,
+        "targetId": "a3e4-2bf7-00d6-8dce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "89be-c787-bb9b-4a5a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Coven Throne",
+        "id": "7cd8-4c1a-7be0-b562",
+        "hidden": false,
+        "import": true,
+        "targetId": "e168-da6e-af98-fafe",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2e8a-34c1-0f1f-0424", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "6147-f447-8d66-0cc9", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "9488-49a3-30c4-89df", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Cursed Sepulchre",
+        "id": "31a0-c51f-f005-2e04",
+        "hidden": false,
+        "import": true,
+        "targetId": "d303-562a-7958-8b90",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "9b02-8865-5477-740d", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Deadwalker Zombies",
+        "id": "3563-dc11-9fac-8d5b",
+        "hidden": false,
+        "import": true,
+        "targetId": "a907-d6b0-6c79-c886",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ee6d-8b78-4db2-2b0d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Deathrattle Skeletons",
+        "id": "96e9-327d-ad41-5370",
+        "hidden": false,
+        "import": true,
+        "targetId": "c7ef-3e9c-c980-6c74",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f2bf-560d-b972-5615", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dire Wolves",
+        "id": "624c-8651-2222-fef6",
+        "hidden": false,
+        "import": true,
+        "targetId": "041c-104a-362f-162b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ba57-a570-f7fd-7870", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Fell Bats",
+        "id": "4bc0-3fde-e3c5-0871",
+        "hidden": false,
+        "import": true,
+        "targetId": "2e60-cbc0-7caa-9f87",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7781-cbf0-f4bf-a28c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gorslav the Gravekeeper",
+        "id": "f2ae-c01c-c8f3-64e6",
+        "hidden": false,
+        "import": true,
+        "targetId": "a667-04f1-17ab-af83",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e9fa-2e81-ea6d-7863", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Hand of Nagash",
+        "id": "5e8c-3671-2c79-5cbf",
+        "hidden": false,
+        "import": true,
+        "targetId": "614a-101c-2252-c845",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "5b85-e190-c03c-f0c2", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Ivya Volga, The Outcast",
+        "id": "4e5c-2d54-d968-d462",
+        "hidden": false,
+        "import": true,
+        "targetId": "a0b6-c113-f906-b789",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3848-8762-2913-076b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Kosargi Nightguard",
+        "id": "e192-3558-66d7-8160",
+        "hidden": false,
+        "import": true,
+        "targetId": "49aa-afe8-62ad-32c8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d7d8-b2ce-654c-4b13", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kritza, the Rat Prince",
+        "id": "e920-b99e-14ec-1f0d",
+        "hidden": false,
+        "import": true,
+        "targetId": "6866-ded0-343c-1956",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a9f4-276b-5c8e-738b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lady Annika, the Thirsting Blade",
+        "id": "7abd-a06f-09d5-1770",
+        "hidden": false,
+        "import": true,
+        "targetId": "65e7-8e1f-2d0b-4585",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "08c3-5b24-d96f-096a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Lauka Vai, Mother of Nightmares",
+        "id": "de0b-de4f-b0ad-eb9b",
+        "hidden": false,
+        "import": true,
+        "targetId": "d3da-63cc-b21a-2f09",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ad9c-7303-ca0f-6085", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Mannfred von Carstein, Mortarch of Night",
+        "id": "ca44-d425-58c4-a2b9",
+        "hidden": false,
+        "import": true,
+        "targetId": "45b0-6299-35c2-bab6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "583d-d3f6-2ceb-426b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Mortis Engine",
+        "id": "47a6-172e-bbc8-95f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "095f-03c9-b9a4-7647",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "96a2-8235-5357-6de1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "b376-ec15-7d20-77e1", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "fe62-02d6-6bf9-d591", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "eb5a-23e3-170c-090a",
+        "hidden": false,
+        "import": true,
+        "targetId": "4ac5-0ce3-d950-9485",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6e14-e36e-f68f-7dda", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Necromancer",
+        "id": "6904-44f9-e5b2-db1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "394c-24d2-01eb-f442",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "dadc-f993-9759-833f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "48b2-e86c-a31d-7d98", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "d836-d873-f13c-54f2", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Neferata, Mortarch of Blood",
+        "id": "a518-d4da-c669-4d9c",
+        "hidden": false,
+        "import": true,
+        "targetId": "6e3e-953c-2750-b4eb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "dc42-517c-bee1-b55c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Prince Vhordrai",
+        "id": "e755-9142-2319-95c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "149c-543e-66cc-7767",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "25de-5f83-38c9-6046", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Radukar the Beast",
+        "id": "76f4-12b5-2635-6444",
+        "hidden": false,
+        "import": true,
+        "targetId": "60f0-698c-3e39-5c20",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7ec8-ef11-f0f9-a9cc", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Radukar the Wolf",
+        "id": "8516-2617-c522-7eb5",
+        "hidden": false,
+        "import": true,
+        "targetId": "411e-68b8-fd56-4304",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e111-259b-cdf2-b38f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Revenant Draconith",
+        "id": "8154-991c-31f7-ae39",
+        "hidden": false,
+        "import": true,
+        "targetId": "aa25-940f-f66d-f087",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fe47-4348-6a0a-e013", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Sanguine Swarm",
+        "id": "0a42-0a00-e1c9-55ec",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba35-4816-cba4-652d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a25c-b382-d434-6f0d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Scourge of Aqshy Revenant Draconith",
+        "id": "3130-21e3-ab18-1b42",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed39-f12b-0b71-b6f6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ee64-fa7a-1739-5be8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Vengorian Lord",
+        "id": "dfb7-32d2-3a49-c31b",
+        "hidden": false,
+        "import": true,
+        "targetId": "4f52-e575-fe3c-a586",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "92db-3fac-26bb-f2ba", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "64cb-769b-55a4-51a7", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "8845-3d91-3730-bf90", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Corpse Cart",
+        "id": "b467-763e-666f-8f9e",
+        "hidden": false,
+        "import": true,
+        "targetId": "04b0-e988-7c1d-a041",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8de4-0d31-747d-dffb", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Sekhar, Fang of Nulahmia",
+        "id": "d9d9-90d7-8983-bc99",
+        "hidden": false,
+        "import": true,
+        "targetId": "c701-25cf-f4d3-6555",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ffb8-1010-4137-36a9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Sekhar, Fang of Nulahmia",
+        "id": "bdea-c62b-54b0-2477",
+        "hidden": false,
+        "import": true,
+        "targetId": "d6a1-2112-b0eb-a6b5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "284e-9771-f3df-437f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Terrorgheist",
+        "id": "9585-3785-8016-41fa",
+        "hidden": false,
+        "import": true,
+        "targetId": "1ffa-e2bd-6c03-5d37",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cb71-234d-dd7f-36ee", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Crimson Court",
+        "id": "ed86-d177-fb18-7455",
+        "hidden": false,
+        "import": true,
+        "targetId": "d852-34ab-0e9a-7698",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4d21-9426-943e-1a70", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Exiled Dead",
+        "id": "0e7a-e7ee-a975-e5e5",
+        "hidden": false,
+        "import": true,
+        "targetId": "8edf-a9f0-98b3-60c8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f556-abb9-2ff5-8f58", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Sepulchral Guard",
+        "id": "31fa-e7d8-6c01-d887",
+        "hidden": false,
+        "import": true,
+        "targetId": "827b-8ef0-74e9-488f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9919-95c4-9ffd-cfd9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Sons of Velmorn",
+        "id": "4f47-1c6a-58b0-199b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f34c-9210-d085-ed3d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a486-e0bd-36c5-da71", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Torgillius the Chamberlain",
+        "id": "2af5-45bd-be51-978e",
+        "hidden": false,
+        "import": true,
+        "targetId": "5273-872d-10d3-47d2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0e28-f6ed-6118-8533", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Unholy Reliquary",
+        "id": "264a-19e5-0f84-b839",
+        "hidden": false,
+        "import": true,
+        "targetId": "45c7-600c-67b1-4da9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "9e2d-2fae-b49d-d0bd", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Vampire Lord",
+        "id": "9585-96af-eb27-f16d",
+        "hidden": false,
+        "import": true,
+        "targetId": "f5d0-b3b6-4fbb-c331",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2cc5-7192-2837-56cc", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "7f01-93c1-5646-0fc2", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "3dc0-a2c0-9bcd-023f", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vampire Lord on Nightmare Steed",
+        "id": "0a2b-2b12-4cff-a26c",
+        "hidden": false,
+        "import": true,
+        "targetId": "0bb7-2976-25bf-9aef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8fbf-902a-e3fa-e47f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "4076-b221-a902-7a7c", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "b84b-8348-4a51-d8d4", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vampire Lord on Zombie Dragon",
+        "id": "1f30-e94c-5ccd-54cf",
+        "hidden": false,
+        "import": true,
+        "targetId": "671a-ad7b-dc5f-d993",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "dcd5-ca03-37f5-3842", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "ff74-46c1-1229-0ffb", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "bb6d-7c26-8ec8-e16f", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vargheists",
+        "id": "c40e-c6fc-42c9-a19a",
+        "hidden": false,
+        "import": true,
+        "targetId": "476b-91c7-d8c9-f993",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fd7d-5633-20a8-9428", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vargskyr",
+        "id": "5487-a452-1df6-3410",
+        "hidden": false,
+        "import": true,
+        "targetId": "1b81-7893-4d12-8bd7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ba4e-ccef-14c6-543a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vengorian Lord",
+        "id": "8f54-2e96-2122-36b1",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed88-f89a-01ca-db4c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0156-9091-180c-774e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "5502-ee3f-39a6-e798", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "f163-3113-ce87-b246", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vyrkos Blood-born",
+        "id": "2b5e-da9b-39d2-e091",
+        "hidden": false,
+        "import": true,
+        "targetId": "8b7d-8d3b-4eed-373e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0cc7-1461-df2b-8e03", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Watch Captain Halgrim",
+        "id": "0312-2809-cdaf-c9dc",
+        "hidden": false,
+        "import": true,
+        "targetId": "dfa4-a196-b6bc-5dca",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0b07-6063-502c-cfdd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Wight King",
+        "id": "efe5-12f3-a466-8df1",
+        "hidden": false,
+        "import": true,
+        "targetId": "3de3-137e-8345-601f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bf31-5195-0d22-53e5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "3448-946f-ccdb-ea0a", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "fbb4-9898-e76a-0463", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Wight King on Skeleton Steed",
+        "id": "d981-9be3-7435-3d8f",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fff-4420-7a18-f0ae",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8bd3-e83f-24b5-bcd6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "ec4b-d910-9da4-28ce", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "cc2e-978f-066f-9f8b", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Wight Lord on Skeletal Steed",
+        "id": "06a0-faf4-5517-2222",
+        "hidden": false,
+        "import": true,
+        "targetId": "3aff-4b7d-eb99-627e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "77f8-27ed-3d0a-a110", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "65b5-0677-a1e5-26ba", "hidden": false, "import": true, "targetId": "76d2-03dd-a2bd-7112", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "b1c0-d389-0cdf-aa8f", "hidden": false, "import": true, "targetId": "29ca-479d-10b3-8650", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Zondara's Gravebreakers",
+        "id": "5579-df09-710f-aa71",
+        "hidden": false,
+        "import": true,
+        "targetId": "5bec-33f2-24ef-377c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "657f-8c28-ba31-7609", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "fdcc-f7f7-3214-9f75",
-        "name": "Battle Traits: Soulblight Gravelords - Knights of the Crimson Keep",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Knights of the Crimson Keep",
+        "id": "ff69-cd98-fd6b-4aa8",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "6827-7d7c-c7b3-68b6",
-            "type": "min",
-            "value": 1,
+            "id": "77b7-a9c1-ec41-9058",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "0e3c-1dfa-63b2-38d1",
-            "type": "max",
-            "value": 1,
+            "id": "2d5e-4820-a7af-2039",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "aa28-f3a9-eb91-97c2",
-            "name": "Soulblight Gravelords - Knights of the Crimson Keep Battle Traits",
+            "name": "THE CRIMSON KEEP",
+            "id": "cd48-9e12-4027-c980",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly CRIMSON KEEP unit that has not been deployed.", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "Set up that unit in reserve in the Crimson Keep. It has now been deployed. You cannot set up more friendly units in the Crimson Keep than there are on the battlefield.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "CARVE A BLOODY PATH",
+            "id": "ffca-49fa-a12d-0781",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly Blood Knights unit that is in combat to use this ability.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "That unit can use a CHARGE ability even though it is in combat and even if it has already used a CHARGE ability this turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "FROM A QUARTER UNSEEN",
+            "id": "e3e8-a110-cec4-6235",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Any Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "You cannot use this ability in the first battle round. Pick each friendly unit that is in the Crimson Keep to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Soulblight Gravelords - Knights of the Crimson Keep."
-              }
+                "$text": "Set up each target wholly within 9\" of the battlefield edge and more than 9\" from all enemy units. If you set up any units using this ability in the third or a subsequent battle round, do not spend any command points when using the 'Carve a Bloody Path' command this turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "BLOOD RAMPAGE",
+            "id": "d5f7-a30a-5ea9-f779",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CRIMSON KEEP MONSTER that is in combat and has not used any RAMPAGE abilities this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "This unit can make a move of 2D6\". It must end that move in combat with the target unit. Then, roll a dice. If the roll exceeds the target unit's Health characteristic, 1 model in the target unit is slain.\n\nAfter this ability has been resolved, this unit cannot use RAMPAGE abilities for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "bd2f-0c40-5aab-8774",
-        "name": "Battle Traits: Soulblight Gravelords - Knights of the Crimson Keep",
+        "name": "Artefacts of Power",
+        "id": "76d2-03dd-a2bd-7112",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "fdcc-f7f7-3214-9f75",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "54b5-67de-8b7f-8999",
-            "name": "Configuration",
+            "id": "6993-0baa-6de0-c955",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "1bc4-3705-af06-2f78",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "CHALICE OF THE BLOOD DRAGON",
+            "id": "4952-4b28-62d3-a9bf",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "CHALICE OF THE BLOOD DRAGON",
+                "id": "2c20-76f8-0114-82c1",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Heal (3D3) this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heroic Traits",
+        "id": "29ca-479d-10b3-8650",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1a57-2a3b-dce9-2f4c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d1f0-30e5-fc05-b1cc",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "IMMORTAL DEDICATION",
+            "id": "adfb-54bc-afef-8c95",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "IMMORTAL DEDICATION",
+                "id": "8693-624b-50f9-5b6d",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "This unit receives D3 martial prowess tokens. Each martial prowess token can be spent to do 1 of the following:\nRe-roll a hit roll for this unit.\nRe-roll a wound roll for this unit.\nRe-roll a save roll for this unit.\n\nAt the start of the next turn, remove all this unit's martial prowess tokens.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "1986-1ea4-5c7b-44d2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "4cdc-1ab9-76e3-1fef",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "9811-de64-ea37-bae5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Knights of the Crimson Keep)",
+            "id": "5967-111f-0be3-a742",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SIPHON STRENGTH",
+                "id": "2d78-c262-bb1c-5bce",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CRIMSON KEEP WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Inflict D3 mortal damage on the target. For the rest of the turn, add 1 to hit rolls for attacks made by the caster.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "DEATHLY GALE",
+                "id": "532d-3108-b507-f894",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CRIMSON KEEP WIZARD to cast this spell, pick a visible friendly CRIMSON KEEP unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the target, to a maximum of 3.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "AWAKENED FURY",
+                "id": "5079-f854-4a36-0e9b",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CRIMSON KEEP WIZARD to cast this spell, pick a visible friendly CRIMSON KEEP unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to the Damage characteristic of the target's Companion melee weapons until the start of your next turn.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "4789-ce76-a7b6-74c9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "4e42-a5c6-bdf2-d522",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "94dd-add9-50ee-8489",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Knights of the Crimson Keep)",
+            "id": "d255-8161-534f-95e0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON UNHOLY RELIQUARY",
+                "id": "02c5-760d-30c1-bc12",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Unholy Reliquary on the battlefield, pick a friendly CRIMSON KEEP WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Set up an Unholy Reliquary wholly within 18\" of the caster.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

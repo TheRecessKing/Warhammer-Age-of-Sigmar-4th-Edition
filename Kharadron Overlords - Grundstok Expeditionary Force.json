@@ -3,102 +3,523 @@
     "name": "Kharadron Overlords - Grundstok Expeditionary Force",
     "id": "951f-3e55-eb45-1a31",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "f780-77c5-d1cf-8b3f", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "285c-57fe-a0ac-da31", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Kharadron Overlords - Library", "id": "9e11-2e47-114a-92dc", "importRootEntries": false, "targetId": "0782-ad46-8649-8ca7", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "f780-77c5-d1cf-8b3f",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Grundstok Expeditionary Force",
+        "id": "a920-5d23-760b-670d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba9e-4e46-e8e6-40fb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "9568-e1cd-8b9b-e6bb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "285c-57fe-a0ac-da31",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aether-Khemist",
+        "id": "2bc5-adab-822d-9c20",
+        "hidden": false,
+        "import": true,
+        "targetId": "a80f-d0d3-04d1-871a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "24b3-1245-e098-1090", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "bc33-f623-f633-30c0", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c7bc-6613-8b4f-e758", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
       },
       {
-        "id": "9e11-2e47-114a-92dc",
-        "name": "Kharadron Overlords - Library",
-        "targetId": "0782-ad46-8649-8ca7",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Aetheric Navigator",
+        "id": "57bb-73c8-8b5e-6999",
+        "hidden": false,
+        "import": true,
+        "targetId": "f34b-e677-8e8b-51fa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "05bb-45e1-bbfd-c1e6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7aea-7958-9fc4-5a7f", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "978c-d5fb-f291-4933", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Admiral",
+        "id": "543c-a71d-c16f-9838",
+        "hidden": false,
+        "import": true,
+        "targetId": "7848-e793-c5ce-7ff4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f861-7855-1e71-5ec5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e2bb-65ff-aa1a-f0ce", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "476a-c128-bd73-92b8", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Arkanaut Company",
+        "id": "b3bc-8a69-c835-b7f2",
+        "hidden": false,
+        "import": true,
+        "targetId": "2f62-e568-41b8-1bf5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "26d2-b3ce-94f7-21f3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Frigate",
+        "id": "7ffa-1bc3-bc91-9924",
+        "hidden": false,
+        "import": true,
+        "targetId": "0fba-388b-3129-12cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c856-d59a-7e1e-606d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Arkanaut Ironclad",
+        "id": "95aa-2a37-2936-0b77",
+        "hidden": false,
+        "import": true,
+        "targetId": "c14d-fdfa-5898-97da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c865-be4f-bebb-6e38", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Auto-Endrin",
+        "id": "4c14-9ab3-2c41-cf19",
+        "hidden": false,
+        "import": true,
+        "targetId": "45aa-50e9-b0f3-ac98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6ccd-1676-5262-5e33", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Brokk Grungsson, Lord-Magnate of Barak-Nar",
+        "id": "4884-0403-131a-a244",
+        "hidden": false,
+        "import": true,
+        "targetId": "c619-a53f-4cbc-355c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "eba8-e377-8337-a4c2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Codewright",
+        "id": "54b3-c38c-3327-810e",
+        "hidden": false,
+        "import": true,
+        "targetId": "55b9-a73b-81d4-e371",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0b98-f6f8-de6c-9911", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b5d0-ae08-8876-24d1", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "fe46-a10d-b973-a401", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Drekki Flynt",
+        "id": "96f5-3830-ab87-c996",
+        "hidden": false,
+        "import": true,
+        "targetId": "f62e-8a0b-7d33-9949",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7d33-6bc7-10d9-1c68", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Endrinmaster with Dirigible Suit",
+        "id": "3a28-48d8-2a1b-28d7",
+        "hidden": false,
+        "import": true,
+        "targetId": "1eb9-c612-b4fd-18da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "89c0-59f4-89be-c87f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "0ec2-d440-0eb0-d950", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "36ea-81ad-d974-2a27", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinmaster with Endrinharness",
+        "id": "740c-be20-d16f-1e60",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b53-cffb-fa24-3539",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7131-c95a-0e3e-11a7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "1066-6a9f-105f-7eec", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c339-35e4-aa50-433d", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Endrinriggers",
+        "id": "f73f-6eff-9eed-94e0",
+        "hidden": false,
+        "import": true,
+        "targetId": "54a6-b905-8cb1-be56",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "989e-c526-f6a4-f0cc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grombrindal, The White Dwarf",
+        "id": "5b4d-4b4e-454e-181c",
+        "hidden": false,
+        "import": true,
+        "targetId": "650d-ee88-bf24-b043",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fe25-14d7-d995-d7b7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Grundstok Gunhauler",
+        "id": "8353-b99c-d0ef-6dcf",
+        "hidden": false,
+        "import": true,
+        "targetId": "36cd-284c-0f00-422f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1b6e-7f8c-4e85-8eb7", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grundstok Thunderers",
+        "id": "53ae-9687-f4b7-6912",
+        "hidden": false,
+        "import": true,
+        "targetId": "c4d6-3da3-c195-45ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8aa5-3fe8-bf9b-1902", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Null-Khemist",
+        "id": "d10a-3203-e753-3b36",
+        "hidden": false,
+        "import": true,
+        "targetId": "2b3c-867b-2253-0874",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a61e-568a-2ce3-d4aa", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ed69-dda4-d47b-bfea", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "fd0c-3633-6c66-7128", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Endrinriggers",
+        "id": "4db2-7934-b80a-3544",
+        "hidden": false,
+        "import": true,
+        "targetId": "43fd-428d-ecf2-ad2e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c386-00b1-78e3-1f4a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Null-Khemist",
+        "id": "0592-f302-dc97-b84c",
+        "hidden": false,
+        "import": true,
+        "targetId": "ede2-d5f6-c477-2047",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fdfb-f507-4e59-96a5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6fb2-0dd0-b9c8-dc4f", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "795f-bbe4-f3d7-eaa4", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Codewright",
+        "id": "f9d2-c023-c5a4-935f",
+        "hidden": false,
+        "import": true,
+        "targetId": "fb1e-0cc4-6834-3d6a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f6bc-f94a-34ba-664b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b6a9-fae7-c998-18f0", "hidden": false, "import": true, "targetId": "d4f5-1a5d-b128-1e2a", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7e20-467a-c883-b890", "hidden": false, "import": true, "targetId": "7306-faa6-03cd-8f86", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Grundstok Gunhauler",
+        "id": "b79a-59be-07ab-ff61",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed3f-084f-c2c1-a570",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "4633-954b-b36e-1535", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Skywardens",
+        "id": "d009-145e-7615-7825",
+        "hidden": false,
+        "import": true,
+        "targetId": "1064-b8d6-9414-0496",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "da7b-c4f3-646a-efe9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thundrik's Profiteers",
+        "id": "8f60-3241-7d98-cec5",
+        "hidden": false,
+        "import": true,
+        "targetId": "5900-0ba8-c404-c2fb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7496-6261-f602-c1b3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Harpoon Crew",
+        "id": "8e79-300e-15ed-7e79",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d82-7261-2c8e-6f7e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b2b2-e8ad-0256-a867", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Vongrim Salvagers",
+        "id": "da5c-f330-3fa8-a7d1",
+        "hidden": false,
+        "import": true,
+        "targetId": "138d-b990-e028-21ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d59f-97aa-3249-1559", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Zontari Endrin Dock",
+        "id": "ab1a-1e2f-f906-60b2",
+        "hidden": false,
+        "import": true,
+        "targetId": "8658-65e4-7aa2-6e52",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "535e-1496-a9c8-fd69", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "9cd9-1585-1fd3-40a5",
-        "name": "Battle Traits: Kharadron Overlords - Grundstok Expeditionary Force",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Grundstok Expeditionary Force",
+        "id": "ba9e-4e46-e8e6-40fb",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "e65f-cb44-58c4-1ad5",
-            "type": "min",
-            "value": 1,
+            "id": "86c3-9524-5767-0111",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "fbe9-d337-6e37-bba0",
-            "type": "max",
-            "value": 1,
+            "id": "1dd6-ace7-fa2d-a594",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "d98c-1934-5822-3d6e",
-            "name": "Kharadron Overlords - Grundstok Expeditionary Force Battle Traits",
+            "name": "TRANSPORT SKYFARERS",
+            "id": "f02d-ab3c-cba8-b5bb",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Timing",
+                "$text": "Reaction - Reaction: You declared a non-CHARGE MOVE ability for a friendly %000002931SKYVESSEL% - Movement Phase",
+                "typeId": "301d-8711-7d64-a555"
               },
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Kharadron Overlords - Grundstok Expeditionary Force."
-              }
+                "$text": "Pick a number of units up to that SKYVESSEL's Transport Capacity (see its warscroll) that are wholly within 6\" of it to be the targets. Units that have been transported this turn cannot be targets.\n\nRemove the targets from the battlefield. After the SKYVESSEL ends its move, you must set up each target unit on the battlefield, wholly within 6\" of that SKYVESSEL and not in combat. Those units have been transported. A unit cannot use CHARGE abilities if it was transported in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GUN BUTT LOW BLOW",
+            "id": "a1db-858e-0708-a325",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While a friendly EXPEDITIONARY FORCE INFANTRY unit is contesting an objective that you control, its melee weapons have Crit (Mortal).",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "NO SAFE HAVEN",
+            "id": "4738-1220-fcb2-f103",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from the control score of that unit for each damage point allocated to it this turn by a shooting attack made by a friendly EXPEDITIONARY FORCE unit, to a maximum of 10 damage points.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GRUDGEFIRE ROUNDS",
+            "id": "e8da-1dee-dae1-c8a1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly EXPEDITIONARY FORCE INFANTRY unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, pick 1 of the target's ranged weapons. Add 1 to the Attacks characteristic of that weapon for the rest of the phase.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "b954-980d-404d-b4d4",
-        "name": "Battle Traits: Kharadron Overlords - Grundstok Expeditionary Force",
+        "name": "Heroic Traits",
+        "id": "d4f5-1a5d-b128-1e2a",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "9cd9-1585-1fd3-40a5",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "6280-f31f-5161-ca5d",
-            "name": "Configuration",
+            "id": "1bc7-8792-1dc3-aabe",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "59de-0af5-8e8a-58a2",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "ENTRENCHMENT EXPERT",
+            "id": "2c70-81f9-caea-2326",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ENTRENCHMENT EXPERT",
+                "id": "56ef-e914-1649-fc9b",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Reaction: You declared the '%000009662All-out Defence%' command for a friendly unit wholly within 12\" of this HERO - Defensive reaction",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "That friendly unit has WARD (5+) for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "7306-faa6-03cd-8f86",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d2c4-a380-c913-3e01",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "48df-790f-784d-3dac",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "AETHERIC NULLIFIER",
+            "id": "a4ee-132a-5fb5-143a",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "AETHERIC NULLIFIER",
+                "id": "2e54-9d22-e7d7-53af",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "$text": "Reaction - Reaction: Opponent declared a SHOOT or %000010870FIGHT ability% for a %000009952MANIFESTATION% within 9\" of the bearer - Start of Turn",
+                    "typeId": "301d-8711-7d64-a555"
+                  },
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll 2D6. If the roll equals or exceeds the banishment value listed on the MANIFESTATION's warscroll, it is banished and removed from play. You cannot pick the same MANIFESTATION to be the target of this ability more than once per phase.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
           }
         ]
       }

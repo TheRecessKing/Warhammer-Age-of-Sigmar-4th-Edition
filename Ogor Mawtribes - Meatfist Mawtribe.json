@@ -3,102 +3,822 @@
     "name": "Ogor Mawtribes - Meatfist Mawtribe",
     "id": "5bee-6dcd-e6fe-6139",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "ccea-8abd-2920-4a4c", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "e477-2472-b8a6-5712", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Ogor Mawtribes - Library", "id": "97ea-1441-64a2-01a4", "importRootEntries": false, "targetId": "a20f-1950-a595-9bd5", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "ccea-8abd-2920-4a4c",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Meatfist Mawtribe",
+        "id": "f4c8-98a3-f991-8ef7",
+        "hidden": false,
+        "import": true,
+        "targetId": "eab2-2d74-2967-91f3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "aa46-678a-91d6-1b49", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "e477-2472-b8a6-5712",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Bloodpelt Hunter",
+        "id": "9540-6cb6-660c-846e",
+        "hidden": false,
+        "import": true,
+        "targetId": "d852-f7e4-133f-1219",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3067-46e2-623a-b0bf", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "50f3-5506-2984-fc95", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1080-024c-b27c-7a21", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
       },
       {
-        "id": "97ea-1441-64a2-01a4",
-        "name": "Ogor Mawtribes - Library",
-        "targetId": "a20f-1950-a595-9bd5",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Butcher",
+        "id": "db23-c293-5ac6-c8df",
+        "hidden": false,
+        "import": true,
+        "targetId": "1c15-b30c-508b-0461",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9983-efc6-f4fb-3ec4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "a02d-06c4-d015-7697", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b9f5-a70a-b422-f44b", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Cleavers",
+        "id": "85a1-094b-35bf-4912",
+        "hidden": false,
+        "import": true,
+        "targetId": "09e9-089a-2a78-a2a8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1e3a-3fc3-dd24-bb6a", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Firebelly",
+        "id": "85da-9a81-0658-cdcb",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ad8-15d3-b03b-6ade",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e84f-6754-7576-f3eb", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "1991-c492-fec7-3232", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bc15-fa49-e609-1a01", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Frost Sabres",
+        "id": "a69e-06ca-8dc2-1929",
+        "hidden": false,
+        "import": true,
+        "targetId": "98b6-e56e-70a6-5cd0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c6a1-8991-bbc0-2e9c", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Frostlord on Stonehorn",
+        "id": "faca-7205-504f-8779",
+        "hidden": false,
+        "import": true,
+        "targetId": "bac9-ec6c-9644-d2a0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b821-7440-e63d-eb83", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c52c-2bfd-a6c4-4d04", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3af5-22e0-2ad2-2183", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Frostlord on Thundertusk",
+        "id": "1385-a3aa-0d0b-ce6f",
+        "hidden": false,
+        "import": true,
+        "targetId": "d995-e619-d7ac-2de5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "af60-8bca-9ebe-68db", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "eaf7-4882-5290-0084", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4d58-997e-fc37-fbe2", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Gluttons",
+        "id": "5483-88cd-730a-72d9",
+        "hidden": false,
+        "import": true,
+        "targetId": "8fd4-854d-307d-e348",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5e88-e31e-7b6e-f78d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gnoblar Scraplauncher",
+        "id": "d72a-75e2-2587-cca2",
+        "hidden": false,
+        "import": true,
+        "targetId": "9696-7cb5-db16-c18b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9abd-b7f9-3587-b29e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gnoblars",
+        "id": "dc34-795e-4919-0985",
+        "hidden": false,
+        "import": true,
+        "targetId": "4af6-9e47-2432-8a8d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b721-1076-d72a-d822", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gorger Mawpack",
+        "id": "1bbc-a52a-4d9c-60f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "849c-bea4-1372-4c7a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a05c-fff5-00cc-387b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gorlok Blackpowder",
+        "id": "1eca-affd-f975-703f",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a2a-9474-f2cf-9e26",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6b83-e58d-5730-7aaa", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Great Mawpot",
+        "id": "6084-9884-b7a1-e5fb",
+        "hidden": false,
+        "import": true,
+        "targetId": "ad84-3f65-adfb-edf3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "de41-1adc-363f-6d69", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Grell Firefist",
+        "id": "0a56-2cd9-8f4b-2c0f",
+        "hidden": false,
+        "import": true,
+        "targetId": "2942-7a01-4eaa-9347",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c2ea-7615-b041-7dc6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gutseers",
+        "id": "365a-e084-3490-82d5",
+        "hidden": false,
+        "import": true,
+        "targetId": "59d9-5cd5-5614-b122",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "5049-957b-22f8-5cdf", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hrothgorn Mantrapper",
+        "id": "eaf4-669d-6eca-1e4f",
+        "hidden": false,
+        "import": true,
+        "targetId": "6768-4807-5a44-6556",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "22ef-1f1f-66d2-9836", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Hunters with Sabrefangs",
+        "id": "880e-faa7-6c2c-00d9",
+        "hidden": false,
+        "import": true,
+        "targetId": "42b7-1d2d-d0a6-0e4f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e2ec-8bdc-7fc1-7ca7", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Huskard on Stonehorn",
+        "id": "dd6c-2bc3-42ba-db15",
+        "hidden": false,
+        "import": true,
+        "targetId": "5c78-147a-1863-d81e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5dad-a91e-9db7-79bf", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5353-f768-8197-95fd", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bd09-bbed-8c28-a4a9", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Huskard on Thundertusk",
+        "id": "56a0-cc26-d08d-e0a4",
+        "hidden": false,
+        "import": true,
+        "targetId": "b951-0cd4-49c5-0ce0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7184-74fe-bdb9-113d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5849-3774-2e2e-d1a1", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "50f6-23a0-e2ae-33e5", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Icebrow Hunter",
+        "id": "daa3-83c3-8991-4b03",
+        "hidden": false,
+        "import": true,
+        "targetId": "6359-1d32-4d9b-995f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8f79-bf7d-e7f9-b0be", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7c0e-f36d-c340-4126", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "02c8-5902-6d40-e99b", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Icefall Yhetees",
+        "id": "b302-1d6c-fb7c-c8ec",
+        "hidden": false,
+        "import": true,
+        "targetId": "be93-1e2c-d8ba-0460",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1372-8768-b879-a3d0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ironblaster",
+        "id": "a17e-2bcb-e3f3-57f2",
+        "hidden": false,
+        "import": true,
+        "targetId": "968f-fc03-3280-df36",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "093b-6212-4670-33b4", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ironguts",
+        "id": "6fcb-4b1b-7c09-a182",
+        "hidden": false,
+        "import": true,
+        "targetId": "5b94-981e-6feb-7c3f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fcfd-ec6f-13a4-99c0", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "7134-8197-dda8-6e3d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ef0d-e6f2-1161-b325",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "96fc-9542-2b4f-bd5c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Leadbelchers",
+        "id": "04ad-249b-a4fb-eb18",
+        "hidden": false,
+        "import": true,
+        "targetId": "65c9-0747-49ad-b6ba",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "523d-6835-afb9-dfe5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Maneaters",
+        "id": "02be-9cc5-2041-511f",
+        "hidden": false,
+        "import": true,
+        "targetId": "f4ee-5746-793e-1bcc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9770-ceed-af89-e141", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Mantrapper",
+        "id": "6da9-a058-a5a9-5ea6",
+        "hidden": false,
+        "import": true,
+        "targetId": "300a-7063-27b7-6e38",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9f62-d02e-f516-d5c3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "fe3f-fbe5-20a1-654f", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c07b-e7b5-5fc4-1c73", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Maulbeast Cavalry",
+        "id": "7e61-323a-d43c-41fb",
+        "hidden": false,
+        "import": true,
+        "targetId": "18d3-f10f-b293-33a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ac0b-f123-ff9e-e2ef", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Maulbeast Raiders",
+        "id": "f47f-2fe9-b65b-b4da",
+        "hidden": false,
+        "import": true,
+        "targetId": "61f2-cad1-73bc-582e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6889-aed5-9ca3-8a25", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Mawpit",
+        "id": "f7d1-e777-f6f2-406b",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ba0-123c-4fde-3586",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "cd69-a9b5-cb65-6042", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Morga The Mighty, Overtyrant",
+        "id": "79ab-f4b3-9ab1-eb06",
+        "hidden": false,
+        "import": true,
+        "targetId": "8f6c-e715-f321-9d46",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8bec-b16b-727e-62af", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Mournfang Pack",
+        "id": "373d-259e-51bc-9026",
+        "hidden": false,
+        "import": true,
+        "targetId": "05ac-71be-e651-ab3b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "a61a-d4e6-efac-f6ce", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Redd the Maw, High Slaughtermaster",
+        "id": "e5a2-64a5-96bf-5f97",
+        "hidden": false,
+        "import": true,
+        "targetId": "5097-7741-51e6-8a27",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0811-876b-8a13-f991", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Frostlord on Thundertusk",
+        "id": "2796-b256-2f8f-aaba",
+        "hidden": false,
+        "import": true,
+        "targetId": "830f-a3e8-f69d-996a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2bde-4d00-21ce-a965", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "20d1-b530-60fd-113b", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "be69-1034-85ab-440a", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Huskard on Thundertusk",
+        "id": "420e-1a21-b5f6-a110",
+        "hidden": false,
+        "import": true,
+        "targetId": "b0c9-06ed-bca3-0331",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "00ac-f543-d93b-dabd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c3f9-4910-b778-3dd7", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "adbd-0bad-aa39-613e", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Gnoblar Scraplauncher",
+        "id": "fca0-c605-f1a4-cf89",
+        "hidden": false,
+        "import": true,
+        "targetId": "d448-616b-fa73-0fdd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dd89-bfa8-b2aa-b8be", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Ironblaster",
+        "id": "6d84-179d-e839-870d",
+        "hidden": false,
+        "import": true,
+        "targetId": "e405-11e8-aea6-c4ca",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3cf1-400f-9499-446d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Slaughtermaster",
+        "id": "1afc-45f7-c435-0b9a",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d44-8747-b466-7227",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a7a2-3de9-1de7-6056", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "466d-3202-95a2-7f2d", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "1bb0-ebb3-fedb-7bc8", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Stonehorn Beastriders",
+        "id": "3b8b-3dfe-2f9d-7025",
+        "hidden": false,
+        "import": true,
+        "targetId": "1c7b-9dd9-6731-37fd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "728b-6715-efbf-bb70", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Thundertusk Beastriders",
+        "id": "a189-3d28-702f-f57d",
+        "hidden": false,
+        "import": true,
+        "targetId": "6441-784a-f731-eb33",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b96b-b514-9635-6b9f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tyrant",
+        "id": "8504-53de-a369-a3b8",
+        "hidden": false,
+        "import": true,
+        "targetId": "1587-f62d-fc07-33d7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d40e-c781-2e06-a76e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "104f-a008-7351-39f9", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3fb5-5130-d2c6-7569", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Tyrant on Glutthorn",
+        "id": "0c72-789e-f72e-bc18",
+        "hidden": false,
+        "import": true,
+        "targetId": "3f8f-2dbe-5b2a-fe95",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7379-6d6b-a32b-9a1d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "47dd-5b3e-56ff-855f", "hidden": false, "import": true, "targetId": "9e0c-3f6d-1851-f1e4", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "2d22-17ce-ce29-19bd", "hidden": false, "import": true, "targetId": "c5a1-fc15-646c-bebf", "type": "selectionEntryGroup"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "7d99-220f-a750-ac61",
-        "name": "Battle Traits: Ogor Mawtribes - Meatfist Mawtribe",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Meatfist Mawtribe",
+        "id": "eab2-2d74-2967-91f3",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "89fc-e560-7f0a-dc9b",
-            "type": "min",
-            "value": 1,
+            "id": "9c45-2359-df59-1a21",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "d4da-3566-49f6-a9a3",
-            "type": "max",
-            "value": 1,
+            "id": "059a-15f3-f047-9092",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "e602-fb19-0858-c9af",
-            "name": "Ogor Mawtribes - Meatfist Mawtribe Battle Traits",
+            "name": "BLOODTHIRSTY ARROGANCE",
+            "id": "589c-5cc7-2bd4-63cc",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "Each time you make an unmodified save roll of 1 for a combat attack that targets a friendly MEATFIST INFANTRY unit that did not charge in the same turn, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "FLESHY STAMPEDE",
+            "id": "03c8-2c19-1863-13fe",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 2 to run rolls for friendly MEATFIST units.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "MEATY CHARGE",
+            "id": "501d-e577-f749-99b6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly MEATFIST unit that charged this turn to use this ability, then pick a visible enemy unit within 1\" of it and that has not been picked to be the target of this ability this phase to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Ogor Mawtribes - Meatfist Mawtribe."
-              }
+                "$text": "Make a meaty charge roll by rolling a number of dice equal to the unmodified charge roll made this turn for the unit using this ability. Add 1 to the roll if the unit using this ability has more models than the target unit. For each 5+, inflict 1 mortal damage on the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE UNSTOPPABLE FEAST",
+            "id": "403c-778c-972b-b6e0",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly MEATFIST unit that has not used a FIGHT ability this battle to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, the target can use CHARGE abilities even if it used a RUN or RETREAT ability earlier in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GLUTTONOUS CONQUERORS",
+            "id": "cd59-c304-c388-55d5",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to the Control characteristic of friendly MEATFIST units while they are in combat.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GREEDY CHOMPERS",
+            "id": "c5e8-3af5-8f99-f771",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick up to 3 friendly MEATFIST units that are in combat to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Roll a D3 for each target. On a 2+, Heal (X) the target where X is equal to the roll.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "GRUESOME DEVOURERS",
+            "id": "df7c-3c3c-8bfc-494f",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick an enemy unit that had any damage points allocated to it this turn by a friendly MEATFIST unit's combat attacks to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, until the start of your next turn, the target cannot use RETREAT abilities.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "96cd-4179-1229-d095",
-        "name": "Battle Traits: Ogor Mawtribes - Meatfist Mawtribe",
+        "name": "Heroic Traits",
+        "id": "9e0c-3f6d-1851-f1e4",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "7d99-220f-a750-ac61",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "9cf5-5b6c-54a4-f5e3",
-            "name": "Configuration",
+            "id": "6b18-021d-e996-c7c0",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "228d-42a6-5337-6e03",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "THICK BLUBBER",
+            "id": "9954-3d66-6b25-4f7a",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "THICK BLUBBER",
+                "id": "3b47-3d33-f6f2-1dce",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Subtract 1 from wound rolls for shooting attacks that target this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "OVERPOWERING MASS",
+            "id": "70d7-608d-1420-1f58",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "OVERPOWERING MASS",
+                "id": "e07c-c327-5086-f787",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "When making meaty charge rolls for this unit, you can re-roll unmodified rolls of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "FORCE OF SAVAGE PERSONALITY",
+            "id": "e7b2-009e-5711-bc23",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "FORCE OF SAVAGE PERSONALITY",
+                "id": "5561-f42b-7827-07b7",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Enemy units and enemy MANIFESTATIONS cannot be set up within 12\" of this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "c5a1-fc15-646c-bebf",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "953c-d175-96e0-a117",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "390a-8796-a210-d52d",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "SNOTT, GNOBLAR THIEF",
+            "id": "1c57-0c07-21c7-a0df",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SNOTT, GNOBLAR THIEF",
+                "id": "b522-5725-4abe-6808",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Start of Any Turn - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a visible enemy HERO that has any artefacts of power to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a dice. If the roll is equal to or lower than the current battle round number, the target no longer has any artefacts of power.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "TRAPPER'S ARSENAL",
+            "id": "4052-d7df-1a6c-839e",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TRAPPER'S ARSENAL",
+                "id": "ba02-d997-a640-46b4",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick an enemy unit in combat with this unit and that charged this turn to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Roll a dice. On a 4+, the target has STRIKE-LAST for the rest of the turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "RUSTY LEADBELCHER GUN",
+            "id": "1c8b-210b-2ead-e695",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "RUSTY LEADBELCHER GUN",
+                "id": "f69b-c6e1-d132-d0db",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "Pick a visible enemy unit within 12\" of this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Pick to load the gun with Jagged Shrapnel or Lumpen Metal Scrap, then apply the corresponding effect below:\n\nJagged Shrapnel: Inflict D3 mortal damage on the target. If any models were slain by that mortal damage, halve the target's Move characteristic until the start of your next turn.\n\nLumpen Metal Scrap: Inflict D6 mortal damage on the target.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
           }
         ]
       }

@@ -3,102 +3,781 @@
     "name": "Daughters of Khaine - Champions of the Arena",
     "id": "d75d-1752-8870-6fcd",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "c0cc-3c3c-8718-c8c5", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "5a37-90dc-d58c-fac9", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Daughters of Khaine - Library", "id": "2e8d-8ef8-14fd-b3d7", "importRootEntries": false, "targetId": "be6b-2f7a-50be-862c", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "c0cc-3c3c-8718-c8c5",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Champions of the Arena",
+        "id": "e4e4-7051-da35-7d1a",
+        "hidden": false,
+        "import": true,
+        "targetId": "1db4-7dd4-af54-d468",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "5fd4-40c2-7e7b-b279", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "5a37-90dc-d58c-fac9",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "358e-19c1-69c7-1a09",
+        "hidden": false,
+        "import": true,
+        "targetId": "4f47-3953-5e67-b488",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "8e78-ab4e-64b5-5012", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "2e8d-8ef8-14fd-b3d7",
-        "name": "Daughters of Khaine - Library",
-        "targetId": "be6b-2f7a-50be-862c",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Prayer Lore",
+        "id": "24d8-4997-398a-2ae7",
+        "hidden": false,
+        "import": true,
+        "targetId": "71dd-06cf-f1b6-ca35",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "b76f-2f21-c868-cfe0", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Avatar of Khaine",
+        "id": "2dd8-5dcb-131b-b610",
+        "hidden": false,
+        "import": true,
+        "targetId": "39ac-846a-c487-2136",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "ebc4-6e5b-8fa4-f263", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Bladewind",
+        "id": "67c9-dc89-3805-a9a0",
+        "hidden": false,
+        "import": true,
+        "targetId": "3615-c991-ac26-b6f5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "ace2-bdd9-a6b1-0be0", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Blood Hags",
+        "id": "1415-bcbd-acc5-b542",
+        "hidden": false,
+        "import": true,
+        "targetId": "4ddb-b8e1-bad1-449c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "206b-ad2f-8143-24d3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Blood Sisters",
+        "id": "b11f-9a2b-a75b-59cb",
+        "hidden": false,
+        "import": true,
+        "targetId": "9da5-a9ec-f929-8831",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "43e6-8b6d-d288-3c36", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Blood Stalkers",
+        "id": "15af-3b08-9fa0-810a",
+        "hidden": false,
+        "import": true,
+        "targetId": "6d81-35e4-a459-024c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e176-d5af-1224-ae8f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bloodwrack Medusa",
+        "id": "2668-e603-0366-6bb4",
+        "hidden": false,
+        "import": true,
+        "targetId": "8698-8238-9340-b401",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ba45-0a39-d55e-72a6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "41c9-5307-0bd1-910f", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7b78-1ea3-328b-1180", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Shrine",
+        "id": "a2ea-8e91-f59a-f9e5",
+        "hidden": false,
+        "import": true,
+        "targetId": "9218-75d8-f6f9-eafa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4037-0118-7df3-2fd3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "8c89-23f7-5399-b448", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "de62-e1d7-bcb1-837b", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Viper",
+        "id": "e725-8ba3-5d78-1358",
+        "hidden": false,
+        "import": true,
+        "targetId": "e694-5e06-1011-0569",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "55dc-2315-83f3-7b08", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Doomfire Warlocks",
+        "id": "3c99-b1fd-2a0f-adb2",
+        "hidden": false,
+        "import": true,
+        "targetId": "30e9-768f-763f-c79b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cf27-aef3-9786-52f8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gryselle's Arenai",
+        "id": "dc16-a89b-930b-8617",
+        "hidden": false,
+        "import": true,
+        "targetId": "46cf-448b-8c58-e3b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "49af-e424-14bb-59d1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hag Queen",
+        "id": "0de9-8feb-d345-641e",
+        "hidden": false,
+        "import": true,
+        "targetId": "0187-97fb-49c9-7508",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "01a9-a525-78df-2027", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "87b4-9c79-6cc9-8a2f", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b9ae-e1b4-c1ae-97e3", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hag Queen on Cauldron of Blood",
+        "id": "8351-fa8f-2f2c-5e8f",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a74-848e-c9dd-17da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "063a-3213-86ce-d4b5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ace0-deb2-0981-6592", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "887e-c2ea-1ebb-a42f", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Heart of Fury",
+        "id": "817c-2724-ae32-a51e",
+        "hidden": false,
+        "import": true,
+        "targetId": "8e16-639b-ed4d-a9b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "107e-cc8b-2aef-27c8", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "High Gladiatrix",
+        "id": "0044-058d-58a7-dc55",
+        "hidden": false,
+        "import": true,
+        "targetId": "80c4-59eb-24a1-2074",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "7755-9af9-99be-10a1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "46c2-a6e4-c720-ab85", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "80d5-d575-5a68-8b15", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Khainite Shadowstalkers",
+        "id": "888b-451c-c5b2-c25b",
+        "hidden": false,
+        "import": true,
+        "targetId": "083d-7b10-9e58-3da7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6958-67f8-0aae-2882", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Khinerai Heartrenders",
+        "id": "315d-e1f0-8263-2379",
+        "hidden": false,
+        "import": true,
+        "targetId": "ddcb-ecf4-0c6d-21a5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c59f-a393-afc0-5b4b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Khinerai Lifetakers",
+        "id": "795a-911b-1494-3321",
+        "hidden": false,
+        "import": true,
+        "targetId": "a7f7-9d1b-0ece-667a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1d67-adaf-aed6-e777", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Knives of the Crone",
+        "id": "30cc-c1ec-8deb-761d",
+        "hidden": false,
+        "import": true,
+        "targetId": "479d-5146-4149-faf0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "95bc-bc39-daf5-c1a5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Krethusa the Croneseer",
+        "id": "210a-96bb-1d88-4c6f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ebc6-9091-fbd5-620f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "79d1-6437-e6ea-57fd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Maleneth Witchblade",
+        "id": "068a-90fb-2de3-e135",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b77-2f0d-1944-57d4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "bd62-b739-bc31-b56d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Melusai Ironscale",
+        "id": "db7e-b471-6925-89e8",
+        "hidden": false,
+        "import": true,
+        "targetId": "8845-c65a-e355-f07a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "6cc6-f0d0-e10b-3173", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "ad13-1f03-c779-e6a7", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "33db-38b6-8633-b46d", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Morathi-Khaine",
+        "id": "096d-d190-e22a-ef00",
+        "hidden": false,
+        "import": true,
+        "targetId": "33c3-1d31-e6f8-6bc6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "07ec-c619-0f75-cdc5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Morgwaeth's Blade-coven",
+        "id": "61d6-9461-787a-4f03",
+        "hidden": false,
+        "import": true,
+        "targetId": "a22c-46ac-59d4-0939",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c30d-6481-1f78-cea2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Khainite Shadowstalkers",
+        "id": "8d60-c897-5700-8103",
+        "hidden": false,
+        "import": true,
+        "targetId": "24ff-054a-de4a-3a64",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3419-5d1f-01e7-3be5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Melusai Ironscale",
+        "id": "2f9b-f83c-3189-4615",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e82-0958-5e17-126d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "53ca-0933-31f8-41a6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "bb24-04eb-8fe2-4988", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "fc94-d3a7-3abc-edaa", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Bloodwrack Shrine",
+        "id": "8349-bf2b-6c16-32d7",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e85-5486-e1d1-93da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "5bdc-4037-cafd-af0c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "45a6-58c5-3d1c-0ef5", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "e61b-d07f-7fd6-16ab", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Krethusa the Croneseer",
+        "id": "804a-601b-fa54-ac58",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a01-1877-0ece-1d9f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "3f9d-60cf-d6bd-f4f7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Shrine of Dark Tribute",
+        "id": "4faa-00a1-cfce-1064",
+        "hidden": false,
+        "import": true,
+        "targetId": "9fdb-c234-2550-e6c4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "c824-7e44-5eeb-9d2a", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Sisters of Slaughter",
+        "id": "2f38-238c-869a-4b56",
+        "hidden": false,
+        "import": true,
+        "targetId": "b834-cb65-237c-d3c8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c95f-7134-7a98-dcc6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Slaughter Queen",
+        "id": "f56f-bb72-ba9b-e3e9",
+        "hidden": false,
+        "import": true,
+        "targetId": "17c8-ff80-8dcb-b2a4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "891a-12d5-cde9-8b8e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7539-edd8-dbb7-8efd", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0ffa-1cbb-74de-b6ce", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Slaughter Queen on Cauldron of Blood",
+        "id": "fb37-9f15-bdaa-e9f6",
+        "hidden": false,
+        "import": true,
+        "targetId": "68a0-087b-efdb-29c1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "297b-8d61-0288-bde4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b5c0-fff0-0c16-27ac", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "c492-5714-479d-c4df", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Shadeborn",
+        "id": "1d32-ae90-cc11-30b9",
+        "hidden": false,
+        "import": true,
+        "targetId": "2e70-d141-89a1-abae",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d588-734d-fdff-3be2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "The Shadow Queen",
+        "id": "9987-4c31-5d7c-dc40",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d52-de1f-b2be-a956",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "acb5-1919-6b75-f59a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Witch Aelves",
+        "id": "5f91-02a5-3049-a6e2",
+        "hidden": false,
+        "import": true,
+        "targetId": "178e-2dea-0c30-053a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c9e5-a0e9-83d2-7499", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "25b6-1237-49a4-2cc3",
-        "name": "Battle Traits: Daughters of Khaine - Champions of the Arena",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Champions of the Arena",
+        "id": "1db4-7dd4-af54-d468",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "36c1-7b26-45ac-5748",
-            "type": "min",
-            "value": 1,
+            "id": "bb87-ce68-5ca4-e302",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "9b99-13a5-84a2-6e97",
-            "type": "max",
-            "value": 1,
+            "id": "f7c2-b066-3120-5e2b",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "7ee7-0728-4b91-ce3d",
-            "name": "Daughters of Khaine - Champions of the Arena Battle Traits",
+            "name": "ARENA OF SLAUGHTER",
+            "id": "9a0d-98b7-f8c1-0ea0",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Effect",
+                "$text": "If the number of units (friendly or enemy) that have been destroyed this battle equals or exceeds any of the numbers below, the corresponding effect applies to friendly CHAMPIONS OF THE ARENA units for the rest of the battle. More than 1 effect can apply to a unit at the same time.\n\n$000002682",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "LET THE BLOOD FLOW",
+            "id": "d97f-0d90-8882-a6f9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "All effects of the 'Arena of Slaughter' ability apply to friendly CHAMPIONS OF THE ARENA units while they are wholly within X\" of a friendly Shrine of Dark Tribute, where X is determined by the current battle round, as follows:\n\n$000002681",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "FRENZIED RESTORATION",
+            "id": "038c-a9e6-7677-eab2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly CHAMPIONS OF THE ARENA HERO that has been destroyed to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit identical to the target wholly within 12\" of a friendly Shrine of Dark Tribute and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "EXPLOSIVE FURY",
+            "id": "477a-08b0-9a9b-acce",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly Slaughter Queen to use this ability, then pick each friendly Blood Hags unit on the battlefield and each visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of that Slaughter Queen to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Daughters of Khaine - Champions of the Arena."
-              }
+                "$text": "For the rest of the turn, each time a target makes a pile-in move, add 3\" to the distance it can move.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "9c6c-5a2c-4183-c8ff",
-        "name": "Battle Traits: Daughters of Khaine - Champions of the Arena",
+        "name": "Heroic Traits",
+        "id": "7ee3-35a2-2063-f8c0",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "25b6-1237-49a4-2cc3",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "341d-4761-133c-c59c",
-            "name": "Configuration",
+            "id": "966b-3db4-722f-baa5",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "4c98-8411-a60a-afd7",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "HERO OF THE KILLING GAMES",
+            "id": "9272-b6d1-fc13-1864",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "HERO OF THE KILLING GAMES",
+                "id": "787a-5799-c9bd-9aed",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, while this unit is in combat with any enemy HEROES:\nAdd 1 to the Attacks, Rend and Damage characteristics of this unit's melee weapons.\nAll of its combat attacks must target the same enemy HERO.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "3df4-4452-a35b-d3a2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1e9e-8bec-b322-dbbc",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "9e53-cabc-556b-3a41",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "DEATH RAZOR",
+            "id": "4c35-5fc5-1a56-82a0",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DEATH RAZOR",
+                "id": "6a6e-3b75-72ba-d799",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Reaction - Reaction: You declared a %000010870FIGHT ability% for this unit - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "After that FIGHT ability has been resolved, if any enemy models were slain by this unit's attacks made as part of that FIGHT ability, you can pick a friendly CHAMPIONS OF THE ARENA PRIEST wholly within 12\" of this unit to be the target. Instead of making a chanting roll for the next PRAYER ability used by the target, you can use a value of 10 for the roll that cannot be modified, even if this unit has been destroyed.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "4f47-3953-5e67-b488",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "f56b-55d7-7bfc-d2b8",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "f228-213f-3f3d-850a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Champions of the Arena)",
+            "id": "8e36-c1bb-e5c4-4ae1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VIOLENT CONSECRATION",
+                "id": "4b75-22fb-3206-0c7c",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a chanting roll of D6.\nBloodwrack Viper\nBladewind\nHeart of Fury",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {"name": "Effect", "$text": "If you picked a Bloodwrack Viper or Bladewind, set it up</", "typeId": "ff66-127a-d002-21e4"},
+                  {"name": "Keywords", "$text": "Prayer, Summon", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "71dd-06cf-f1b6-ca35",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "471d-1462-20f7-90d0",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "5e73-0748-2db2-ec53",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Prayer Lore (Champions of the Arena)",
+            "id": "7826-b418-59ad-4eab",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DIVINE RUSH",
+                "id": "49dd-d6b5-9510-a5ce",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. For each target:\nIf the target is not in combat, it can move D6\". It cannot end that move in combat.\nIf the target is in combat, it can make a <a href=\"/aos4/the",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              },
+              {
+                "name": "CALL OF THE ARENA",
+                "id": "4cc6-f043-788d-ce03",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, add 1 to run rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of the chanter. In addition, if the chanting roll was 6+, for the rest of the turn, add 1 to charge rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              },
+              {
+                "name": "SHIELD OF BLOOD",
+                "id": "6316-dc53-a421-cf98",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If the chanting roll was 10+, you can pick up to 2 other eligible units to be additional targets. Each target has WARD (5+) until the start of your next tu",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
           }
         ]
       }

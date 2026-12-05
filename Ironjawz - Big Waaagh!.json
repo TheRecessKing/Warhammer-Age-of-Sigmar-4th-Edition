@@ -3,48 +3,844 @@
     "name": "Ironjawz - Big Waaagh!",
     "id": "bf92-766d-9c37-3049",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "5ae7-1315-60ab-494e", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "caca-319b-1c00-991d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Ironjawz - Library", "id": "afa0-deb5-9650-0508", "importRootEntries": false, "targetId": "7a76-10ff-b3b2-1dfb", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "44a8-6b72-5203-df74", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"},
+      {"name": "þ Big Waaagh!", "id": "a517-f6e3-63d2-02f2", "importRootEntries": true, "targetId": "cab1-c7e0-902c-35ac", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "5ae7-1315-60ab-494e",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Big Waaagh!",
+        "id": "27c2-46cd-ccd4-23ac",
+        "hidden": false,
+        "import": true,
+        "targetId": "a626-9c4a-2330-f113",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "eeb8-475a-21ba-8d3c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "caca-319b-1c00-991d",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Manifestation Lore",
+        "id": "c84e-ad74-5c03-18d3",
+        "hidden": false,
+        "import": true,
+        "targetId": "b6eb-3334-e5ba-8c3c",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "38a7-2f42-efa0-a7c1", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "afa0-deb5-9650-0508",
-        "name": "Ironjawz - Library",
-        "targetId": "7a76-10ff-b3b2-1dfb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Prayer Lore",
+        "id": "8152-e029-b94e-bf2a",
+        "hidden": false,
+        "import": true,
+        "targetId": "5680-91cf-d5ef-48c3",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "d8e6-2c4c-76f6-3494", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "44a8-6b72-5203-df74",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "6eef-9430-a830-7fa7",
+        "hidden": false,
+        "import": true,
+        "targetId": "8250-d0e7-235a-2689",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "ed3b-0caa-c6d2-9b6c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "a517-f6e3-63d2-02f2",
-        "name": "þ Big Waaagh!",
-        "targetId": "cab1-c7e0-902c-35ac",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Ardboy Big Boss",
+        "id": "94a4-2b86-45e2-72f0",
+        "hidden": false,
+        "import": true,
+        "targetId": "312b-ffd5-c647-a5df",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0210-89b3-4073-229e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6803-497b-f42c-7f7f", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4cc5-2922-0da6-d92f", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Ardboyz",
+        "id": "96ef-c6b2-c2de-cca0",
+        "hidden": false,
+        "import": true,
+        "targetId": "9596-e29f-efc4-eef5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "77b6-fc5a-3cbb-fa33", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Bossrokk Tower",
+        "id": "88a6-c13e-32e2-2c48",
+        "hidden": false,
+        "import": true,
+        "targetId": "fa08-b61f-8911-3484",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "ce75-d584-8ab1-84b4", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Brute Ragerz",
+        "id": "1a59-ba16-6697-7fd9",
+        "hidden": false,
+        "import": true,
+        "targetId": "e551-f9cd-9b7e-5505",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "93d2-2349-b873-97bf", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Brutes",
+        "id": "4fd4-d182-2e76-25fd",
+        "hidden": false,
+        "import": true,
+        "targetId": "ee7b-3949-e910-5fe3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ca12-8cbf-7ac7-c9b1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dakkbad Grotkicker",
+        "id": "57fc-cecd-e865-e6ff",
+        "hidden": false,
+        "import": true,
+        "targetId": "3bb0-ab8e-d4b4-a6cd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8ab6-ee14-dfa5-de19", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Foot of Gork",
+        "id": "8c32-8e37-2808-8abd",
+        "hidden": false,
+        "import": true,
+        "targetId": "05c6-e0a3-b7e8-ce80",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "c5f9-edb8-1178-b063", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Gordrakk, the Fist of Gork",
+        "id": "329f-6d46-6524-6584",
+        "hidden": false,
+        "import": true,
+        "targetId": "6cdf-1096-11f2-6e1f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a38e-915f-2d3f-02f4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gore-gruntas",
+        "id": "5bc2-36d1-bdc4-33c7",
+        "hidden": false,
+        "import": true,
+        "targetId": "71f2-c4e5-1de0-9e45",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7865-6c54-ff84-20d6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Gork-Roara",
+        "id": "7a78-1286-cd56-3b3b",
+        "hidden": false,
+        "import": true,
+        "targetId": "4508-103f-950c-cc2d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "dce7-b42b-ff5e-5c12", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Ironskull's Boyz",
+        "id": "202b-72e9-5edc-ea1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "06fa-578d-bf67-cf9e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8705-cc52-7f34-bfb8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "3ade-b017-414e-c341",
+        "hidden": false,
+        "import": true,
+        "targetId": "a1bc-96f1-d68f-8372",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "a9c6-4d1b-01c1-e46e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Maw-grunta Gougers",
+        "id": "00ac-a009-bd4a-e988",
+        "hidden": false,
+        "import": true,
+        "targetId": "453e-ee78-5ca5-c868",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f38e-d312-2e10-d39f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Maw-grunta with Hakkin' Krew",
+        "id": "d09c-24b8-0816-4f53",
+        "hidden": false,
+        "import": true,
+        "targetId": "d9ee-dd85-b459-56e0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f23d-e42d-63ec-31c6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Megaboss",
+        "id": "43b9-b99a-da52-7e01",
+        "hidden": false,
+        "import": true,
+        "targetId": "718e-9e85-fe70-b599",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "fd98-c65f-a4dc-ac1b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c373-b6b5-69f1-5e0c", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bb68-0886-3461-620a", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Megaboss on Maw-Krusha",
+        "id": "501e-8ccc-8c40-3a5e",
+        "hidden": false,
+        "import": true,
+        "targetId": "d6b9-2263-c922-fdde",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "9e82-227d-e7d3-c71c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "32b3-5b69-97db-68c5", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "331a-95df-f29a-aedf", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Morgok's Krushas",
+        "id": "8b70-5fb7-043d-7498",
+        "hidden": false,
+        "import": true,
+        "targetId": "dd56-4104-c63e-f5ff",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7e89-bc81-e0ec-1a8b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Morkspit Marsh",
+        "id": "e368-0c4a-ddb5-8c83",
+        "hidden": false,
+        "import": true,
+        "targetId": "079a-7d8c-97c6-3a93",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "a0ea-a5f5-7326-4a9f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Scourge of Aqshy Brutes",
+        "id": "244a-e991-bce2-5c8e",
+        "hidden": false,
+        "import": true,
+        "targetId": "0835-6a1b-c490-3d28",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7e31-7045-9322-ac69", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Megaboss",
+        "id": "4107-eed8-113b-0fd7",
+        "hidden": false,
+        "import": true,
+        "targetId": "3054-7e4f-5a6c-83a4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f90a-19b4-eca2-e529", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "4699-bac9-9677-32e3", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0f7a-7c24-85c8-83a7", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Gore-gruntas",
+        "id": "4941-db52-ef69-34f0",
+        "hidden": false,
+        "import": true,
+        "targetId": "8381-5606-d7d0-9642",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2d0e-9b96-236c-b4b3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Weirdbrute Wrekkaz",
+        "id": "8818-cb8d-17ed-8d7f",
+        "hidden": false,
+        "import": true,
+        "targetId": "b3ae-541c-9b29-d27b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "ed14-6fed-8574-5572", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tuskboss on Maw-grunta",
+        "id": "99dc-9975-7235-21ff",
+        "hidden": false,
+        "import": true,
+        "targetId": "1aa4-d4b0-02cb-1935",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8824-74a7-2a81-8eb2", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e7f6-05b8-1247-0a95", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "cb50-8756-1d63-375c", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Warchanter",
+        "id": "d688-12d6-f68a-a032",
+        "hidden": false,
+        "import": true,
+        "targetId": "bf08-87f8-1887-1bf0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "ae03-58a0-5c35-1bb9", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "8568-1feb-0da0-4ef2", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "839b-e6aa-d3aa-23ec", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Weirdbrute Wrekkaz",
+        "id": "be16-f3b8-8ac8-2725",
+        "hidden": false,
+        "import": true,
+        "targetId": "80e2-9599-b77f-41c4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "c747-5e3e-f15e-d4ea", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Weirdnob Shaman",
+        "id": "d08a-c6d9-850d-13a5",
+        "hidden": false,
+        "import": true,
+        "targetId": "220d-f54d-ee4a-7bce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "964d-ab63-dac6-f618", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "6c6f-6c8e-a828-a2ce", "hidden": false, "import": true, "targetId": "8bc5-564f-6b45-9774", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a88f-9d8e-8683-c45a", "hidden": false, "import": true, "targetId": "526d-9b42-cba9-e477", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Zoggrok Anvilsmasha",
+        "id": "9b9b-971f-3290-dc15",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a5b-c1a1-247d-5d4b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "52d8-3517-dc1f-cb2b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
       }
     ],
-    "entryLinks": []
+    "sharedSelectionEntries": [
+      {
+        "name": "Battle Traits: Big Waaagh!",
+        "id": "a626-9c4a-2330-f113",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2030-9ff5-9e6c-be00",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "0b69-b9c6-4fb2-67b6",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "NOTORIOUS BOSSES",
+            "id": "f394-48af-bf4b-cad4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 1 friendly non-UNIQUE BIG WAAAGH! IRONJAWZ HERO and up to 1 friendly non-UNIQUE BIG WAAAGH! KRULEBOYZ HERO that do not have a heroic trait to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Give each target 1 heroic trait from the Big Waaagh! heroic traits.\n\nDesigner's Note: These heroic traits are given to the targets during the deployment phase, not during army composition.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE POWER OF THE WAAAGH!",
+            "id": "d6aa-405a-2f61-68b9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 1 friendly BIG WAAAGH! IRONJAWZ unit and up to 1 friendly BIG WAAAGH! KRULEBOYZ unit to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "The targets have the POWER OF THE WAAAGH! keyword for the rest of the battle round.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "POSSESSED BY THE POWER OF THE WAAAGH!",
+            "id": "d52f-878a-deca-9b15",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While a friendly unit has the POWER OF THE WAAAGH! keyword:\nIf that unit has the IRONJAWZ keyword, add 1 to run rolls and charge rolls for that unit.\nIf that unit has the KRULEBOYZ keyword, that unit's attacks score critical hits on unmodified hit rolls of 5+.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "RALLY THE WARCLANS",
+            "id": "dbc8-a9e9-daf3-bc9e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn, Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If your general is on the battlefield, pick a friendly BIG WAAAGH! unit that started the battle with 3 or more models and that has been destroyed to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit with half the number of models from the target unit (rounding up) wholly within 12\" of your general and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Heroic Traits",
+        "id": "8bc5-564f-6b45-9774",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "2139-defa-59e5-be2b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "e04e-c041-02a2-6546",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "TAKIN' NAMES",
+            "id": "54fd-2a53-8aba-8c3f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TAKIN' NAMES",
+                "id": "a47a-68b6-db63-8f51",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "If an enemy HERO is destroyed by this unit, this unit has the POWER OF THE WAAAGH! keyword for the rest of the battle.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "A PROPER SNEAK",
+            "id": "72c4-9e62-ddd2-d295",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "A PROPER SNEAK",
+                "id": "0877-abf7-2f66-ea8c",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "You can use this ability if this unit has the POWER OF THE WAAAGH! keyword and a friendly unit has not used a BRUTAL KUNNIN' ability this turn.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the battle round, friendly BIG WAAAGH! units have WARD (5+) while they are wholly within 12\" of this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "Brutal Kunnin'", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "DA OLD ONE-TWO",
+            "id": "d624-8621-f5da-b5ca",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DA OLD ONE-TWO",
+                "id": "e408-781f-a3f7-fbbb",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "You can use this ability if this unit has the POWER OF THE WAAAGH! keyword and a friendly unit has not used a BRUTAL KUNNIN' ability this turn.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the battle round, friendly BIG WAAAGH! units' melee weapons have CRIT (2 HITS) while they are wholly within 12\" of this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "Brutal Kunnin'", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "GET KRUMPIN'!",
+            "id": "e7c6-5202-ffc4-d5c4",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "GET KRUMPIN'!",
+                "id": "d7ef-089c-3c22-2eaa",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Once Per Battle, Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+                  {
+                    "name": "Declare",
+                    "$text": "You can use this ability if this unit has the POWER OF THE WAAAGH! keyword and a friendly unit has not used a BRUTAL KUNNIN' ability this turn.",
+                    "typeId": "e0c8-881c-1dbe-1cd6"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the battle round, add 1 to wound rolls for combat attacks made by friendly BIG WAAAGH! units while they are wholly within 12\" of this unit.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "Brutal Kunnin'", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "526d-9b42-cba9-e477",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "84dd-bcba-d756-5ab7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "dae0-d64b-0965-2e22",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "DA SNEAKY STAB-SLAB",
+            "id": "065c-4b7e-f076-e8c6",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "DA SNEAKY STAB-SLAB",
+                "id": "5873-c63e-1ab7-1500",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Each time you make an unmodified save roll of 6 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "b6eb-3334-e5ba-8c3c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "3b0e-aaba-6870-6052",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "d522-252b-6302-1061",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Big Waaagh!)",
+            "id": "2feb-f4a4-52b6-39a3",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SUMMON FOOT OF GORK",
+                "id": "8bd4-aee0-b8a8-45a8",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "If there is not a friendly Foot of Gork on the battlefield, pick a friendly BIG WAAAGH! WIZARD to cast this spell, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Set up a Foot of Gork wholly within 12\" of the caster, visible to them and more than 9\" from all enemy units. A Foot of Gork has 2 parts that must be set up within 9\" of each other.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "5680-91cf-d5ef-48c3",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "ca67-355c-77da-76f3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "71f3-cf14-e7b5-751f",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Prayer Lore (Big Waaagh!)",
+            "id": "7c85-4e5e-c650-df72",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "UNSTOPPABLE WAAAGH!-BEATS",
+                "id": "21f7-fd6d-7e16-d27b",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly BIG WAAAGH! PRIEST to chant this prayer, pick a visible friendly non-HERO BIG WAAAGH! INFANTRY unit that is in combat and wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "The target can use 2 FIGHT abilities this turn. After the first is used, however, the target has <a href=\"/aos4/the-rules/the-core-rules/#Strike-first-and-Strike-la",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "8250-d0e7-235a-2689",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "4e20-67d8-2eeb-895e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "bad2-c547-1374-7131",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Big Waaagh!)",
+            "id": "fb93-7ed2-d096-1c22",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "TWO HEADZ AS ONE",
+                "id": "4c85-a9c7-786b-23af",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Quest - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly BIG WAAAGH! WIZARD to cast this spell, pick a visible friendly BIG WAAAGH! INFANTRY unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If the target is an IRONJAWZ unit, until the start of your next turn, add 3 to the target's control score while it is wholly within 12\" of any friendly KRULEBOYZ units.\n\nIf the target is a KRULEBOYZ unit, until the start of your next turn, add 2\" to the ta",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 }

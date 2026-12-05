@@ -3,102 +3,558 @@
     "name": "Helsmiths of Hashut - Ziggurat Stampede",
     "id": "46ff-2f88-a278-d46a",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "bfec-20d6-243f-b6dc", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "d4ef-1162-5067-dc56", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Helsmiths of Hashut - Library", "id": "605a-6355-638c-d708", "importRootEntries": false, "targetId": "4dbd-181b-aa41-95a8", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "bfec-20d6-243f-b6dc",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Ziggurat Stampede",
+        "id": "9326-ab47-12c7-a368",
+        "hidden": false,
+        "import": true,
+        "targetId": "fd3d-cdab-cbe1-9aac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "7e06-0976-88c7-3b9e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "d4ef-1162-5067-dc56",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "57c2-5093-aa45-27b2",
+        "hidden": false,
+        "import": true,
+        "targetId": "13dc-574e-f884-918c",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "0ec3-f60b-2a45-501e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "605a-6355-638c-d708",
-        "name": "Helsmiths of Hashut - Library",
-        "targetId": "4dbd-181b-aa41-95a8",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Anointed Sentinels",
+        "id": "8608-5fe1-beeb-b801",
+        "hidden": false,
+        "import": true,
+        "targetId": "c903-98aa-fd90-f543",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3443-9735-12e6-970f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Ashen Elder",
+        "id": "ddfe-f0d7-8413-dd76",
+        "hidden": false,
+        "import": true,
+        "targetId": "3efd-92e7-e955-fcfd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4aa6-33f0-5ec6-f6ae", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "77db-4f0c-8ab4-c8e4", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "5d8d-5d45-25c3-d9db", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bull Centaurs",
+        "id": "a37b-c133-7196-b71b",
+        "hidden": false,
+        "import": true,
+        "targetId": "ce12-5b9a-1b2b-24f8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "6a53-0cee-ee41-c1c5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Daemonsmith",
+        "id": "05bc-f3d5-d9ce-1401",
+        "hidden": false,
+        "import": true,
+        "targetId": "0264-420e-4246-e194",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8566-2d94-a6db-881a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "ba67-525e-c125-6bdd", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "8e5b-75b3-c49b-2a94", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Daemonsmith on Infernal Taurus",
+        "id": "1b8b-9bdf-25de-6359",
+        "hidden": false,
+        "import": true,
+        "targetId": "d951-90de-d303-3537",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "34c9-109f-8a3d-ff04", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "11b8-e2f3-cb1e-e861", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "751c-8e7c-67b2-3bcc", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Deathshrieker Rocket Battery",
+        "id": "4777-5c25-783b-67a7",
+        "hidden": false,
+        "import": true,
+        "targetId": "28fd-57c7-8058-4fa7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2a28-c73b-1483-8910", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dominator Engine with Bane Maces",
+        "id": "21b0-380f-1992-d587",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a50-9746-3ce4-1a66",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "fc2a-f6f6-be83-9071", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Dominator Engine with Immolation Cannons",
+        "id": "6eaa-8781-877c-f381",
+        "hidden": false,
+        "import": true,
+        "targetId": "e4ea-7bf7-c3eb-a187",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "51ab-88a7-0456-1477", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Hobgrotz Vandalz",
+        "id": "d2eb-0542-6fad-9cc2",
+        "hidden": false,
+        "import": true,
+        "targetId": "531c-bd06-faf6-a88a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "cba1-81dc-b49f-c360", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Infernal Cohort with Hashutite Blades",
+        "id": "3f37-82fd-4a3a-ec5d",
+        "hidden": false,
+        "import": true,
+        "targetId": "a078-c17b-233d-0f71",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e38e-bdb0-1376-5aee", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Infernal Cohort with Hashutite Spears",
+        "id": "d30b-9de4-1d4a-8095",
+        "hidden": false,
+        "import": true,
+        "targetId": "897f-9085-f94c-0f3c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9926-ec69-e6be-6b78", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Infernal Razers with Blunderbusses",
+        "id": "7134-aa4d-70aa-a13d",
+        "hidden": false,
+        "import": true,
+        "targetId": "7042-3bc4-9515-8eeb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2991-4ec0-5594-09a9", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Infernal Razers with Flamehurlers",
+        "id": "1708-17d4-1eae-201e",
+        "hidden": false,
+        "import": true,
+        "targetId": "dba1-e3ee-8eb3-89ef",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "9440-9acb-54b1-ea9e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Anointed Sentinels",
+        "id": "5b85-b30a-f09e-1358",
+        "hidden": false,
+        "import": true,
+        "targetId": "a1d2-6505-899c-100b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b8e3-168b-ee1a-ee17", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Daemonsmith on Infernal Taurus",
+        "id": "a538-6629-0a29-c991",
+        "hidden": false,
+        "import": true,
+        "targetId": "98a4-5412-4823-3fdb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d4cf-c87a-fdfb-ccde", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "a499-4306-64fd-33dd", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "bf31-c925-40d0-b318", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Infernal Cohort with Hashutite Blades",
+        "id": "56f6-59f4-d889-9a6c",
+        "hidden": false,
+        "import": true,
+        "targetId": "c773-5734-cca7-44d7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "d55e-c552-26f1-8557", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Ghyran War Despot",
+        "id": "261c-7218-940c-7c9b",
+        "hidden": false,
+        "import": true,
+        "targetId": "2375-674f-420f-7f7e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "df26-84b1-d128-fbf5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "f1bc-c805-a80d-d88c", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "5bb0-101d-e6ac-d15f", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "The Blood of the Bull",
+        "id": "9d0f-8322-a9aa-8930",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ff0-bf87-7786-3a48",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "03d8-9dcb-fc8f-018b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tormentor Bombard",
+        "id": "8cdf-8950-1457-2d5c",
+        "hidden": false,
+        "import": true,
+        "targetId": "b612-17e0-fd61-effc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "0915-9c24-8772-99d6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Urak Taar, the First Daemonsmith",
+        "id": "0b34-717f-f0bf-3d7f",
+        "hidden": false,
+        "import": true,
+        "targetId": "d36b-cba3-b8e5-f89e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "4d87-88f6-5eb8-1aca", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "War Despot",
+        "id": "7d7f-6045-1654-2d6d",
+        "hidden": false,
+        "import": true,
+        "targetId": "c51a-6c6e-9f1d-e0b3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "71c7-39df-445b-2f3f", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "f6bf-20f3-af45-7280", "hidden": false, "import": true, "targetId": "aa2f-bdca-a3e3-2dd6", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "ecb4-0e67-f186-d8ac", "hidden": false, "import": true, "targetId": "c279-19c3-1805-8dd6", "type": "selectionEntryGroup"}
+        ]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "4000-dc3f-4a69-a156",
-        "name": "Battle Traits: Helsmiths of Hashut - Ziggurat Stampede",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Ziggurat Stampede",
+        "id": "fd3d-cdab-cbe1-9aac",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "3be2-539f-257a-8df9",
-            "type": "min",
-            "value": 1,
+            "id": "cb7b-e32d-ecfa-dde7",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "de8c-bcb9-527f-91d8",
-            "type": "max",
-            "value": 1,
+            "id": "be54-118b-6132-3cca",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "c690-8d1b-4807-3b70",
-            "name": "Helsmiths of Hashut - Ziggurat Stampede Battle Traits",
+            "name": "LET THE REALMS TREMBLE",
+            "id": "3988-2cdb-a7c2-288b",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
+              {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Helsmiths of Hashut - Ziggurat Stampede."
-              }
+                "$text": "Add X to charge rolls for friendly ZIGGURAT STAMPEDE units, where X is the number of friendly ZIGGURAT STAMPEDE units that have already charged this phase.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "'BREAK THEM, ONE AND ALL...'",
+            "id": "85d6-e39d-9107-81de",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Any number of friendly ZIGGURAT STAMPEDE units can use the 'Power Through' command in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "RUN ROUGHSHOD",
+            "id": "7ad0-3ab9-fee9-118e",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly ZIGGURAT STAMPEDE unit in combat to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn:\nThe target can use SHOOT and/or CHARGE abilities even if it used a RETREAT ability in the same turn.\nNo mortal damage is inflicted on the target by RETREAT abilities.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "e106-409d-91b3-2d5a",
-        "name": "Battle Traits: Helsmiths of Hashut - Ziggurat Stampede",
+        "name": "Artefacts of Power",
+        "id": "aa2f-bdca-a3e3-2dd6",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "4000-dc3f-4a69-a156",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "07cc-954b-2d20-d1d8",
-            "name": "Configuration",
+            "id": "1a97-47a7-d7e2-e253",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "cdbc-4333-01b6-ced5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "VISAGE OF THE GREAT BULL",
+            "id": "2ca3-0648-ad6d-fd9f",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "VISAGE OF THE GREAT BULL",
+                "id": "9425-5a46-e660-f4bd",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "In your charge phase, add 1 to the number of dice rolled when making charge rolls for this unit, to a maximum of 3.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heroic Traits",
+        "id": "c279-19c3-1805-8dd6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "17dc-675b-5715-0557",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "53fa-7396-bebb-77a9",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "RAGING ANIMUS",
+            "id": "a872-7bed-a831-bb4d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "RAGING ANIMUS",
+                "id": "e241-98c6-2611-0bed",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "Each time you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict D3 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "13dc-574e-f884-918c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "c11e-c29a-7c16-7208",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "bf27-cd61-1b72-28f5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Ziggurat Stampede)",
+            "id": "b489-8149-f95d-734d",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SEARING DETONATION",
+                "id": "cf0d-8fb9-83da-a714",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZIGGURAT STAMPEDE WIZARD to cast this spell, pick each enemy unit in combat with them to be the targets, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Roll a D3 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "FLAMING WEAPONS",
+                "id": "c0e1-7f95-559e-fd5e",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZIGGURAT STAMPEDE WIZARD to cast this spell, pick a visible friendly ZIGGURAT STAMPEDE unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Add 1 to the Rend characteristic of the target's melee weapons until the start of your next turn.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "BURN TO ASH",
+                "id": "2056-6e2b-8629-1aaf",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "8", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly ZIGGURAT STAMPEDE WIZARD to cast this spell, pick a terrain feature within 18\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "If the target has a Health characteristic, inflict 2D3 mortal damage on it. Then, if the target was not destroyed or does not have a Health characteristic:\nThe target gains the 'Obscuring' terrain ability for the rest of the battle (Terrain, 1.2).\nIf the target is FACTI",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }

@@ -3,102 +3,777 @@
     "name": "Sylvaneth - Lords of the Clan",
     "id": "831e-9e95-3a8f-d2f9",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
+      {"name": "Rules", "id": "6a0d-1a63-8115-db38", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "fb49-7b05-dcf1-e73b", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Sylvaneth - Library", "id": "447d-e10d-0baa-3821", "importRootEntries": false, "targetId": "d431-4568-e5b1-1a48", "type": "catalogue"}
+    ],
+    "entryLinks": [
       {
-        "id": "6a0d-1a63-8115-db38",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
+        "name": "Battle Traits: Lords of the Clan",
+        "id": "9879-5baf-d265-4b74",
+        "hidden": false,
+        "import": true,
+        "targetId": "2ee7-5b43-ed92-0d5b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "f4f1-e146-1261-1f84", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "fb49-7b05-dcf1-e73b",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Spell Lore",
+        "id": "7e4b-cc7e-7edb-8f7d",
+        "hidden": false,
+        "import": true,
+        "targetId": "af69-ce6c-c54e-8cf1",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "9c50-e16b-7137-82bc", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "447d-e10d-0baa-3821",
-        "name": "Sylvaneth - Library",
-        "targetId": "d431-4568-e5b1-1a48",
-        "type": "catalogue",
-        "importRootEntries": false
+        "name": "Prayer Lore",
+        "id": "2a16-a8a0-ef6d-af95",
+        "hidden": false,
+        "import": true,
+        "targetId": "c699-47ec-562a-2a0f",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "e3db-43a9-e16d-000d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "7b4c-b460-a9be-0a5e",
+        "hidden": false,
+        "import": true,
+        "targetId": "ef6c-5629-8ab9-b38f",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [{"name": "Configuration", "id": "d8cd-560c-adeb-e7bb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Alarielle the Everqueen",
+        "id": "aaa4-5b0f-d460-26eb",
+        "hidden": false,
+        "import": true,
+        "targetId": "5b0a-9591-245c-1be3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b368-730f-7eea-e4f0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Arch-Revenant",
+        "id": "a378-fbe8-470b-9b1b",
+        "hidden": false,
+        "import": true,
+        "targetId": "02f7-cbd7-5b75-1c4f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c10f-f712-0efa-679e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "e890-7bed-7899-2f57", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "435b-1ab4-9411-ca86", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Awakened Wyldwood",
+        "id": "68da-6c27-8285-fe06",
+        "hidden": false,
+        "import": true,
+        "targetId": "4607-f2d9-991c-4225",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction Terrain", "id": "e76e-9937-8488-23c6", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+      },
+      {
+        "name": "Belthanos, First Thorn of Kurnoth",
+        "id": "a1be-892c-e369-d164",
+        "hidden": false,
+        "import": true,
+        "targetId": "45c5-0b87-5b70-974d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "2aec-acc1-9f37-2cea", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Branchwych",
+        "id": "0b6e-d901-5c2c-d3c7",
+        "hidden": false,
+        "import": true,
+        "targetId": "934d-6a49-61c0-7310",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "8ee6-1dff-ec1a-cdc0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "d463-0844-340a-b372", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7d5c-30ee-bba4-be38", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Dryads",
+        "id": "32d8-378d-2a14-3cf9",
+        "hidden": false,
+        "import": true,
+        "targetId": "7e70-23af-f79a-caf7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b7dc-a552-f408-b3db", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Drycha Hamadreth",
+        "id": "d379-b545-b9f2-3a45",
+        "hidden": false,
+        "import": true,
+        "targetId": "4a04-76f0-8763-1425",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "f425-33aa-5b1d-be77", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Gladewyrm",
+        "id": "432d-f8c2-df75-5ddc",
+        "hidden": false,
+        "import": true,
+        "targetId": "fab8-75be-14c1-77fd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "73ae-35fc-6e5e-8202", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Gossamid Archers",
+        "id": "106e-a443-71a2-6e58",
+        "hidden": false,
+        "import": true,
+        "targetId": "40d3-efce-b04b-669f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f318-5b07-77d7-defd", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Grove Guardian",
+        "id": "2428-bac5-8368-30af",
+        "hidden": false,
+        "import": true,
+        "targetId": "8686-7eda-e99a-ce68",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "cfa3-f63e-31c7-a2b5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "dda9-b058-eca7-0d20", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8146-3a59-9788-8b63", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Kelthannor, the Forest Prince",
+        "id": "1f13-3f09-f2a0-7e53",
+        "hidden": false,
+        "import": true,
+        "targetId": "ae11-cb8c-627d-ad50",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "b435-c22c-155c-3b09", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Kurnoth Hunters with Greatbows",
+        "id": "4289-4525-ea79-97b3",
+        "hidden": false,
+        "import": true,
+        "targetId": "bbc1-d1f3-a4ab-4021",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "bf6b-83bc-2093-4d32", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kurnoth Hunters with Greatscythes",
+        "id": "ea20-f542-1af1-d9b4",
+        "hidden": false,
+        "import": true,
+        "targetId": "c201-a963-9720-5539",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1ce9-8ba5-5fe2-1b41", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kurnoth Hunters with Greatswords",
+        "id": "e47f-30d5-df42-93e6",
+        "hidden": false,
+        "import": true,
+        "targetId": "46ed-e35e-fc2d-699f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "8f41-e58f-9764-0e88", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Kurnoth's Heralds",
+        "id": "350b-08ec-be47-2588",
+        "hidden": false,
+        "import": true,
+        "targetId": "9cbd-83fc-fc0d-d1b1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "e3f9-4cae-e376-f048", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Revenant Seekers",
+        "id": "9fa6-c8e3-7dda-7b55",
+        "hidden": false,
+        "import": true,
+        "targetId": "1b01-dc8b-85e8-169f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7db0-88f5-1f49-0cab", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Kurnoth Hunters with Greatswords",
+        "id": "b997-a206-0416-2a11",
+        "hidden": false,
+        "import": true,
+        "targetId": "25d9-8b1e-5951-0121",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "216c-8a84-3e4c-922e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Scourge of Aqshy Treelord Ancient",
+        "id": "3b52-c4a2-b005-b292",
+        "hidden": false,
+        "import": true,
+        "targetId": "32c2-1be1-b08f-40bd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "0756-baf3-73bc-1edf", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7918-d0d9-070c-be34", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f1db-0c89-b6fe-2a46", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Drycha Hamadreth",
+        "id": "331d-d6c0-dfb7-b7a1",
+        "hidden": false,
+        "import": true,
+        "targetId": "11e9-beae-becd-5302",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "d264-f4fe-e7dd-eedf", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "Scourge of Ghyran Revenant Seekers",
+        "id": "d4b1-8d82-9f2d-b9d6",
+        "hidden": false,
+        "import": true,
+        "targetId": "f155-5e05-88ab-3f6a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "7b71-de84-2d40-b270", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Skaeth's Wild Hunt",
+        "id": "193a-b88b-aaf4-af78",
+        "hidden": false,
+        "import": true,
+        "targetId": "2ce8-745d-ca03-043b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "020a-75f5-4b5a-1607", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spirit of Durthu",
+        "id": "3b41-0f11-3358-c521",
+        "hidden": false,
+        "import": true,
+        "targetId": "307e-97dc-47d4-aba8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "e691-22f7-edf6-2281", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "5672-9b75-1481-5825", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a049-188d-1b5f-60b5", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Spite-Revenants",
+        "id": "cbb9-204d-5517-7628",
+        "hidden": false,
+        "import": true,
+        "targetId": "ee82-3943-e297-e76a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "dcd3-7781-18c1-2367", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spiterider Lancers",
+        "id": "0bb6-c328-d0eb-b032",
+        "hidden": false,
+        "import": true,
+        "targetId": "36d2-c04e-b21c-fd71",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "3b15-f2cd-7443-22b3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Spiteswarm Hive",
+        "id": "003a-2cd2-5c63-7a30",
+        "hidden": false,
+        "import": true,
+        "targetId": "f56c-8a6d-6120-2991",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "9212-a106-85f7-cd01", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "The Lady of Vines",
+        "id": "e077-8c84-ae8b-7cec",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e97-d67f-487a-6e1e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "af87-5076-e8b6-0920", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+      },
+      {
+        "name": "The Twistweald",
+        "id": "6ae4-bbc1-a54e-6580",
+        "hidden": false,
+        "import": true,
+        "targetId": "73eb-375f-d377-882c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "b93e-5677-c982-8cb1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Tree-Revenants",
+        "id": "a820-72b6-32bc-c364",
+        "hidden": false,
+        "import": true,
+        "targetId": "0e1d-5bd2-4f5b-57b8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "1dc4-11cb-b958-f4a6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Treelord",
+        "id": "93ec-57d7-42d5-ea6f",
+        "hidden": false,
+        "import": true,
+        "targetId": "3e80-0777-1884-7051",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "2dd4-f3fb-d939-0964", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+      },
+      {
+        "name": "Treelord Ancient",
+        "id": "110c-7dc5-7d68-6eaa",
+        "hidden": false,
+        "import": true,
+        "targetId": "9fbd-4b91-fd81-a2a6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "c79d-719a-6597-1102", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "7c62-e9ea-a9bb-e149", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "f3ac-c3ad-f011-60b7", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Vengeful Skullroot",
+        "id": "1a80-0d45-a2f4-ccad",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a97-a5dc-10c6-e71f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Configuration", "id": "9592-6853-13aa-2601", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Warsong Revenant",
+        "id": "a3e2-18b0-44e5-66a7",
+        "hidden": false,
+        "import": true,
+        "targetId": "4b6b-bb9e-619e-884b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Leader", "id": "aceb-d1f2-d09d-7d04", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "c27f-51b0-6df7-913e", "hidden": false, "import": true, "targetId": "30be-bd87-97ad-0e07", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4455-c0a9-d7bd-9c37", "hidden": false, "import": true, "targetId": "c5bc-2d96-9beb-5469", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Ylthari's Guardians",
+        "id": "f314-d5c9-0584-4cc3",
+        "hidden": false,
+        "import": true,
+        "targetId": "4bac-4aa6-9f2e-643d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Regiment Unit", "id": "f1d3-f229-a621-803d", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       }
     ],
     "sharedSelectionEntries": [
       {
-        "id": "680d-58e9-c9d9-943d",
-        "name": "Battle Traits: Sylvaneth - Lords of the Clan",
-        "type": "upgrade",
-        "hidden": false,
+        "name": "Battle Traits: Lords of the Clan",
+        "id": "2ee7-5b43-ed92-0d5b",
         "collective": false,
+        "hidden": false,
         "import": true,
+        "type": "upgrade",
         "constraints": [
           {
-            "id": "aa07-3653-9694-3461",
-            "type": "min",
-            "value": 1,
+            "id": "6214-cf1b-edb2-1de6",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "min",
+            "value": 1
           },
           {
-            "id": "a552-b036-b04c-8fa8",
-            "type": "max",
-            "value": 1,
+            "id": "4c64-2253-eb3f-f3c2",
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "profiles": [
           {
-            "id": "3c59-002e-2b98-3ff1",
-            "name": "Sylvaneth - Lords of the Clan Battle Traits",
+            "name": "DORMANT HEROES",
+            "id": "4858-478d-7fe1-72e9",
             "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
             "characteristics": [
+              {"name": "Timing", "$text": "Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
               {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
+                "name": "Declare",
+                "$text": "If there are more friendly LORDS OF THE CLAN units on the battlefield than there are in reserve, pick a friendly LORDS OF THE CLAN MONSTER unit that has not been deployed.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
               },
+              {"name": "Effect", "$text": "Set up that unit in reserve as a dormant forest spirit. It has now been deployed.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ELDER AUTHORITY",
+            "id": "e9a6-f782-f553-e4d6",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "You can only use this ability if there is a friendly Awakened Wyldwood on the battlefield.", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Sylvaneth - Lords of the Clan."
-              }
+                "$text": "You can set up up to 2 additional Awakened Wyldwoods on the battlefield (an Awakened Wyldwood is a single tree miniature with a crescent- shaped base). The first can be set up anywhere on the battlefield more than 3\" from all units, objectives and other terrain features. The second can be set up anywhere on the battlefield wholly outside of enemy territory and more than 3\" from all units, objectives and other terrain features.\n\nDesigner's Note: The original Awakened Wyldwood is set up in Step 1 of the deployment phase using the 'Deploy",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "OUR REACH IS LONG",
+            "id": "4085-99b2-64ef-978c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "The creeping overgrowth (referenced by other abilities) extends 6\" from each terrain feature that has a friendly overgrown token.\n\nIncrease this range by 1\" for each friendly LORDS OF THE CLAN unit that is wholly outside friendly territory.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ROUSED TO FURY",
+            "id": "8bb7-1434-2f99-45cf",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Enemy Movement Phase - Movement Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit within 9\" of a friendly Awakened Wyldwood to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following units:\nA friendly LORDS OF THE CLAN unit that is in reserve as a dormant forest spirit.\nA friendly LORDS OF THE CLAN MONSTER that has been destroyed.\n\nSet up the unit you picked, or a <a hre",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]
       }
     ],
-    "entryLinks": [
+    "sharedSelectionEntryGroups": [
       {
-        "id": "700a-cb1d-f726-d4a6",
-        "name": "Battle Traits: Sylvaneth - Lords of the Clan",
+        "name": "Heroic Traits",
+        "id": "30be-bd87-97ad-0e07",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "680d-58e9-c9d9-943d",
-        "type": "selectionEntry",
-        "categoryLinks": [
+        "constraints": [
           {
-            "id": "4de8-955e-f0b9-42f7",
-            "name": "Configuration",
+            "id": "b0da-20a8-8a75-aba7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "a286-a527-9b62-93a4",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "ANCIENT MIGHT",
+            "id": "b496-485b-ae32-2ff0",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "ANCIENT MIGHT",
+                "id": "3af1-e225-732a-7f2a",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {
+                    "name": "Effect",
+                    "$text": "This unit can use CHARGE abilities even if it is in combat. If the charge roll is 3 or less when it does so, it does not count as having charged.",
+                    "typeId": "2a8f-2fd7-eec2-1d75"
+                  },
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Artefacts of Power",
+        "id": "c5bc-2d96-9beb-5469",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "5d3f-642e-4a27-6de7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "43d8-fdcf-63ed-44ee",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "REJUVENATING COMPANIONS",
+            "id": "d764-2328-1ea5-fc6f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "REJUVENATING COMPANIONS",
+                "id": "d351-7d12-9a23-4c8c",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+                  {"name": "Effect", "$text": "Heal (3) this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "af69-ce6c-c54e-8cf1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "58c0-1d36-0ab4-1a18",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "5469-b7e1-6058-14ff",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Spell Lore (Lords of the Clan)",
+            "id": "e021-9fb7-d960-8102",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "CALL FORTH THE FOREST",
+                "id": "4f13-2f05-bd31-a81a",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {"name": "Declare", "$text": "Pick a friendly LORDS OF THE CLAN WIZARD to cast this spell, then make a casting roll of 2D6.", "typeId": "2cec-272a-3f3b-8090"},
+                  {
+                    "name": "Effect",
+                    "$text": "If there are fewer than 9 friendly Awakened Wyldwoods on the battlefield, you can set up an Awakened Wyldwood wholly within 24\" of the caster, more than 3\" from all objectives and more than 1\" from all enemy units and other terrain features. If there are 9 friendly Awakened Wyldwoods on the battlefield, <a href=\"/aos4/the-ru",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "c699-47ec-562a-2a0f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "c476-7578-762d-b0dc",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "3218-1cef-b056-fdd3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Prayer Lore (Lords of the Clan)",
+            "id": "869c-c3e4-58e1-0f96",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SONG OF PERSISTENCE",
+                "id": "5a49-6dff-aada-8e58",
+                "hidden": false,
+                "typeId": "b719-8f83-f455-9479",
+                "typeName": "Ability (Prayer)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly LORDS OF THE CLAN PRIEST to chant this prayer, pick a friendly LORDS OF THE CLAN MONSTER that is wholly within the creeping overgrowth or that is visible to them and wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                    "typeId": "58e3-fa3d-daae-4574"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "Until the start of your next turn, ignore the effect of the 'Battle Damaged' ability on the target. In additi",
+                    "typeId": "ff66-127a-d002-21e4"
+                  },
+                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "ef6c-5629-8ab9-b38f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "e39b-3108-84e7-4a3b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "7caf-d228-abb1-7a42",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Manifestation Lore (Lords of the Clan)",
+            "id": "bf81-b34f-f856-d916",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "JADE WINDS",
+                "id": "cc7e-202e-b7e2-e7df",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly LORDS OF THE CLAN WIZARD to cast this spell, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a casting roll of 2D6.\nGladewyrm\nSpiteswarm Hive\nVengeful Skullroot",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "If you picked a Gladewyrm or Vengeful Skullroot, set it up wholly within 12\" of the", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Summon", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
           }
         ]
       }
