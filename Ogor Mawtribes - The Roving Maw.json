@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "8831-efba-ddd8-8bac", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: The Roving Maw",
-        "id": "fbd9-fc51-a60c-9a81",
+        "id": "b55c-c5a5-9105-1f4a",
         "hidden": false,
         "import": true,
         "targetId": "0a03-2453-cd5b-6764",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "574d-162a-8734-2cbb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "b61f-7026-59db-e6e2", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Spell Lore",
-        "id": "63fc-552a-5b58-e6dc",
+        "id": "d47a-6991-c213-3e25",
         "hidden": false,
         "import": true,
-        "targetId": "bed5-8304-e274-f76a",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "c35f-944a-44f7-50d9", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-7de6-4fc8-3824-ffad",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "0b29-865d-3fb4-9ffa", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Bloodpelt Hunter",
@@ -477,17 +477,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "2336-4cc5-05a3-14e7",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "d234-61ae-d236-d719",
+            "id": "cb59-ecbb-d3cc-7c28",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -584,6 +574,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-7de6-4fc8-3824-ffad",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "4a1a-ba0c-5311-95c7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "2460-1f54-d86b-0c62",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "813e-ac58-7648-ef01", "hidden": false, "import": true, "targetId": "bed5-8304-e274-f76a", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -701,6 +722,7 @@
         "name": "Spell Lore",
         "id": "bed5-8304-e274-f76a",
         "collective": false,
+        "defaultSelectionEntryId": "19d7-cca6-33b6-52f6",
         "hidden": false,
         "import": true,
         "constraints": [

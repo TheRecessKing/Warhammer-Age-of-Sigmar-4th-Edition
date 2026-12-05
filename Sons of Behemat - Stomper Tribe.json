@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "acbc-b499-62b4-c8d8", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Stomper Tribe",
-        "id": "8ede-dc5f-2a07-0194",
+        "id": "4490-a5b6-be11-6dc2",
         "hidden": false,
         "import": true,
         "targetId": "ddf8-4092-d4a8-37ff",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "c2d4-89ae-3264-ef81", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "3085-6fe7-8884-d462", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Little Toes",
-        "id": "048b-ff0a-2413-80fc",
+        "id": "03b8-98a7-0e5e-c7e0",
         "hidden": false,
         "import": true,
-        "targetId": "b40d-2e79-5002-2275",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "2245-9660-2989-ac98", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-bf61-c6a5-5312-1a2a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "6429-bf07-5176-9c7b", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Ancient Ghyrochs",
@@ -193,17 +193,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "981d-8cb6-b090-3bab",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "4708-7781-8709-89ee",
+            "id": "5150-fb88-957c-3d18",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -308,6 +298,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Little Toes",
+        "id": "wrap-bf61-c6a5-5312-1a2a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "3b9e-e2fc-e721-cbe0",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "d140-0c2c-01fb-5f5e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Little Toes", "id": "d48a-a161-2deb-4595", "hidden": false, "import": true, "targetId": "b40d-2e79-5002-2275", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [

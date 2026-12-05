@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "c9df-2038-aa63-a02f", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,12 +16,48 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Barrow Legion",
-        "id": "0b80-90c0-4691-ae10",
+        "id": "0888-7f42-0187-7093",
         "hidden": false,
         "import": true,
         "targetId": "76f0-6f2f-9f49-e446",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "ab60-222c-a105-fa2e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "1490-b3ae-1f28-cce3", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Hand of Nagash",
+        "id": "3ef1-b202-c9f5-db1e",
+        "hidden": false,
+        "import": true,
+        "targetId": "614a-101c-2252-c845",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "04a3-1585-2aa0-ef0d", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "3557-af6f-515e-5eb2", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Sanguine Swarm",
+        "id": "3518-7cda-4457-9604",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba35-4816-cba4-652d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "bf0b-9849-d481-e9a4", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "880b-5ee3-36c5-e360", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Unholy Reliquary",
+        "id": "679b-cf12-0128-9d0c",
+        "hidden": false,
+        "import": true,
+        "targetId": "45c7-600c-67b1-4da9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "6d1e-4808-b67f-c7eb", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "8d74-3b41-d346-f3cb", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       },
       {
         "name": "Askurgan Trueblades",
@@ -176,15 +212,6 @@
         "categoryLinks": [{"name": "Regiment Leader", "id": "64ea-1d9c-b88d-433b", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
       },
       {
-        "name": "Hand of Nagash",
-        "id": "3ef1-b202-c9f5-db1e",
-        "hidden": false,
-        "import": true,
-        "targetId": "614a-101c-2252-c845",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "f8d8-18fe-ef5b-095b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Ivya Volga, The Outcast",
         "id": "7435-1b29-6c44-b422",
         "hidden": false,
@@ -319,15 +346,6 @@
         "categoryLinks": [{"name": "Regiment Unit", "id": "38c1-6190-336a-4319", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       },
       {
-        "name": "Sanguine Swarm",
-        "id": "3518-7cda-4457-9604",
-        "hidden": false,
-        "import": true,
-        "targetId": "ba35-4816-cba4-652d",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "8919-7d08-7ea5-e344", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Scourge of Aqshy Revenant Draconith",
         "id": "fa35-1a40-9b9c-be37",
         "hidden": false,
@@ -429,15 +447,6 @@
         "targetId": "5273-872d-10d3-47d2",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Regiment Leader", "id": "9cf8-2894-8c9e-a726", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
-      },
-      {
-        "name": "Unholy Reliquary",
-        "id": "679b-cf12-0128-9d0c",
-        "hidden": false,
-        "import": true,
-        "targetId": "45c7-600c-67b1-4da9",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "772b-8f70-6a16-0910", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
         "name": "Vampire Lord",
@@ -586,17 +595,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "6312-9f17-1111-6a67",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "eb7b-c604-dfb8-aaf9",
+            "id": "7e67-1479-efc4-1701",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,

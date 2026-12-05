@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "9441-5c08-6884-95ae", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: King Brodd's Stomp",
-        "id": "6045-5a74-14d2-377f",
+        "id": "17ce-b369-813e-2675",
         "hidden": false,
         "import": true,
         "targetId": "8e48-e3b6-2db2-8826",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "0032-f818-f0c3-34e4", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "cf1e-1e4c-2f7e-c7cf", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "3c59-858e-7c3b-869d",
+        "id": "de87-d40f-57f5-1971",
         "hidden": false,
         "import": true,
-        "targetId": "e1ba-8dd3-7885-c23b",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "ce24-5eb9-776a-312b", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-b0bc-7101-f28b-757c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "414c-d4ea-fe24-aec8", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Ancient Ghyrochs",
@@ -193,17 +193,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "dffe-ed04-3864-2ca6",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "8063-9f08-5a1e-507c",
+            "id": "a3ee-73ac-5e9f-1846",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -350,6 +340,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-b0bc-7101-f28b-757c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2408-a043-cef2-83d7",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "ce09-76f4-8c83-17cc",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "5a11-0cb1-717e-0ea9", "hidden": false, "import": true, "targetId": "e1ba-8dd3-7885-c23b", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -479,6 +500,7 @@
         "name": "Prayer Lore",
         "id": "e1ba-8dd3-7885-c23b",
         "collective": false,
+        "defaultSelectionEntryId": "fdce-04fd-d21c-cc34",
         "hidden": false,
         "import": true,
         "constraints": [

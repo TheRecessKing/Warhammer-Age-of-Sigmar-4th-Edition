@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "7020-0f5a-ebb0-4026", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -17,21 +17,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: The Duardin Ascendant [LEGENDS]",
-        "id": "1209-c479-c39d-eb1d",
+        "id": "f0fc-27e3-e0ef-866d",
         "hidden": false,
         "import": true,
         "targetId": "2d8f-18c2-73a8-5f22",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "a480-9efd-6008-d17c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "337b-6834-873b-7737", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "e29a-134e-76f4-eb66",
+        "id": "be2e-5224-80fb-57b6",
         "hidden": false,
         "import": true,
-        "targetId": "fabc-eec5-75cc-8736",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "4e8b-8e7c-3c38-2a01", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-0101-6e0a-bc37-55bd",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "369c-c1f3-a54f-732c", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Aether-Khemist",
@@ -314,17 +314,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "8e2a-5f0f-a8e4-e5c1",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "564b-e908-d8c5-7d4d",
+            "id": "33b4-cd4b-98b6-e444",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -409,6 +399,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-0101-6e0a-bc37-55bd",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "fb3c-ef34-d97f-c847",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "c0e4-1f0b-e064-979f",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "2ba2-6cc7-e44f-4c68", "hidden": false, "import": true, "targetId": "fabc-eec5-75cc-8736", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -530,6 +551,7 @@
         "name": "Prayer Lore",
         "id": "fabc-eec5-75cc-8736",
         "collective": false,
+        "defaultSelectionEntryId": "cf24-caf1-8758-66b2",
         "hidden": false,
         "import": true,
         "constraints": [

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "9611-0342-3eb9-8c32", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,12 @@
     "entryLinks": [
       {
         "name": "Battle Traits: The First Phalanx of Ionrach",
-        "id": "ecfa-a3a8-e14d-4e85",
+        "id": "c943-0035-ca79-b7d2",
         "hidden": false,
         "import": true,
         "targetId": "d0bf-d291-6a43-12b0",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "801a-761f-7881-c82e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Bond-beast Traits",
-        "id": "cb89-e9f3-de6c-a5d6",
-        "hidden": false,
-        "import": true,
-        "targetId": "10c2-7624-b204-d95b",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "8cb3-9342-ed79-14be", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "b9b2-2e2c-bf70-2fcd", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Abyssal Tendril",
@@ -39,7 +30,31 @@
         "import": true,
         "targetId": "4d81-a98f-310d-3327",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "3f5e-f860-5ebc-5318", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [
+          {"name": "Reference", "id": "c468-308b-300a-d27c", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "1f5a-21ef-cf8a-8359", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Incarnate of the Deep",
+        "id": "7a9c-3409-ba46-82bb",
+        "hidden": false,
+        "import": true,
+        "targetId": "14e2-2862-a197-9738",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "a14b-8eb3-ace0-f0ea", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "8613-160e-a356-e733", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Bond-beast Traits",
+        "id": "2ff5-39e4-3509-a893",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-228e-8710-f8c7-bf4d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "04cd-79c2-7c37-67a6", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Akhelian Allopex",
@@ -183,15 +198,6 @@
         ]
       },
       {
-        "name": "Incarnate of the Deep",
-        "id": "7a9c-3409-ba46-82bb",
-        "hidden": false,
-        "import": true,
-        "targetId": "14e2-2862-a197-9738",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "690a-0fc2-dc1f-c79f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Isharann Soulrender",
         "id": "a3a4-31bc-5f44-fc3d",
         "hidden": false,
@@ -330,17 +336,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "ad5b-c4e3-2498-00f1",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "23f0-2667-295f-f718",
+            "id": "035e-dff2-acb5-e740",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -433,6 +429,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Bond-beast Traits",
+        "id": "wrap-228e-8710-f8c7-bf4d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "46e8-19c2-37bc-f9c4",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "e7ca-d41b-c01a-3c30",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Bond-beast Traits", "id": "ef12-8cce-e92c-bc8d", "hidden": false, "import": true, "targetId": "10c2-7624-b204-d95b", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [

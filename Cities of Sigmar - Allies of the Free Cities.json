@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "ef1b-542d-17e0-9aa1", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,30 +16,42 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Allies of the Free Cities",
-        "id": "b233-595f-31de-5237",
+        "id": "3272-47b9-c3c9-898a",
         "hidden": false,
         "import": true,
         "targetId": "777d-2643-4385-a61c",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "8175-fcbc-2c11-8b1d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "6e4b-8f36-4c05-f2d4", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Wisper",
+        "id": "72fd-2258-5bf9-aac3",
+        "hidden": false,
+        "import": true,
+        "targetId": "464a-8a86-ff52-6688",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "b652-b242-4730-1060", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "fed1-4122-1cf1-5c27", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       },
       {
         "name": "Spell Lore",
-        "id": "2b6f-0769-a449-f8de",
+        "id": "29fd-4674-92dd-89b7",
         "hidden": false,
         "import": true,
-        "targetId": "8601-1ece-fb5b-30a0",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "5c98-b5ed-2099-f536", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-0fa7-aef9-ee99-faf9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "0f0d-e1b3-1045-9273", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "ff49-1f47-320b-48ca",
+        "id": "d308-ed42-330e-2495",
         "hidden": false,
         "import": true,
-        "targetId": "0895-09ff-d914-dc60",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "169b-f7e3-6490-0f20", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-e3d5-6627-c0f7-3670",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "e610-5f49-3ec3-56a6", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Alchemite Warforger",
@@ -891,15 +903,6 @@
         "targetId": "2951-cc92-bdbe-27dc",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Regiment Unit", "id": "3b4f-caae-6da9-a7dc", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
-      },
-      {
-        "name": "Wisper",
-        "id": "72fd-2258-5bf9-aac3",
-        "hidden": false,
-        "import": true,
-        "targetId": "464a-8a86-ff52-6688",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "2580-5537-32c0-536d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       }
     ],
     "sharedSelectionEntries": [
@@ -912,17 +915,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "8c60-9a31-3fae-adcc",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "a701-6498-3008-5848",
+            "id": "65ea-07e2-5805-3e1e",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -972,6 +965,68 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-0fa7-aef9-ee99-faf9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "bfe9-0a82-d1c5-a1ea",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "39d5-6417-a7d8-dd6e",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "33f4-afba-d1e7-cc7f", "hidden": false, "import": true, "targetId": "8601-1ece-fb5b-30a0", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-e3d5-6627-c0f7-3670",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "b42f-5d37-e698-ec6a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "9c70-edc5-984a-27b2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "7428-7e58-808f-bf19", "hidden": false, "import": true, "targetId": "0895-09ff-d914-dc60", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -1105,6 +1160,7 @@
         "name": "Spell Lore",
         "id": "8601-1ece-fb5b-30a0",
         "collective": false,
+        "defaultSelectionEntryId": "e587-69ae-e1ed-c051",
         "hidden": false,
         "import": true,
         "constraints": [
@@ -1169,6 +1225,7 @@
         "name": "Prayer Lore",
         "id": "0895-09ff-d914-dc60",
         "collective": false,
+        "defaultSelectionEntryId": "6717-b791-bb86-38c7",
         "hidden": false,
         "import": true,
         "constraints": [

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "ace7-8814-f873-883f", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -20,39 +20,48 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Kharadron Overlords",
-        "id": "c83e-6343-278a-f460",
+        "id": "54a1-c1b5-3d12-3a7e",
         "hidden": false,
         "import": true,
         "targetId": "14f3-f01b-320f-76f4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "f25c-cbb2-07c2-07ab", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "49d1-5e73-9e11-6cd1", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "3cb7-6738-4e98-6631",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-6811-b66e-a62a-08e1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "3b5f-f76b-11bd-7800", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "9e55-43f7-080d-cbea",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-b2d8-1187-5499-3148",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "599e-e128-754d-eed9", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Great Endrinworks",
-        "id": "71d8-e12f-c670-2d47",
+        "id": "c8b3-4e60-e151-aa58",
         "hidden": false,
         "import": true,
-        "targetId": "ff02-4fb5-47a6-b03a",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "e92b-9419-6fc8-072f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Battle Formations",
-        "id": "0c27-93fd-8f33-fac3",
-        "hidden": false,
-        "import": true,
-        "targetId": "c0ec-dd82-55a5-d497",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "1de1-db7c-f244-0ecf", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-5574-ae77-1d8d-de22",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "d882-a31f-c54b-7065", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Artycle References",
-        "id": "0f05-04a7-f511-a5e6",
+        "id": "8189-fec4-b1ad-ec31",
         "hidden": false,
         "import": true,
-        "targetId": "f144-126f-ad96-0cf7",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "fee0-783e-b394-b63e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-e082-3885-b44a-4a60",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "ff3e-9286-4f6f-5de9", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Aether-Khemist",
@@ -335,17 +344,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "7cae-7cd4-30c0-521d",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "ddb7-e4f0-d336-37d7",
+            "id": "7aa0-363d-84ff-cc8b",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -446,6 +445,139 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "wrap-6811-b66e-a62a-08e1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "84a7-f0ee-f2c1-5fac",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "1283-9f57-e7a5-7316",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Battle Formations", "id": "a551-8937-c6e2-23be", "hidden": false, "import": true, "targetId": "c0ec-dd82-55a5-d497", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-b2d8-1187-5499-3148",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "038f-798a-5d55-cf96",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "9342-fbff-d589-9ebd",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Universal Manifestation Lore",
+            "id": "6cec-70ad-f809-eab3",
+            "hidden": false,
+            "import": true,
+            "targetId": "ac81-e308-73b1-3875",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Great Endrinworks",
+        "id": "wrap-5574-ae77-1d8d-de22",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "8ca7-c3e2-d507-37c1",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "2b9b-ce14-3894-7f86",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Great Endrinworks", "id": "2ea6-0af2-fade-b7c6", "hidden": false, "import": true, "targetId": "ff02-4fb5-47a6-b03a", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Artycle References",
+        "id": "wrap-e082-3885-b44a-4a60",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5e20-82a2-53ed-caa6",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "e440-c707-0dc7-bc2c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Artycle References", "id": "09d3-fc79-c42a-8541", "hidden": false, "import": true, "targetId": "f144-126f-ad96-0cf7", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [

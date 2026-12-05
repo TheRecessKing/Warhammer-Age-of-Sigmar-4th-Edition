@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "9d41-61c7-90e4-1a24", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,30 +16,30 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Matriarch's Mob",
-        "id": "7e1f-b9e4-6284-d09b",
+        "id": "fa7e-735e-3794-fc8a",
         "hidden": false,
         "import": true,
         "targetId": "2448-a56a-3a28-2e28",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "75ce-2cf5-8558-3c55", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Marks of the Chooser's Chosen",
-        "id": "fb9d-9ee0-a5ec-7725",
-        "hidden": false,
-        "import": true,
-        "targetId": "89a6-088e-b970-6cd5",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "7f8e-a10f-6558-815d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "0591-b5ab-7ee8-fccf", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Spell Lore",
-        "id": "9617-904e-af8d-8d9f",
+        "id": "e7a0-ac3b-7a9e-5cfd",
         "hidden": false,
         "import": true,
-        "targetId": "815b-e7a7-73cf-e199",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "600d-2a39-9f92-8298", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-2475-7daf-96de-8af0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "34f3-5420-96b5-7c71", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Marks of the Chooser's Chosen",
+        "id": "6d95-7d39-ce45-88d9",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-4381-43c0-e247-38cf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "6fc6-935e-b06e-9d46", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Ancient Ghyrochs",
@@ -178,17 +178,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "47bc-7bbd-d2f6-29a3",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "ada7-d44d-bb37-31c0",
+            "id": "0b1e-9af7-0e27-afdf",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -270,6 +260,77 @@
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-2475-7daf-96de-8af0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5387-c3d3-dd79-fca4",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "4d03-2172-ade2-4931",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "ba04-b0fc-02cb-f72c", "hidden": false, "import": true, "targetId": "815b-e7a7-73cf-e199", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Marks of the Chooser's Chosen",
+        "id": "wrap-4381-43c0-e247-38cf",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "a2cf-b5d7-2435-1d61",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "ad26-d5b6-291c-8542",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Marks of the Chooser's Chosen",
+            "id": "1bd0-f2fd-10c2-4010",
+            "hidden": false,
+            "import": true,
+            "targetId": "89a6-088e-b970-6cd5",
+            "type": "selectionEntryGroup"
           }
         ]
       }
@@ -362,6 +423,7 @@
         "name": "Spell Lore",
         "id": "815b-e7a7-73cf-e199",
         "collective": false,
+        "defaultSelectionEntryId": "1272-d3a9-697c-f990",
         "hidden": false,
         "import": true,
         "constraints": [

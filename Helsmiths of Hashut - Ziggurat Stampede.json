@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "bfec-20d6-243f-b6dc", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Ziggurat Stampede",
-        "id": "9326-ab47-12c7-a368",
+        "id": "31e2-d75f-ac49-ef2b",
         "hidden": false,
         "import": true,
         "targetId": "fd3d-cdab-cbe1-9aac",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "7e06-0976-88c7-3b9e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "c910-69e2-fd71-36a5", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Spell Lore",
-        "id": "57c2-5093-aa45-27b2",
+        "id": "a1f0-a4f9-6211-b532",
         "hidden": false,
         "import": true,
-        "targetId": "13dc-574e-f884-918c",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "0ec3-f60b-2a45-501e", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-14f3-324c-05d8-ed98",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "a0e3-6a4e-ab34-767a", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Anointed Sentinels",
@@ -256,17 +256,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "cb7b-e32d-ecfa-dde7",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "be54-118b-6132-3cca",
+            "id": "6910-736a-f4c6-172c",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -329,6 +319,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-14f3-324c-05d8-ed98",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0ad1-08f6-17c3-302a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "4a50-a29e-0d4d-c1c6",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "ae1c-b252-3c48-fec1", "hidden": false, "import": true, "targetId": "13dc-574e-f884-918c", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -454,6 +475,7 @@
         "name": "Spell Lore",
         "id": "13dc-574e-f884-918c",
         "collective": false,
+        "defaultSelectionEntryId": "b489-8149-f95d-734d",
         "hidden": false,
         "import": true,
         "constraints": [

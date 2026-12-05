@@ -3,223 +3,213 @@
     "name": "Fyreslayers",
     "id": "78b3-5e25-01ff-ab29",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "d10c-ee3f-f0af-8eac",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": true
-      },
-      {
-        "id": "c73c-1124-0bd9-c4de",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": true
-      },
-      {
-        "id": "15da-a856-9b48-d545",
-        "name": "Fyreslayers - Library",
-        "targetId": "bb97-441c-54b6-43cb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "ab84-2611-a913-55e9",
-        "name": "۞ Regiments of Renown",
-        "targetId": "8918-bd44-e80c-b168",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "50cd-5429-c924-a775",
-        "name": "✦ Path to Glory - Ascension",
-        "targetId": "d1b3-d1b4-0a83-0f2c",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "69dc-456c-471a-5442",
-        "name": "✦ Path to Glory - Blighted Wilds",
-        "targetId": "04c7-c4c0-86ff-0e76",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "315c-5014-de3a-5cd7",
-        "name": "✦ Path to Glory - Ravaged Coast",
-        "targetId": "9449-158c-1315-ceb9",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
-    ],
-    "sharedSelectionEntries": [
-      {
-        "id": "f5eb-e27b-9bcc-5a9c",
-        "name": "Battle Traits: Fyreslayers",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "8b1e-62ba-fa24-e42d",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          },
-          {
-            "id": "677b-62f0-06d6-e4b7",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ],
-        "profiles": [
-          {
-            "id": "ac24-dae7-87b8-b108",
-            "name": "Fyreslayers Battle Traits",
-            "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
-            "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
-              {
-                "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate Battle Traits for Fyreslayers."
-              }
-            ]
-          }
-        ]
-      }
+      {"name": "Rules", "id": "d10c-ee3f-f0af-8eac", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "c73c-1124-0bd9-c4de", "importRootEntries": true, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Fyreslayers - Library", "id": "15da-a856-9b48-d545", "importRootEntries": false, "targetId": "bb97-441c-54b6-43cb", "type": "catalogue"},
+      {"name": "۞ Regiments of Renown", "id": "ab84-2611-a913-55e9", "importRootEntries": false, "targetId": "8918-bd44-e80c-b168", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ascension", "id": "50cd-5429-c924-a775", "importRootEntries": false, "targetId": "d1b3-d1b4-0a83-0f2c", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Blighted Wilds", "id": "69dc-456c-471a-5442", "importRootEntries": false, "targetId": "04c7-c4c0-86ff-0e76", "type": "catalogue"},
+      {"name": "✦ Path to Glory - Ravaged Coast", "id": "315c-5014-de3a-5cd7", "importRootEntries": false, "targetId": "9449-158c-1315-ceb9", "type": "catalogue"}
     ],
     "entryLinks": [
       {
-        "id": "cc93-2540-c8b6-c62a",
         "name": "Battle Traits: Fyreslayers",
+        "id": "c573-228f-aa3c-ef5c",
         "hidden": false,
         "import": true,
         "targetId": "f5eb-e27b-9bcc-5a9c",
         "type": "selectionEntry",
-        "categoryLinks": [
+        "categoryLinks": [{"name": "Reference", "id": "944e-451c-0995-a4ba", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "21d2-b821-7bfc-555a",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-d90d-2e07-c5bb-a2ce",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "7c7b-b6a5-4b73-7a2a", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "795d-ee21-ba73-88c7",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-76a8-c845-7926-0513",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "cfc5-b403-c196-f9e8", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Battle Traits: Fyreslayers",
+        "id": "f5eb-e27b-9bcc-5a9c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
           {
-            "id": "8981-4984-9a9e-4d66",
-            "name": "Configuration",
+            "id": "e303-83bb-3483-28ac",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Fyreslayers Battle Traits",
+            "id": "ac24-dae7-87b8-b108",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Populate Battle Traits for Fyreslayers.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
           }
         ]
       },
       {
-        "id": "200f-8fbc-6c58-7a70",
         "name": "Battle Formation",
+        "id": "wrap-d90d-2e07-c5bb-a2ce",
+        "collective": false,
         "hidden": false,
         "import": true,
-        "targetId": "e3c2-a7b3-2c93-1f07",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [
+        "type": "upgrade",
+        "constraints": [
           {
-            "id": "8023-2b63-b2cb-fe00",
-            "name": "Configuration",
+            "id": "f055-a12e-d5c4-982b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "97fe-919c-e148-b5db",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Battle Formation", "id": "9762-c0e6-beb8-7f13", "hidden": false, "import": true, "targetId": "e3c2-a7b3-2c93-1f07", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-76a8-c845-7926-0513",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "7444-b0a3-3161-0f97",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "ca45-6e95-6570-72b8",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Universal Manifestation Lore",
+            "id": "c472-5bca-0c0b-0a80",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "targetId": "ac81-e308-73b1-3875",
+            "type": "selectionEntryGroup"
           }
         ]
       }
     ],
     "sharedSelectionEntryGroups": [
       {
-        "id": "e3c2-a7b3-2c93-1f07",
         "name": "Battle Formation",
-        "hidden": false,
+        "id": "e3c2-a7b3-2c93-1f07",
         "collective": false,
+        "hidden": false,
         "import": true,
         "constraints": [
           {
             "id": "6509-9979-b693-e750",
-            "type": "max",
-            "value": 1,
             "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "parent",
             "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
+            "type": "max",
+            "value": 1
           },
           {
             "id": "3572-70e6-c67d-e853",
-            "type": "min",
-            "value": 1,
             "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "parent",
             "shared": true,
-            "includeChildForces": false,
-            "includeChildSelections": false
+            "type": "min",
+            "value": 1
           },
           {
             "id": "a69b-0c0c-ddcf-4f19",
-            "type": "max",
-            "value": 1,
             "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
             "scope": "roster",
             "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
+            "type": "max",
+            "value": 1
           }
         ],
         "selectionEntries": [
           {
-            "id": "14ee-f27c-9154-e7f5",
             "name": "Fyreslayers Battle Formation (Placeholder)",
-            "type": "upgrade",
-            "hidden": false,
+            "id": "14ee-f27c-9154-e7f5",
             "collective": false,
+            "hidden": false,
             "import": true,
-            "costs": [
-              {
-                "name": "pts",
-                "typeId": "df1c-9cfa-2ada-6b99",
-                "value": 0
-              }
-            ],
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
             "profiles": [
               {
-                "id": "4546-5028-323a-84df",
                 "name": "Fyreslayers Battle Formation (Placeholder)",
+                "id": "4546-5028-323a-84df",
                 "hidden": false,
                 "typeId": "0f83-b827-0d7c-0997",
                 "typeName": "Ability (Passive)",
                 "characteristics": [
-                  {
-                    "name": "Keywords",
-                    "typeId": "7d47-42fb-682d-b9a3",
-                    "$text": "-"
-                  },
-                  {
-                    "name": "Effect",
-                    "typeId": "6966-e542-1f6d-1e32",
-                    "$text": "Replace with Fyreslayers Battle Formations."
-                  }
+                  {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+                  {"name": "Effect", "$text": "Replace with Fyreslayers Battle Formations.", "typeId": "6966-e542-1f6d-1e32"}
                 ]
               }
             ]

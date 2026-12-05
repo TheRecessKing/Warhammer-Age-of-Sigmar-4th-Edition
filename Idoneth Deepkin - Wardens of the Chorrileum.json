@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "4954-7c8b-8a0b-547f", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,30 +16,12 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Wardens of the Chorrileum",
-        "id": "67ec-a4fc-b358-3609",
+        "id": "81b7-29fc-5ad6-d15c",
         "hidden": false,
         "import": true,
         "targetId": "ebf6-bae2-511e-32e5",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "680c-aeb7-856c-f4e5", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "22a2-2691-468e-a1a9",
-        "hidden": false,
-        "import": true,
-        "targetId": "6a67-8873-a668-7b13",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "8374-0b75-1279-288f", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "dada-83ce-98ed-9a3a",
-        "hidden": false,
-        "import": true,
-        "targetId": "e497-fd1d-fe23-1f5c",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "5837-574f-f479-3322", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "9567-2fbe-8ff8-df28", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Abyssal Tendril",
@@ -48,7 +30,40 @@
         "import": true,
         "targetId": "4d81-a98f-310d-3327",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "4c22-1e84-91e3-97e2", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [
+          {"name": "Reference", "id": "91a8-4759-f5e1-ce47", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "ffdc-d539-a43c-31fd", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Incarnate of the Deep",
+        "id": "ad8f-6509-ca25-533a",
+        "hidden": false,
+        "import": true,
+        "targetId": "14e2-2862-a197-9738",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "4db3-f088-98ff-91a5", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "93a2-9b67-7c3a-1442", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "44a6-2c52-4c03-513c",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-f33b-17b1-ee53-6335",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "0a29-1f5c-e4fa-373e", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "d177-bf1b-8e03-1370",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-fd6d-b623-1fbe-d924",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "f375-8f4e-1a65-33be", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Akhelian Allopex",
@@ -192,15 +207,6 @@
         ]
       },
       {
-        "name": "Incarnate of the Deep",
-        "id": "ad8f-6509-ca25-533a",
-        "hidden": false,
-        "import": true,
-        "targetId": "14e2-2862-a197-9738",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "0a4f-549a-d74e-f888", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Isharann Soulrender",
         "id": "67ba-8d9f-374f-4f23",
         "hidden": false,
@@ -339,17 +345,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "d50b-c02f-b66d-6d87",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "3256-5ae2-b53f-d494",
+            "id": "d3e8-e4e0-420c-d869",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -437,6 +433,68 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-f33b-17b1-ee53-6335",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "b6ba-2984-eb3b-d5a2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "e445-36cd-94be-1c32",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Manifestation Lore", "id": "dbe9-e452-c55a-71a6", "hidden": false, "import": true, "targetId": "e497-fd1d-fe23-1f5c", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-fd6d-b623-1fbe-d924",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "3893-592a-ed5b-4eba",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "dddb-88cb-442b-a887",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "1413-46d9-4e6b-8ee9", "hidden": false, "import": true, "targetId": "6a67-8873-a668-7b13", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -562,6 +620,7 @@
         "name": "Spell Lore",
         "id": "6a67-8873-a668-7b13",
         "collective": false,
+        "defaultSelectionEntryId": "4af9-f963-1be4-d7f5",
         "hidden": false,
         "import": true,
         "constraints": [

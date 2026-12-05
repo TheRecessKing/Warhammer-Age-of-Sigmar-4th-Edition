@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "845d-958a-d43b-95b0", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: The Gardeners of Nurgle",
-        "id": "5323-a8e1-eba5-4a5c",
+        "id": "7283-a55c-e248-b4e4",
         "hidden": false,
         "import": true,
         "targetId": "cb58-b9c3-17c5-054e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "ab1c-00a1-134a-c79d", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "de28-e4af-f086-ae95", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Spell Lore",
-        "id": "b3f5-280e-5d94-e398",
+        "id": "93e9-47aa-110e-957b",
         "hidden": false,
         "import": true,
-        "targetId": "0e18-b8f5-2eb4-c681",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "776f-c8c9-a946-b928", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-8191-1df4-1ba5-5d12",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "0322-b1fe-9b84-bf71", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Beast of Nurgle",
@@ -448,17 +448,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "3066-66da-889e-f328",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "95fc-a4f3-013f-ad49",
+            "id": "5060-6d61-98ec-706a",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -572,6 +562,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-8191-1df4-1ba5-5d12",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "e776-e63e-a482-91de",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "eda8-dcb0-b582-794c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "16e1-6bb3-0c82-12b5", "hidden": false, "import": true, "targetId": "0e18-b8f5-2eb4-c681", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -697,6 +718,7 @@
         "name": "Spell Lore",
         "id": "0e18-b8f5-2eb4-c681",
         "collective": false,
+        "defaultSelectionEntryId": "9c80-ae7d-5c9b-bca7",
         "hidden": false,
         "import": true,
         "constraints": [

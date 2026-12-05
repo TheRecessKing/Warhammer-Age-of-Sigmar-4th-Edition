@@ -3,7 +3,7 @@
     "name": "Warhammer AoS 4th Edition",
     "id": "sys-d02e-06f1-7615-b586",
     "battleScribeVersion": "2.03",
-    "revision": 2,
+    "revision": 3,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Configuration", "id": "1e79-e99a-a7eb-9519", "hidden": false},
@@ -201,88 +201,29 @@
       {"name": "VANGUARD-PALLADORS", "id": "e86c-4f30-91fb-71a5", "hidden": false},
       {"name": "REVENANT", "id": "cff5-552a-28a6-aa0a", "hidden": false},
       {"name": "KURNOTHI", "id": "7145-443c-bf6b-c8c4", "hidden": false},
-      {"name": "FOREST ELDER", "id": "7248-f0c2-74fb-0271", "hidden": false}
+      {"name": "FOREST ELDER", "id": "7248-f0c2-74fb-0271", "hidden": false},
+      {"name": "Reference", "id": "b752-1c67-8e61-22ab", "hidden": false},
+      {"name": "Army Composition", "id": "a063-ca88-7375-4cfe", "hidden": false}
     ],
     "costTypes": [{"name": "pts", "id": "df1c-9cfa-2ada-6b99", "defaultCostLimit": 2000, "hidden": false}],
     "forceEntries": [
       {
-        "name": "General's Regiment",
-        "id": "4fb5-780c-72d8-fc8f",
+        "name": "✦ General's Handbook 2026-27",
+        "id": "9dd6-51af-9577-0116",
+        "childForcesLabel": "Regiments and Auxiliary",
         "hidden": false,
         "categoryLinks": [
-          {"name": "Configuration", "id": "7636-91de-4488-d637", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
-          {
-            "name": "Regiment Leader",
-            "id": "b1a4-bf12-39a4-5701",
-            "hidden": false,
-            "targetId": "02d8-e80a-f6c3-f41c",
-            "constraints": [
-              {
-                "id": "7aab-4212-9021-83d7",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "4e02-7c61-e64a-622e",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "name": "Regiment Unit",
-            "id": "3ee9-f2a8-85ff-97fd",
-            "hidden": false,
-            "targetId": "4c2f-b865-eed3-531c",
-            "constraints": [
-              {
-                "id": "8c5e-fed3-06c5-883c",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "max",
-                "value": 4
-              }
-            ]
-          },
-          {
-            "name": "Regimental Option (Sub-Hero)",
-            "id": "b4e8-21f2-2587-a61b",
-            "hidden": false,
-            "targetId": "4e85-ff7e-a832-726a",
-            "constraints": [
-              {
-                "id": "6c17-b72d-48bf-1f89",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          },
+          {"name": "Configuration", "id": "ea55-8f51-80a4-984e", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "d5ee-40a0-2489-b60d", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "18a2-be7e-5662-27b0", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
           {
             "name": "Faction Terrain",
-            "id": "0959-924f-7083-72c7",
+            "id": "004c-6a12-b6d8-fcf9",
             "hidden": false,
             "targetId": "73f1-dd31-f3d3-99f6",
             "constraints": [
               {
-                "id": "a23f-b27c-fa5e-e0fc",
+                "id": "1757-1634-7301-082f",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -296,17 +237,7 @@
         ],
         "constraints": [
           {
-            "id": "1f23-cef1-4a97-09c4",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "9abf-eca4-d88a-409e",
+            "id": "f777-1331-f07d-e252",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -315,135 +246,188 @@
             "type": "max",
             "value": 1
           }
-        ]
-      },
-      {
-        "name": "Regiment",
-        "id": "9606-5c03-f18b-772f",
-        "hidden": false,
-        "categoryLinks": [
+        ],
+        "forceEntries": [
           {
-            "name": "Regiment Leader",
-            "id": "c2d7-90a0-e655-a33a",
+            "name": "Regiment",
+            "id": "f497-dfa8-fe5f-2668",
             "hidden": false,
-            "targetId": "02d8-e80a-f6c3-f41c",
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "80ac-e1d3-84b7-e864",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "51b5-1f86-45b1-0fb9",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "19d3-6b5f-16d8-84ca",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "c95d-e228-e5d6-2616",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "3c05-8862-7860-12aa",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "26c4-b757-c9af-08d0",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "a78a-bee4-c55e-2945",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
             "constraints": [
               {
-                "id": "437f-c37b-7d2e-7ce6",
+                "id": "b696-8ac2-ed9d-4a0a",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
-                "scope": "force",
+                "scope": "parent",
                 "shared": true,
                 "type": "min",
                 "value": 1
               },
               {
-                "id": "8f0e-95bf-4469-9b6a",
+                "id": "8dcf-4bf5-e316-e06f",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
-                "scope": "force",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "a469-9969-0532-3bd1",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "fe51-9d73-517e-2cd9", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "4377-fab9-a044-210a", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "5f55-130f-1d27-8153",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
                 "shared": true,
                 "type": "max",
                 "value": 1
               }
             ]
           },
-          {
-            "name": "Regiment Unit",
-            "id": "7d13-2ec8-03b1-7215",
-            "hidden": false,
-            "targetId": "4c2f-b865-eed3-531c",
-            "constraints": [
-              {
-                "id": "ee0a-a185-cd81-e0c1",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "max",
-                "value": 3
-              }
-            ]
-          },
-          {
-            "name": "Regimental Option (Sub-Hero)",
-            "id": "ba43-6856-93db-b1aa",
-            "hidden": false,
-            "targetId": "4e85-ff7e-a832-726a",
-            "constraints": [
-              {
-                "id": "e4c8-e3d5-9f2b-4866",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "constraints": [
-          {
-            "id": "d088-d5f5-7359-bbbc",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 4
-          }
-        ]
-      },
-      {
-        "name": "Auxiliary Units",
-        "id": "b965-0c58-2a43-6724",
-        "hidden": false,
-        "categoryLinks": [
-          {"name": "Regiment Leader", "id": "cf75-3776-ca98-0a87", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
-          {"name": "Regiment Unit", "id": "6d87-8b0d-9369-0198", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
-        ],
-        "constraints": [
-          {
-            "id": "f0e1-fe43-6c4c-7c78",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ]
-      },
-      {
-        "name": "Regiment of Renown",
-        "id": "86f2-4915-0fd4-e936",
-        "hidden": false,
-        "categoryLinks": [
           {
             "name": "Regiment of Renown",
-            "id": "d744-39ea-6c55-433d",
+            "id": "446b-8956-329b-721f",
             "hidden": false,
-            "targetId": "8a92-4ba8-18b5-8a87",
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "0da9-a9ff-f7de-5c3d",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "3c64-9494-5a1e-f131",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "f4ed-9f03-2692-420b",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
             "constraints": [
               {
-                "id": "d4cb-ddf0-2119-e3aa",
+                "id": "b3ad-84d2-b34e-da9d",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
-                "scope": "force",
+                "scope": "parent",
                 "shared": true,
-                "type": "min",
+                "type": "max",
                 "value": 1
-              },
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Path to Glory: Blighted Wilds",
+        "id": "a2bf-4ae9-50e8-2a80",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "bd11-a6ff-e1c1-5f85", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "9986-8ef7-3ede-bd1e", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "6d25-c616-d547-2051", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "7f92-79ac-3eeb-bd2a",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
               {
-                "id": "b720-747d-8cff-a9ba",
+                "id": "1e80-5e46-10ed-1ba0",
                 "field": "selections",
                 "includeChildForces": false,
                 "includeChildSelections": true,
@@ -457,7 +441,7 @@
         ],
         "constraints": [
           {
-            "id": "c412-e45b-9a4a-01bd",
+            "id": "0ed2-9a7b-3da0-5ab2",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -465,6 +449,1189 @@
             "shared": true,
             "type": "max",
             "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "8298-14e0-2c56-2789",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "3398-7903-807b-5b2f",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "d517-889f-d73c-e40c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "1c52-98b4-dda1-ee21",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "5f81-3228-d575-d846",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "c2d0-1809-07b7-181c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "c4ff-81f9-389c-c27c",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "1806-d2fb-bcdf-3e22",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "efba-bb9e-392c-fbdd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d9ba-f204-0ffb-7602",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "438f-6e77-eda5-1f03",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "7748-a1b1-8bb6-da7d", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "d616-db38-69ac-4786", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "74d7-d595-9eae-30ff",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "0af1-b65e-fe75-b7ab",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "c421-4a05-a32d-9b10",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "acfc-403f-a432-8d7f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "6e38-0b3a-8dc5-a5ba",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "a11c-2560-ec2e-6c6b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General's Handbook 2024-25",
+        "id": "da1a-fee0-f6cd-4817",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "56a4-07d4-ab89-0058", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "db04-0b01-5807-65c0", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "85ba-b594-840f-5d7d", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "ed99-a86e-b8d4-1e26",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
+              {
+                "id": "6e05-188b-98ad-195d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "8188-7de1-a132-9d91",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "867f-2b0c-923d-b774",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "fa3b-1134-2122-c7c8",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "4e84-897b-b7cf-f228",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "b048-cc49-0eca-2e9d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "dc23-589b-2b5d-cd9f",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "c49b-3f49-c351-6a0b",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "6937-bb21-498c-6607",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "6be8-fd04-c30b-a074",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "0742-e052-441a-57f5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "4d19-4cac-c624-2784",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "282f-e4c8-9ff8-7f5c",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "e979-e9e8-a7df-3af8", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "c1b6-7ca6-ff10-b1d6", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "9bcc-2a85-33e3-985c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "0910-0d59-4681-cac3",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "b406-9812-1ff0-afad",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "7cf6-a322-14bc-dbd4",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "2e82-1384-d87c-b160",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "4487-8a33-ae75-6538",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "General's Handbook 2025-26",
+        "id": "9abd-6f4d-f571-6231",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "1f15-9577-7031-3e69", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "f68a-34c7-1d3f-c3d5", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "be9c-78d4-5a0c-8035", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "10a8-cc06-2086-94b9",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
+              {
+                "id": "cbd9-2791-18cb-6836",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "57b8-47b7-08a2-8496",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "b3cc-73c2-51ca-0478",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "a1ca-f497-012f-0f2f",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "cc5d-acfb-3a22-0ecf",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "4d61-4fc6-f729-1787",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "25e7-6a6d-d29c-79dd",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "2122-cfb9-c1bf-327e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "b0f5-34ce-cd5e-4925",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "8e2f-db1c-878f-f815",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "e211-9e0e-3a54-ed07",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "0cd8-fff4-809a-cfaf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "970c-6b35-ca14-591f",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "03f5-ac8f-a698-2f5d", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "ea58-1ac4-3738-56a4", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "22cb-7b16-3dbe-cc8a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "f906-8a28-c5f8-9642",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "40fd-4005-82b2-997b",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "f896-eba9-64dd-733b",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "1705-f4c6-377c-b9c3",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "2032-26e6-b558-fb23",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Path to Glory: Ravaged Coast",
+        "id": "da4e-a2d6-2330-30af",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "285f-5332-b03b-9aeb", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "1230-c453-31f2-d04c", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "3930-f0d7-ef14-a012", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "9de0-3d5c-cdeb-123d",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
+              {
+                "id": "3bb2-f7b8-bc44-5181",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "75ee-64a5-b720-01db",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "a748-634f-aa9f-95ea",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "b68b-6e91-1617-995c",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "fa51-f56c-21e4-2e9c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "a86c-b7cc-47fe-d985",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "4b0d-33ff-e94d-c25e",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "b1a1-d127-2272-805c",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "421d-005b-3b72-d94a",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "be20-5a16-964d-6afd",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "a602-cd85-ccce-0a9b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "58b4-b604-b4ad-efa6",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "313b-f16c-70d6-dd9c",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "bf6c-076f-115a-9ce6", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "f369-36bc-bfc1-ced9", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "cfc3-2ff5-aaaa-bb14",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "4d84-c0e7-c2d2-1372",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "7120-a099-6424-1515",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "a82a-66f5-8f6e-fe0a",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "bf00-550f-ad7b-26b5",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "5a0f-ecc8-de41-9e60",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Path to Glory: Ascension",
+        "id": "be9b-ef2c-4569-bc68",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "fac9-a383-bb4f-03b8", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "de87-b6ff-1b47-d3e9", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "045f-2c0d-fef1-a904", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "20af-a6ae-54ee-9fbe",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
+              {
+                "id": "3f9a-a366-7f42-fe3c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "289d-7a6c-8441-d1b8",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "1960-27cf-1d2b-77e3",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "46e7-6f77-db10-ba81",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "095c-fe02-6d64-6d6d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "3c06-55af-b9ef-8242",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "addc-4814-5ee0-67c7",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "6843-bf6a-f9ef-687a",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "0b7a-89f8-7fed-4eef",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "0841-e0f1-10ae-1c37",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "8b43-f859-c46f-6c6d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "c82d-6455-eb11-b8ac",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "a31c-9f9c-9aa1-4faf",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "3a7a-2067-9fbf-8ee5", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "5c49-6525-15aa-8e81", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "5608-e763-47cf-e5ac",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "cec7-5665-58fa-9155",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "1520-3050-42b4-a91b",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "2baa-3d7b-a080-ab56",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "dc00-ca54-116b-9f98",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "6d6f-db05-e5ed-284d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Path to Glory: Freeform [UNOFFICIAL]",
+        "id": "9fe8-9f09-bac1-4073",
+        "childForcesLabel": "Regiments and Auxiliary",
+        "hidden": false,
+        "categoryLinks": [
+          {"name": "Configuration", "id": "352b-fa6a-3ee0-d748", "hidden": false, "targetId": "1e79-e99a-a7eb-9519"},
+          {"name": "Reference", "id": "e18a-e173-0a42-a9e2", "hidden": false, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "Army Composition", "id": "8c17-b1d3-dbf8-6de4", "hidden": false, "targetId": "a063-ca88-7375-4cfe"},
+          {
+            "name": "Faction Terrain",
+            "id": "eceb-e257-a19e-7cb3",
+            "hidden": false,
+            "targetId": "73f1-dd31-f3d3-99f6",
+            "constraints": [
+              {
+                "id": "e3e4-43c7-b793-d19b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "constraints": [
+          {
+            "id": "85f9-3ddf-689c-6f75",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "forceEntries": [
+          {
+            "name": "Regiment",
+            "id": "02dc-4428-3a7c-3f3a",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment Leader",
+                "id": "5719-7161-621e-dc10",
+                "hidden": false,
+                "targetId": "02d8-e80a-f6c3-f41c",
+                "constraints": [
+                  {
+                    "id": "d827-eb41-4ae7-19a3",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "8795-5963-ea4e-971d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "name": "Regiment Unit",
+                "id": "a73c-47d7-2179-ec99",
+                "hidden": false,
+                "targetId": "4c2f-b865-eed3-531c",
+                "constraints": [
+                  {
+                    "id": "da6d-915e-5a58-1ae8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 4
+                  }
+                ]
+              },
+              {
+                "name": "Regimental Option (Sub-Hero)",
+                "id": "0127-e8c3-ad28-3c18",
+                "hidden": false,
+                "targetId": "4e85-ff7e-a832-726a",
+                "constraints": [
+                  {
+                    "id": "1597-3989-fb57-cde4",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "51ea-42e0-df29-b5ea",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "2066-4c27-3fe6-545c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 99
+              }
+            ]
+          },
+          {
+            "name": "Auxiliary Units",
+            "id": "bd4f-bfe3-9ad0-b95d",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Regiment Leader", "id": "ec17-27e7-9cde-5fa2", "hidden": false, "targetId": "02d8-e80a-f6c3-f41c"},
+              {"name": "Regiment Unit", "id": "ef8c-0c29-2c94-f689", "hidden": false, "targetId": "4c2f-b865-eed3-531c"}
+            ],
+            "constraints": [
+              {
+                "id": "ea50-8f9e-1155-2859",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Regiment of Renown",
+            "id": "1ff8-bd98-569c-094b",
+            "hidden": false,
+            "categoryLinks": [
+              {
+                "name": "Regiment of Renown",
+                "id": "46e4-b468-ccf5-a664",
+                "hidden": false,
+                "targetId": "8a92-4ba8-18b5-8a87",
+                "constraints": [
+                  {
+                    "id": "bb2b-68dc-8919-c811",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "ae38-5a38-6630-f2bc",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "59fe-17f5-7dfa-6edb",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
           }
         ]
       }

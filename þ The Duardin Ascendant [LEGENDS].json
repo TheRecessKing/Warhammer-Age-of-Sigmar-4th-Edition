@@ -3,116 +3,60 @@
     "name": "þ The Duardin Ascendant [LEGENDS]",
     "id": "49d2-3a7d-6b07-0987",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "3d9e-04c0-9ccf-55a7",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "675e-124b-52b7-bfc1",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "2476-d933-c585-0cf5",
-        "name": "Cities of Sigmar - Library",
-        "targetId": "5369-5164-6695-2939",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "ef2f-2985-fe28-8ace",
-        "name": "Kharadron Overlords - Library",
-        "targetId": "0782-ad46-8649-8ca7",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "c242-e923-a279-b137",
-        "name": "Khazalite Holds - Library",
-        "targetId": "4ea6-3951-b0b7-ec8d",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
-    ],
-    "sharedSelectionEntries": [
-      {
-        "id": "e582-332f-ab64-08e9",
-        "name": "Shared Rules: þ The Duardin Ascendant [LEGENDS]",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "e98f-c81c-1dfe-e978",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          },
-          {
-            "id": "6ae1-8fc5-4ff6-d16c",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ],
-        "profiles": [
-          {
-            "id": "a76b-e0e1-0512-847e",
-            "name": "þ The Duardin Ascendant [LEGENDS] Battle Traits",
-            "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
-            "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
-              {
-                "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate shared Army of Renown Battle Traits for þ The Duardin Ascendant [LEGENDS]."
-              }
-            ]
-          }
-        ]
-      }
+      {"name": "Rules", "id": "3d9e-04c0-9ccf-55a7", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "675e-124b-52b7-bfc1", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Cities of Sigmar - Library", "id": "2476-d933-c585-0cf5", "importRootEntries": false, "targetId": "5369-5164-6695-2939", "type": "catalogue"},
+      {"name": "Kharadron Overlords - Library", "id": "ef2f-2985-fe28-8ace", "importRootEntries": false, "targetId": "0782-ad46-8649-8ca7", "type": "catalogue"},
+      {"name": "Khazalite Holds - Library", "id": "c242-e923-a279-b137", "importRootEntries": false, "targetId": "4ea6-3951-b0b7-ec8d", "type": "catalogue"}
     ],
     "entryLinks": [
       {
-        "id": "1f05-dd64-e532-8b56",
         "name": "Shared Rules: þ The Duardin Ascendant [LEGENDS]",
+        "id": "1f05-dd64-e532-8b56",
         "hidden": false,
         "import": true,
         "targetId": "e582-332f-ab64-08e9",
         "type": "selectionEntry",
-        "categoryLinks": [
+        "categoryLinks": [{"name": "Reference", "id": "6280-ef73-a397-547d", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Shared Rules: þ The Duardin Ascendant [LEGENDS]",
+        "id": "e582-332f-ab64-08e9",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
           {
-            "id": "94d7-1b91-9670-264e",
-            "name": "Configuration",
+            "id": "71e8-54c6-6f4a-71e8",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "þ The Duardin Ascendant [LEGENDS] Battle Traits",
+            "id": "a76b-e0e1-0512-847e",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Populate shared Army of Renown Battle Traits for þ The Duardin Ascendant [LEGENDS].", "typeId": "6966-e542-1f6d-1e32"}
+            ]
           }
         ]
       }

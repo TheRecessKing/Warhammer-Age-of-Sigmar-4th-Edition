@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "48e1-001f-19c0-9a0b", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Ruination Brotherhood",
-        "id": "eee6-b14d-7bbb-398b",
+        "id": "8057-e22d-9634-c9c2",
         "hidden": false,
         "import": true,
         "targetId": "5e29-d14c-15ec-79bb",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "4ec2-ed50-f045-b5f1", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "816c-092b-2900-7787", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "440e-915a-7438-26d6",
+        "id": "0b2f-c4d7-4265-68ac",
         "hidden": false,
         "import": true,
-        "targetId": "02f4-caa1-4fc6-a085",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "8710-56d7-a82f-9910", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-2c5e-6f8f-52b6-afa4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "522b-35b0-1f02-a250", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Iridan the Witness",
@@ -133,17 +133,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "921a-2ba1-5f3f-5ecd",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "f013-2ad5-2149-145a",
+            "id": "ebbf-29a7-5974-4e88",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -227,6 +217,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-2c5e-6f8f-52b6-afa4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "14ca-4998-79ec-8c66",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "cd48-214f-cdba-6616",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "2a24-4fc4-8d3f-44cb", "hidden": false, "import": true, "targetId": "02f4-caa1-4fc6-a085", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -348,6 +369,7 @@
         "name": "Prayer Lore",
         "id": "02f4-caa1-4fc6-a085",
         "collective": false,
+        "defaultSelectionEntryId": "1171-bec6-41f3-f9cc",
         "hidden": false,
         "import": true,
         "constraints": [

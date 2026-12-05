@@ -3,116 +3,60 @@
     "name": "þ Big Waaagh!",
     "id": "cab1-c7e0-902c-35ac",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "91ed-12d1-24eb-ef1c",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "1148-eb86-4ffa-446a",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "57d0-6fff-566d-4914",
-        "name": "Orruk Warclans - Library",
-        "targetId": "30d2-f9d4-5e64-d03d",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "699e-cb0d-a3d2-b7dd",
-        "name": "Ironjawz - Library",
-        "targetId": "7a76-10ff-b3b2-1dfb",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "7631-c65b-a06f-5db3",
-        "name": "Kruleboyz - Library",
-        "targetId": "0380-505d-52cf-14ba",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
-    ],
-    "sharedSelectionEntries": [
-      {
-        "id": "7d79-f2cb-73e4-4f7e",
-        "name": "Shared Rules: þ Big Waaagh!",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "f5ad-30a4-b9f8-a4a9",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          },
-          {
-            "id": "36bc-3dd8-a4c1-2779",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ],
-        "profiles": [
-          {
-            "id": "af71-00de-46f8-6fb8",
-            "name": "þ Big Waaagh! Battle Traits",
-            "hidden": false,
-            "typeId": "0f83-b827-0d7c-0997",
-            "typeName": "Ability (Passive)",
-            "characteristics": [
-              {
-                "name": "Keywords",
-                "typeId": "7d47-42fb-682d-b9a3",
-                "$text": "-"
-              },
-              {
-                "name": "Effect",
-                "typeId": "6966-e542-1f6d-1e32",
-                "$text": "Populate shared Army of Renown Battle Traits for þ Big Waaagh!."
-              }
-            ]
-          }
-        ]
-      }
+      {"name": "Rules", "id": "91ed-12d1-24eb-ef1c", "importRootEntries": false, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "1148-eb86-4ffa-446a", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "Orruk Warclans - Library", "id": "57d0-6fff-566d-4914", "importRootEntries": false, "targetId": "30d2-f9d4-5e64-d03d", "type": "catalogue"},
+      {"name": "Ironjawz - Library", "id": "699e-cb0d-a3d2-b7dd", "importRootEntries": false, "targetId": "7a76-10ff-b3b2-1dfb", "type": "catalogue"},
+      {"name": "Kruleboyz - Library", "id": "7631-c65b-a06f-5db3", "importRootEntries": false, "targetId": "0380-505d-52cf-14ba", "type": "catalogue"}
     ],
     "entryLinks": [
       {
-        "id": "5fc2-e7c0-0b6a-b85a",
         "name": "Shared Rules: þ Big Waaagh!",
+        "id": "5fc2-e7c0-0b6a-b85a",
         "hidden": false,
         "import": true,
         "targetId": "7d79-f2cb-73e4-4f7e",
         "type": "selectionEntry",
-        "categoryLinks": [
+        "categoryLinks": [{"name": "Reference", "id": "53f6-4a14-5488-7cc9", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Shared Rules: þ Big Waaagh!",
+        "id": "7d79-f2cb-73e4-4f7e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
           {
-            "id": "609d-0dfe-0416-8e33",
-            "name": "Configuration",
+            "id": "7702-c793-798b-5880",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "þ Big Waaagh! Battle Traits",
+            "id": "af71-00de-46f8-6fb8",
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Populate shared Army of Renown Battle Traits for þ Big Waaagh!.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
           }
         ]
       }

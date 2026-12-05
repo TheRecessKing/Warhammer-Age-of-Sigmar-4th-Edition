@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "be7b-d9a8-74b1-64c8", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -20,48 +20,57 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Helsmiths of Hashut",
-        "id": "9419-1c02-1786-a88f",
+        "id": "cc5d-bc55-9650-ead4",
         "hidden": false,
         "import": true,
         "targetId": "13fa-d5b1-bad9-6610",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "38bf-c84d-e954-455c", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "d08f-3c1b-b41f-e1a7", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "ce8a-ae91-d74e-adce",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-1129-b679-d40c-4ac2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "58ef-d7b4-1e53-23cb", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "e456-a0b7-a501-fa02",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-df3b-afaa-8143-2ea6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "053f-3886-bd84-89c8", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Spell Lore",
-        "id": "ce46-7c96-d162-f73c",
+        "id": "5994-d673-effa-f4ad",
         "hidden": false,
         "import": true,
-        "targetId": "4fdb-039e-7d42-4a0d",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "d578-0238-70a7-b399", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Battle Formations",
-        "id": "d41a-d2c7-204b-0a75",
-        "hidden": false,
-        "import": true,
-        "targetId": "e261-8f02-9181-e460",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "7b94-4fa1-6002-b096", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-fa64-6ae0-30d3-c057",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "4a84-b7b0-1bb3-c332", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "e61a-8592-7f7f-eb38",
+        "id": "12c0-fef5-0e43-31f7",
         "hidden": false,
         "import": true,
-        "targetId": "70ab-a956-52bb-6b90",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "aa94-a558-b155-f871", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-e76c-9736-2c6e-e8e3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "7374-70dc-ddf6-8142", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Accursed Devices",
-        "id": "e3d9-e083-c33c-7591",
+        "id": "4199-9a42-784f-a0e3",
         "hidden": false,
         "import": true,
-        "targetId": "0f2a-5b47-384a-a30c",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "f532-73b2-5ca6-b678", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-f39c-87ea-9c53-14dc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "76df-cdc7-d1dc-c81d", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Anointed Sentinels",
@@ -287,17 +296,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "3422-97ee-a0d5-6fb0",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "2a52-7fed-5579-d766",
+            "id": "9a7f-2f71-a9a7-d123",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -360,6 +359,170 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "wrap-1129-b679-d40c-4ac2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "76ed-160e-8b53-d773",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "052e-9bdc-ce43-15f8",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Battle Formations", "id": "6954-abbb-9e96-1a99", "hidden": false, "import": true, "targetId": "e261-8f02-9181-e460", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-df3b-afaa-8143-2ea6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "770d-1a44-a457-fde1",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "90f0-5881-c9a0-2eea",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Universal Manifestation Lore",
+            "id": "48b6-eccb-56e2-5ac0",
+            "hidden": false,
+            "import": true,
+            "targetId": "ac81-e308-73b1-3875",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-fa64-6ae0-30d3-c057",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2551-49cd-6077-7dfb",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "2ec9-3fb2-295d-068c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "a6f0-8c1c-4101-c547", "hidden": false, "import": true, "targetId": "4fdb-039e-7d42-4a0d", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-e76c-9736-2c6e-e8e3",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "8a4f-85f0-2399-fb9f",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "0662-21f2-a5bf-8ca9",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "3558-f758-18a6-f77a", "hidden": false, "import": true, "targetId": "70ab-a956-52bb-6b90", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Accursed Devices",
+        "id": "wrap-f39c-87ea-9c53-14dc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "eda2-017c-11a6-ecd2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "e7c8-2fc3-b49e-7e7c",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Accursed Devices", "id": "297a-fb9a-88a8-32a3", "hidden": false, "import": true, "targetId": "0f2a-5b47-384a-a30c", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -689,6 +852,7 @@
         "name": "Spell Lore",
         "id": "4fdb-039e-7d42-4a0d",
         "collective": false,
+        "defaultSelectionEntryId": "a223-51b6-5578-4252",
         "hidden": false,
         "import": true,
         "constraints": [
@@ -1002,6 +1166,7 @@
         "name": "Prayer Lore",
         "id": "70ab-a956-52bb-6b90",
         "collective": false,
+        "defaultSelectionEntryId": "7c70-5eb2-119b-7af8",
         "hidden": false,
         "import": true,
         "constraints": [

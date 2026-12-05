@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "a79f-503d-20e9-fa62", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -20,30 +20,39 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Seraphon",
-        "id": "3a5a-f2ce-17e8-528a",
+        "id": "b8f2-41d8-de21-0623",
         "hidden": false,
         "import": true,
         "targetId": "95d7-8d15-5a71-e433",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "bed6-2e85-e1f7-4461", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "6fda-4eda-a942-3fff", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "2315-73e4-3853-ad88",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-0d63-f227-03cb-2967",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "d1b8-69b9-c2e2-8840", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "bf50-465b-cb08-52e6",
+        "hidden": false,
+        "import": true,
+        "targetId": "wrap-1ac5-f827-31d6-ba84",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "2209-5631-a1a4-506b", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Spell Lore",
-        "id": "fa90-935a-d599-d8db",
+        "id": "bb3a-709f-904b-c330",
         "hidden": false,
         "import": true,
-        "targetId": "ef7e-0326-2eea-b278",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "ab2a-2050-47f7-100a", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
-        "name": "Battle Formations",
-        "id": "a0d4-f9cf-776e-8b22",
-        "hidden": false,
-        "import": true,
-        "targetId": "31cf-0965-f650-514a",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "e7d4-5687-07e3-f480", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-cd5c-7747-80db-ed02",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "ec69-1b56-d754-2033", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Aggradon Lancers",
@@ -496,17 +505,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "8808-c627-2e87-c7b6",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "5ae2-a784-6d82-9ab0",
+            "id": "33e7-9804-44da-cae8",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -608,6 +607,108 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Battle Formation",
+        "id": "wrap-0d63-f227-03cb-2967",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "7382-6290-54b4-c48b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "ffb8-a1a5-7478-4d17",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Battle Formations", "id": "2c3a-9075-d4a8-7124", "hidden": false, "import": true, "targetId": "31cf-0965-f650-514a", "type": "selectionEntryGroup"}]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-1ac5-f827-31d6-ba84",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0a66-2817-308e-5ca9",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "68ce-0264-0057-d444",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Universal Manifestation Lore",
+            "id": "8d7c-c7c8-c57a-b202",
+            "hidden": false,
+            "import": true,
+            "targetId": "ac81-e308-73b1-3875",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-cd5c-7747-80db-ed02",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "b272-e361-a82d-d948",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "23a0-5bea-1df8-0aca",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Spell Lore", "id": "a0f3-709d-4cb9-8534", "hidden": false, "import": true, "targetId": "ef7e-0326-2eea-b278", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [

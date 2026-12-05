@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "d1b0-fec9-14b4-1ae0", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,12 +16,48 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Tribes of the Snow Peaks",
-        "id": "3f50-478e-f241-1078",
+        "id": "1f0b-7adb-d863-76ba",
         "hidden": false,
         "import": true,
         "targetId": "e3ca-75f8-ae34-8c68",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "204b-58a4-6039-17f4", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "b59a-6be6-ae5f-3b26", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Darkfire Daemonrift",
+        "id": "9c25-c03b-7d96-05a2",
+        "hidden": false,
+        "import": true,
+        "targetId": "f1c1-d894-5a1b-05e9",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "bf3e-4739-34b3-6917", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "6ccd-bd4c-6512-2d9e", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Eightfold Doom-Sigil",
+        "id": "0758-6ac2-b923-2fab",
+        "hidden": false,
+        "import": true,
+        "targetId": "8384-7175-040e-7add",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "e8d7-c4ba-35d7-a5b6", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "4faa-9539-722f-411a", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Realmscourge Rupture",
+        "id": "1460-ab75-6831-bda2",
+        "hidden": false,
+        "import": true,
+        "targetId": "f453-fa80-d5e3-3a1b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "df47-46ce-dd4a-39cf", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "7263-dc6e-04dc-260f", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       },
       {
         "name": "Abraxia, Spear of the Everchosen",
@@ -285,15 +321,6 @@
         ]
       },
       {
-        "name": "Darkfire Daemonrift",
-        "id": "9c25-c03b-7d96-05a2",
-        "hidden": false,
-        "import": true,
-        "targetId": "f1c1-d894-5a1b-05e9",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "bb1e-6533-2185-3330", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Darkoath Chieftain",
         "id": "dbeb-9322-55c2-f79a",
         "hidden": false,
@@ -367,15 +394,6 @@
         "targetId": "5f9c-fe7c-abec-810d",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Regiment Unit", "id": "74be-dd4f-b8c9-eddd", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
-      },
-      {
-        "name": "Eightfold Doom-Sigil",
-        "id": "0758-6ac2-b923-2fab",
-        "hidden": false,
-        "import": true,
-        "targetId": "8384-7175-040e-7add",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "350d-bf95-fbf3-32ac", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
         "name": "Eternus, Blade of the First Prince",
@@ -583,15 +601,6 @@
         "categoryLinks": [{"name": "Regiment Unit", "id": "a47d-14cd-3220-56ec", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
       },
       {
-        "name": "Realmscourge Rupture",
-        "id": "1460-ab75-6831-bda2",
-        "hidden": false,
-        "import": true,
-        "targetId": "f453-fa80-d5e3-3a1b",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "5365-7369-4b69-60bd", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Scions of the Flame",
         "id": "5043-8fd1-6240-0622",
         "hidden": false,
@@ -750,17 +759,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "6bb8-2ae2-37e8-b566",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "f856-dd38-49a6-ab86",
+            "id": "0fe6-8b53-1347-4141",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,

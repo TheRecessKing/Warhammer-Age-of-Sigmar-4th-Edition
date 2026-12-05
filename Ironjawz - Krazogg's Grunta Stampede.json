@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "c151-81f2-6277-afa4", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -17,12 +17,48 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Krazogg's Grunta Stampede",
-        "id": "badd-8866-d168-223b",
+        "id": "5a81-c329-667f-6a76",
         "hidden": false,
         "import": true,
         "targetId": "457a-ca00-1762-da64",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "898f-6a71-d205-d2b1", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "0bcf-9aaa-ed52-f8d0", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
+      },
+      {
+        "name": "Foot of Gork",
+        "id": "53b3-a22a-6d90-bc0b",
+        "hidden": false,
+        "import": true,
+        "targetId": "05c6-e0a3-b7e8-ce80",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "065f-c041-b856-9e30", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "f843-9c1f-47a0-0869", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Gork-Roara",
+        "id": "6b85-abb4-3842-2c9c",
+        "hidden": false,
+        "import": true,
+        "targetId": "4508-103f-950c-cc2d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "389b-2ac1-245f-2614", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "3ad8-653c-76d8-8723", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
+      },
+      {
+        "name": "Morkspit Marsh",
+        "id": "d507-808b-762f-e01d",
+        "hidden": false,
+        "import": true,
+        "targetId": "079a-7d8c-97c6-3a93",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Reference", "id": "cedc-9bd2-a4bb-6483", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
+          {"name": "MANIFESTATION", "id": "0d20-9fa8-659d-a364", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
+        ]
       },
       {
         "name": "Ardboy Big Boss",
@@ -83,15 +119,6 @@
         "categoryLinks": [{"name": "Regiment Leader", "id": "1d50-ebcb-f9dc-12a0", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
       },
       {
-        "name": "Foot of Gork",
-        "id": "53b3-a22a-6d90-bc0b",
-        "hidden": false,
-        "import": true,
-        "targetId": "05c6-e0a3-b7e8-ce80",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "8552-6b16-c0ce-a4ee", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
-      },
-      {
         "name": "Gordrakk, the Fist of Gork",
         "id": "c8f0-ff4b-ad92-e157",
         "hidden": false,
@@ -108,15 +135,6 @@
         "targetId": "71f2-c4e5-1de0-9e45",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Regiment Unit", "id": "cf71-819b-8cff-9157", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
-      },
-      {
-        "name": "Gork-Roara",
-        "id": "6b85-abb4-3842-2c9c",
-        "hidden": false,
-        "import": true,
-        "targetId": "4508-103f-950c-cc2d",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "4316-8d5b-163d-c233", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
         "name": "Ironskull's Boyz",
@@ -188,15 +206,6 @@
         "targetId": "dd56-4104-c63e-f5ff",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Regiment Unit", "id": "f105-b364-4ed5-a303", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
-      },
-      {
-        "name": "Morkspit Marsh",
-        "id": "d507-808b-762f-e01d",
-        "hidden": false,
-        "import": true,
-        "targetId": "079a-7d8c-97c6-3a93",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "760d-7f51-614e-1d68", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
         "name": "Scourge of Aqshy Brutes",
@@ -306,17 +315,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "4c81-2a2b-10e6-c51c",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "2e58-faa6-4a8b-f9bd",
+            "id": "dc2a-f19c-e662-6a8e",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,

@@ -3,242 +3,319 @@
     "name": "Rules",
     "id": "ef88-047a-3f40-5af2",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
-    "sharedRules": [
-      {
-        "id": "fc94-1ee4-87b3-907a",
-        "name": "Crit (Mortal)",
-        "hidden": false,
-        "description": "Unmodified hit rolls of 6 inflict mortal damage equal to the weapon's Damage characteristic and the attack sequence ends."
-      },
-      {
-        "id": "832e-17ee-d21b-a21b",
-        "name": "Crit (2 Hits)",
-        "hidden": false,
-        "description": "Unmodified hit rolls of 6 score 2 hits instead of 1."
-      },
-      {
-        "id": "d97e-248f-ef0b-de35",
-        "name": "Crit (Auto-wound)",
-        "hidden": false,
-        "description": "Unmodified hit rolls of 6 automatically wound the target."
-      },
-      {
-        "id": "1528-9899-b4d0-2aee",
-        "name": "Charge (+1 Damage)",
-        "hidden": false,
-        "description": "Add 1 to the Damage characteristic of this weapon if this unit charged in the same turn."
-      },
-      {
-        "id": "38bd-e2ba-ade3-e5c3",
-        "name": "Shoot in Combat",
-        "hidden": false,
-        "description": "This weapon can be used to make shooting attacks even if the attacking unit is in combat."
-      },
-      {
-        "id": "2293-4f5b-7087-7a65",
-        "name": "Companion",
-        "hidden": false,
-        "description": "This weapon is not affected by friendly abilities that affect weapon characteristics or the attack sequence."
-      },
-      {
-        "id": "878c-b66d-cde5-8567",
-        "name": "Anti-Infantry (+1 Rend)",
-        "hidden": false,
-        "description": "Add 1 to this weapon's Rend characteristic if the target has the INFANTRY keyword."
-      },
-      {
-        "id": "19b5-f943-1e12-4459",
-        "name": "Anti-Cavalry (+1 Rend)",
-        "hidden": false,
-        "description": "Add 1 to this weapon's Rend characteristic if the target has the CAVALRY keyword."
-      },
-      {
-        "id": "708c-5bfb-d4a3-2319",
-        "name": "Anti-Monster (+1 Rend)",
-        "hidden": false,
-        "description": "Add 1 to this weapon's Rend characteristic if the target has the MONSTER keyword."
-      },
-      {
-        "id": "fd5f-e05d-31a4-b474",
-        "name": "Anti-Hero (+1 Rend)",
-        "hidden": false,
-        "description": "Add 1 to this weapon's Rend characteristic if the target has the HERO keyword."
-      }
-    ],
-    "sharedSelectionEntries": [
-      {
-        "id": "db2b-d00f-d1bb-e3a2",
-        "name": "Battle Size",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "1ebe-7487-cce0-1445",
-            "type": "min",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          },
-          {
-            "id": "3311-2d9a-d072-cfcb",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "id": "fb5b-692f-ec21-2adc",
-            "name": "Points Limit",
-            "hidden": false,
-            "defaultSelectionEntryId": "ec22-b062-b2e5-f7ed",
-            "constraints": [
-              {
-                "id": "d72f-4012-2a54-556a",
-                "type": "min",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildForces": false,
-                "includeChildSelections": false
-              },
-              {
-                "id": "2b7a-10d6-ae61-34de",
-                "type": "max",
-                "value": 1,
-                "field": "selections",
-                "scope": "parent",
-                "shared": true,
-                "includeChildForces": false,
-                "includeChildSelections": false
-              }
-            ],
-            "selectionEntries": [
-              {
-                "id": "dbe4-3195-7d5d-2dae",
-                "name": "1,000 pts (Path to Glory)",
-                "type": "upgrade",
-                "hidden": false,
-                "collective": false,
-                "import": true
-              },
-              {
-                "id": "ec22-b062-b2e5-f7ed",
-                "name": "2,000 pts (Matched Play)",
-                "type": "upgrade",
-                "hidden": false,
-                "collective": false,
-                "import": true
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "id": "c64e-3cc9-4058-b309",
-        "name": "Allow Legends",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "3747-2573-5f98-3ab6",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ]
-      },
-      {
-        "id": "d571-72bb-0f85-1695",
-        "name": "Hide Core Abilities",
-        "type": "upgrade",
-        "hidden": false,
-        "collective": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "364b-ae58-71be-ba40",
-            "type": "max",
-            "value": 1,
-            "field": "selections",
-            "scope": "roster",
-            "shared": true,
-            "includeChildForces": true,
-            "includeChildSelections": true
-          }
-        ]
-      }
-    ],
     "entryLinks": [
       {
-        "id": "0b48-de86-0041-659d",
-        "name": "Battle Size",
-        "hidden": false,
-        "import": true,
-        "targetId": "db2b-d00f-d1bb-e3a2",
-        "type": "selectionEntry",
-        "categoryLinks": [
-          {
-            "id": "2055-777b-5008-ca89",
-            "name": "Configuration",
-            "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
-          }
-        ]
-      },
-      {
-        "id": "89a7-ec59-88ef-c115",
         "name": "Allow Legends",
+        "id": "89a7-ec59-88ef-c115",
         "hidden": false,
         "import": true,
         "targetId": "c64e-3cc9-4058-b309",
         "type": "selectionEntry",
-        "categoryLinks": [
-          {
-            "id": "fd93-73e9-36e4-cbdb",
-            "name": "Configuration",
-            "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
-          }
-        ]
+        "categoryLinks": [{"name": "Configuration", "id": "fd93-73e9-36e4-cbdb", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
       },
       {
-        "id": "a719-4835-52ee-ecb0",
         "name": "Hide Core Abilities",
+        "id": "a719-4835-52ee-ecb0",
         "hidden": false,
         "import": true,
         "targetId": "d571-72bb-0f85-1695",
         "type": "selectionEntry",
-        "categoryLinks": [
+        "categoryLinks": [{"name": "Configuration", "id": "25c0-4a3c-4d19-36ba", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+      },
+      {
+        "name": "Battle Tactic Cards",
+        "id": "82d7-bd47-ec7e-799b",
+        "hidden": false,
+        "import": true,
+        "targetId": "ee84-5dbd-d537-c0d6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "5542-36ab-ee24-e1cf", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "Crit (Mortal)",
+        "id": "fc94-1ee4-87b3-907a",
+        "description": "Unmodified hit rolls of 6 inflict mortal damage equal to the weapon's Damage characteristic and the attack sequence ends.",
+        "hidden": false
+      },
+      {"name": "Crit (2 Hits)", "id": "832e-17ee-d21b-a21b", "description": "Unmodified hit rolls of 6 score 2 hits instead of 1.", "hidden": false},
+      {"name": "Crit (Auto-wound)", "id": "d97e-248f-ef0b-de35", "description": "Unmodified hit rolls of 6 automatically wound the target.", "hidden": false},
+      {
+        "name": "Charge (+1 Damage)",
+        "id": "1528-9899-b4d0-2aee",
+        "description": "Add 1 to the Damage characteristic of this weapon if this unit charged in the same turn.",
+        "hidden": false
+      },
+      {
+        "name": "Shoot in Combat",
+        "id": "38bd-e2ba-ade3-e5c3",
+        "description": "This weapon can be used to make shooting attacks even if the attacking unit is in combat.",
+        "hidden": false
+      },
+      {
+        "name": "Companion",
+        "id": "2293-4f5b-7087-7a65",
+        "description": "This weapon is not affected by friendly abilities that affect weapon characteristics or the attack sequence.",
+        "hidden": false
+      },
+      {
+        "name": "Anti-Infantry (+1 Rend)",
+        "id": "878c-b66d-cde5-8567",
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the INFANTRY keyword.",
+        "hidden": false
+      },
+      {
+        "name": "Anti-Cavalry (+1 Rend)",
+        "id": "19b5-f943-1e12-4459",
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the CAVALRY keyword.",
+        "hidden": false
+      },
+      {
+        "name": "Anti-Monster (+1 Rend)",
+        "id": "708c-5bfb-d4a3-2319",
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the MONSTER keyword.",
+        "hidden": false
+      },
+      {
+        "name": "Anti-Hero (+1 Rend)",
+        "id": "fd5f-e05d-31a4-b474",
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the HERO keyword.",
+        "hidden": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Allow Legends",
+        "id": "c64e-3cc9-4058-b309",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
           {
-            "id": "25c0-4a3c-4d19-36ba",
-            "name": "Configuration",
+            "id": "3747-2573-5f98-3ab6",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Hide Core Abilities",
+        "id": "d571-72bb-0f85-1695",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "364b-ae58-71be-ba40",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Battle Tactic Cards",
+        "id": "ee84-5dbd-d537-c0d6",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "6020-ea49-0650-ed88",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "a5a2-5973-a4da-6406",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Battle Tactic Cards",
+            "id": "76f2-9a41-42cb-6826",
+            "collective": false,
             "hidden": false,
-            "targetId": "1e79-e99a-a7eb-9519",
-            "primary": true
+            "import": true,
+            "constraints": [
+              {
+                "id": "4ea5-99e6-2934-dc58",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 2
+              },
+              {
+                "id": "b152-86db-ee30-9af5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 2
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Attuned to Ghyran",
+                "id": "e69f-a3d1-62fe-e9cc",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "b976-a883-e986-043f",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "Intercept and Recover",
+                "id": "6911-8f51-783e-e56f",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "c6af-99c2-34b4-4fbc",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "Master the Paths",
+                "id": "df92-4021-d5f7-eff0",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "7774-c4e1-e5c6-9c7d",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "Restless Energy",
+                "id": "c982-34d3-41c7-9c1c",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "a196-4745-a32f-c25a",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "Scouting Force",
+                "id": "c7ac-f40d-2736-b226",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "af77-e1ef-53b9-8cfd",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "Wrathful Cycles",
+                "id": "412b-359c-0737-a2c9",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {
+                    "id": "6d3b-8b42-ea54-8a9e",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              }
+            ]
           }
         ]
       }

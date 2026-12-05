@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "d845-7eb6-3cf0-2847", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -16,21 +16,21 @@
     "entryLinks": [
       {
         "name": "Battle Traits: Beastclaw Alfrostun",
-        "id": "0f8f-6a89-19b6-fa66",
+        "id": "bd29-3c79-97b5-70f6",
         "hidden": false,
         "import": true,
         "targetId": "e30a-5b67-f692-e248",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Configuration", "id": "0cd2-fb57-0d82-a672", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "categoryLinks": [{"name": "Reference", "id": "9d9b-307b-409f-1e1b", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
       {
         "name": "Prayer Lore",
-        "id": "fb50-5f98-3f20-a3ba",
+        "id": "1fd4-2572-b1ca-15db",
         "hidden": false,
         "import": true,
-        "targetId": "3082-426f-4223-957f",
-        "type": "selectionEntryGroup",
-        "categoryLinks": [{"name": "Configuration", "id": "21db-65e4-d21f-c0da", "hidden": false, "primary": true, "targetId": "1e79-e99a-a7eb-9519"}]
+        "targetId": "wrap-c9f7-a814-63d8-5a3e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Army Composition", "id": "888d-b56f-aea1-3369", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
       {
         "name": "Bloodpelt Hunter",
@@ -477,17 +477,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "44a1-688a-63ae-e5b9",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "de01-007d-4c86-b728",
+            "id": "49e0-ca7b-a9ed-d982",
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
@@ -580,6 +570,37 @@
             ]
           }
         ]
+      },
+      {
+        "name": "Prayer Lore",
+        "id": "wrap-c9f7-a814-63d8-5a3e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0cf6-3d34-ded5-dde5",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "6a16-21cf-1985-6808",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [{"name": "Prayer Lore", "id": "fe23-3400-b987-2b74", "hidden": false, "import": true, "targetId": "3082-426f-4223-957f", "type": "selectionEntryGroup"}]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -705,6 +726,7 @@
         "name": "Prayer Lore",
         "id": "3082-426f-4223-957f",
         "collective": false,
+        "defaultSelectionEntryId": "0040-0663-5791-03bc",
         "hidden": false,
         "import": true,
         "constraints": [
