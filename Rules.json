@@ -1,0 +1,149 @@
+{
+  "catalogue": {
+    "name": "Rules",
+    "id": "f1c4-2a3c-fb13-ef57",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": true,
+    "type": "catalogue",
+    "sharedRules": [
+      {
+        "id": "fc94-1ee4-87b3-907a",
+        "name": "Crit (Mortal)",
+        "hidden": false,
+        "description": "Unmodified hit rolls of 6 inflict mortal damage equal to the weapon's Damage characteristic and the attack sequence ends."
+      },
+      {
+        "id": "832e-17ee-d21b-a21b",
+        "name": "Crit (2 Hits)",
+        "hidden": false,
+        "description": "Unmodified hit rolls of 6 score 2 hits instead of 1."
+      },
+      {
+        "id": "1528-9899-b4d0-2aee",
+        "name": "Charge (+1 Damage)",
+        "hidden": false,
+        "description": "Add 1 to the Damage characteristic of this weapon if this unit charged in the same turn."
+      },
+      {
+        "id": "38bd-e2ba-ade3-e5c3",
+        "name": "Shoot in Combat",
+        "hidden": false,
+        "description": "This weapon can be used to make shooting attacks even if the attacking unit is in combat."
+      },
+      {
+        "id": "2293-4f5b-7087-7a65",
+        "name": "Companion",
+        "hidden": false,
+        "description": "This weapon is not affected by friendly abilities that affect weapon characteristics or the attack sequence."
+      },
+      {
+        "id": "878c-b66d-cde5-8567",
+        "name": "Anti-Infantry (+1 Rend)",
+        "hidden": false,
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the INFANTRY keyword."
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "db2b-d00f-d1bb-e3a2",
+        "name": "Battle Size",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1ebe-7487-cce0-1445",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "3311-2d9a-d072-cfcb",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "id": "fb5b-692f-ec21-2adc",
+            "name": "Points Limit",
+            "hidden": false,
+            "defaultSelectionEntryId": "ec22-b062-b2e5-f7ed",
+            "constraints": [
+              {
+                "id": "d72f-4012-2a54-556a",
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": false
+              },
+              {
+                "id": "2b7a-10d6-ae61-34de",
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": false
+              }
+            ],
+            "selectionEntries": [
+              {
+                "id": "dbe4-3195-7d5d-2dae",
+                "name": "1,000 pts (Path to Glory)",
+                "type": "upgrade",
+                "hidden": false,
+                "collective": false,
+                "import": true
+              },
+              {
+                "id": "ec22-b062-b2e5-f7ed",
+                "name": "2,000 pts (Matched Play)",
+                "type": "upgrade",
+                "hidden": false,
+                "collective": false,
+                "import": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "849f-3cea-2cec-cf27",
+        "name": "Battle Size",
+        "hidden": false,
+        "import": true,
+        "targetId": "db2b-d00f-d1bb-e3a2",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "2055-777b-5008-ca89",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

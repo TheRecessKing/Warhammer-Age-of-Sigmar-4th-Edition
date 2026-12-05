@@ -1,0 +1,503 @@
+{
+  "catalogue": {
+    "name": "Stormcast Eternals - Ruination Brotherhood",
+    "id": "6cb1-6a64-ff53-9c75",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "48e1-001f-19c0-9a0b",
+        "name": "Rules",
+        "targetId": "f1c4-2a3c-fb13-ef57",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "fd27-e5b1-7389-2043",
+        "name": "❖ Lores",
+        "targetId": "ab09-e0e3-f542-c591",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "c932-20b1-248e-4b00",
+        "name": "Stormcast Eternals - Library",
+        "targetId": "e1dd-def2-5745-3cf6",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "643b-c988-ab28-b430",
+        "name": "Battle Traits: Ruination Brotherhood",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "42f8-0539-a289-8826",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "555d-9416-c00e-ac6e",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "4d4a-266c-0e6d-7c92",
+            "name": "Hallowed Presence",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Friendly WARRIOR CHAMBER units have Ward (6+) while wholly within 12\" of a friendly RUINATION CHAMBER unit."
+              }
+            ]
+          },
+          {
+            "id": "bb2c-fe5a-cbbd-49cf",
+            "name": "Guided or Tormented",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "typeId": "301d-8711-7d64-a555",
+                "$text": "End of Any Turn"
+              },
+              {
+                "name": "Declare",
+                "typeId": "e0c8-881c-1dbe-1cd6",
+                "$text": "Apply to every non-Hero RUINATION CHAMBER unit that fought this turn."
+              },
+              {
+                "name": "Effect",
+                "typeId": "2a8f-2fd7-eec2-1d75",
+                "$text": "Wholly within 12\" of a Ruination Hero: return 1 slain model (Guided). Otherwise: +1 melee Attacks but cannot contest objectives or receive commands (Tormented)."
+              },
+              {
+                "name": "Keywords",
+                "typeId": "e318-eb66-07a6-2b0c",
+                "$text": "-"
+              }
+            ]
+          },
+          {
+            "id": "b19e-9c1c-bd01-eab6",
+            "name": "Raging Gryph-beast",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "typeId": "301d-8711-7d64-a555",
+                "$text": "Any Combat Phase (1x per turn)"
+              },
+              {
+                "name": "Declare",
+                "typeId": "e0c8-881c-1dbe-1cd6",
+                "$text": "Pick a friendly RUINATION CHAMBER MONSTER and up to 3 enemy units in combat with it."
+              },
+              {
+                "name": "Effect",
+                "typeId": "2a8f-2fd7-eec2-1d75",
+                "$text": "Roll a D3 for each target; on a 2+, inflict that many mortal damage."
+              },
+              {
+                "name": "Keywords",
+                "typeId": "e318-eb66-07a6-2b0c",
+                "$text": "Rampage"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "52df-97d0-a006-cdec",
+        "name": "Heroic Trait (Ruination Brotherhood)",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "6e90-1041-a418-3b4f",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "f774-c548-2a18-54ce",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "1e94-3a04-0152-6854",
+            "name": "Hallowed Martyr",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "7e3b-7349-818b-98e5",
+                "name": "Hallowed Martyr",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "If this Hero is slain in combat, it can fight before being removed from play."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bc96-a780-475b-59d9",
+        "name": "Artefact of Power (Ruination Brotherhood)",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "bb58-91d1-5586-9f56",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "75a6-990f-0a9a-707a",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "66ed-c540-dbd7-a2c1",
+            "name": "Brazier of Holy Flame",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "49a1-b04b-b5d5-634d",
+                "name": "Brazier of Holy Flame",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "typeId": "301d-8711-7d64-a555",
+                    "$text": "Your Hero Phase"
+                  },
+                  {
+                    "name": "Declare",
+                    "typeId": "e0c8-881c-1dbe-1cd6",
+                    "$text": "Pick a friendly RUINATION CHAMBER unit wholly within 12\" of this Hero."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "2a8f-2fd7-eec2-1d75",
+                    "$text": "Heal (D3) that unit."
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "e318-eb66-07a6-2b0c",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "b839-0723-fc56-bfb7",
+        "name": "Battle Traits: Ruination Brotherhood",
+        "hidden": false,
+        "import": true,
+        "targetId": "643b-c988-ab28-b430",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "5e66-d092-581d-c41f",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "a8d2-58ee-e118-198b",
+        "name": "Iridan the Witness",
+        "hidden": false,
+        "import": true,
+        "targetId": "c2f8-2e79-133b-808d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "5eb6-64cc-29e4-ef78",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "constraints": [
+          {
+            "id": "e7aa-2b88-c067-0bd1",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ]
+      },
+      {
+        "id": "f912-1e61-aafa-fd2b",
+        "name": "Lord-Vigilant on Gryph-stalker",
+        "hidden": false,
+        "import": true,
+        "targetId": "7ace-8ae1-4d7b-8513",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "0a0c-6f0b-4293-1ee5",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "e878-28fd-7681-34c5",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "52df-97d0-a006-cdec",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "0d1a-956f-8704-5fe1",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "bc96-a780-475b-59d9",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "fbb4-1cd0-b4de-f751",
+        "name": "Lord-Terminos",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8a7-d018-2235-d68a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "2618-3e37-e536-99e0",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "dead-3cce-224d-94e5",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "52df-97d0-a006-cdec",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "2aaf-e54d-83a6-bd1c",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "bc96-a780-475b-59d9",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "c012-3968-13f2-1046",
+        "name": "Lord-Terminos [Sub-Hero]",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8a7-d018-2235-d68a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "2930-10b0-b748-432b",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          },
+          {
+            "id": "1e8b-3887-4f03-c567",
+            "name": "Regimental Option (Sub-Hero)",
+            "hidden": false,
+            "targetId": "4e85-ff7e-a832-726a",
+            "primary": false
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "a019-4d9b-4b68-96e1",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "52df-97d0-a006-cdec",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "e1ad-5604-0bc5-f09a",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "bc96-a780-475b-59d9",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "6610-b909-1e39-4918",
+        "name": "Reclusians",
+        "hidden": false,
+        "import": true,
+        "targetId": "19cc-69a6-0912-0d89",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "3d01-ac40-d09d-8377",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "6604-89df-07c9-9d5c",
+        "name": "Prosecutors",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a4f-c1f0-6718-7c99",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "60b5-384b-aa06-aa97",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "c0f0-9a57-0ced-299e",
+        "name": "Liberators",
+        "hidden": false,
+        "import": true,
+        "targetId": "b50e-a5b0-5af9-7aa6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "8326-d30f-5c31-fe79",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

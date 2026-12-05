@@ -1,0 +1,739 @@
+{
+  "catalogue": {
+    "name": "Stormcast Eternals",
+    "id": "1db0-3d9f-2829-5909",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "9140-55e3-38f7-9205",
+        "name": "Rules",
+        "targetId": "f1c4-2a3c-fb13-ef57",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "56ea-9276-f20a-7334",
+        "name": "❖ Lores",
+        "targetId": "ab09-e0e3-f542-c591",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "0f42-76b8-a43a-9362",
+        "name": "Stormcast Eternals - Library",
+        "targetId": "e1dd-def2-5745-3cf6",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "cf3c-4178-f1f4-b030",
+        "name": "Battle Traits: Stormcast Eternals",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "c39c-6694-1f2e-7c27",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "922b-bae7-4501-8080",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "d4c0-2857-e038-055e",
+            "name": "Scions of the Storm",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "typeId": "301d-8711-7d64-a555",
+                "$text": "Deployment Phase / Your Movement Phase"
+              },
+              {
+                "name": "Declare",
+                "typeId": "e0c8-881c-1dbe-1cd6",
+                "$text": "Set up units in the Celestial Realm (up to half your army); deploy wholly outside 9\" of enemies."
+              },
+              {
+                "name": "Effect",
+                "typeId": "2a8f-2fd7-eec2-1d75",
+                "$text": "Units arrive from reserve onto the battlefield."
+              },
+              {
+                "name": "Keywords",
+                "typeId": "e318-eb66-07a6-2b0c",
+                "$text": "Deploy"
+              }
+            ]
+          },
+          {
+            "id": "a299-500e-32db-4693",
+            "name": "Heavens-Sent",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {
+                "name": "Timing",
+                "typeId": "301d-8711-7d64-a555",
+                "$text": "Once Per Battle (Army), Your Movement Phase"
+              },
+              {
+                "name": "Declare",
+                "typeId": "e0c8-881c-1dbe-1cd6",
+                "$text": "Pick a friendly destroyed non-Hero non-Unique Stormcast unit."
+              },
+              {
+                "name": "Effect",
+                "typeId": "2a8f-2fd7-eec2-1d75",
+                "$text": "Set up a replacement unit at half strength (rounded up) outside 9\" of enemy units."
+              },
+              {
+                "name": "Keywords",
+                "typeId": "e318-eb66-07a6-2b0c",
+                "$text": "-"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "4e05-6b75-fa2f-c0bb",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "f30f-b004-6441-6d08",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "f013-cbf8-bcf4-7282",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "ba0f-8dfe-be24-67b6",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "00e1-3275-9981-3b4a",
+            "name": "Sentinels of the Bleak Citadels",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "73a4-4fe8-1a11-fc08",
+                "name": "Sentinels of the Bleak Citadels",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "typeId": "301d-8711-7d64-a555",
+                    "$text": "Your Hero Phase"
+                  },
+                  {
+                    "name": "Declare",
+                    "typeId": "e0c8-881c-1dbe-1cd6",
+                    "$text": "Pick a friendly RUINATION CHAMBER unit."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "2a8f-2fd7-eec2-1d75",
+                    "$text": "Target gains Ward (5+) until the start of your next turn."
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "e318-eb66-07a6-2b0c",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "f1c1-7b90-7317-d6b5",
+            "name": "Thunderhead Host",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "520a-f137-0112-704a",
+                "name": "Thunderhead Host",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Add 1 to hit rolls for friendly WARRIOR CHAMBER units wholly within 12\" of a non-WARRIOR CHAMBER Stormcast unit."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "0280-777f-bd1a-181b",
+        "name": "Heroic Trait",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "4a9f-6738-5b1a-6a92",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "48c0-04e2-015d-f965",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "aa4c-32a5-6c74-9671",
+            "name": "Shock and Awe",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "8d8e-40ab-7f25-547f",
+                "name": "Shock and Awe",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Subtract 1 from hit rolls targeting this Hero and units set up with it via Scions of the Storm during the first battle round they arrive."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "4c8c-5de9-daf8-f8c4",
+            "name": "Envoy of the Heavens",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "5686-95c4-9d44-a5d7",
+                "name": "Envoy of the Heavens",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "typeId": "301d-8711-7d64-a555",
+                    "$text": "Any Turn"
+                  },
+                  {
+                    "name": "Declare",
+                    "typeId": "e0c8-881c-1dbe-1cd6",
+                    "$text": "When a friendly Stormcast unit is destroyed, pick another friendly unit wholly within 12\" of this Hero."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "2a8f-2fd7-eec2-1d75",
+                    "$text": "Target gains Ward (5+) until the end of the turn."
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "e318-eb66-07a6-2b0c",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "d0d9-67fc-4ffd-3897",
+        "name": "Artefact of Power",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "a718-5817-7102-79b5",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "84ce-0781-1ddb-1bd4",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "9dc0-7fce-8279-bb7a",
+            "name": "Null Pendant",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "4f2b-30f7-f582-f94b",
+                "name": "Null Pendant",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "typeId": "301d-8711-7d64-a555",
+                    "$text": "Once Per Battle, Any Hero Phase"
+                  },
+                  {
+                    "name": "Declare",
+                    "typeId": "e0c8-881c-1dbe-1cd6",
+                    "$text": "Pick an enemy Manifestation or Spell within 12\"."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "2a8f-2fd7-eec2-1d75",
+                    "$text": "Automatically unbind or banish it."
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "e318-eb66-07a6-2b0c",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "fdb1-cdae-8415-6ec4",
+            "name": "Quicksilver Draught",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "534d-2d74-9c27-1227",
+                "name": "Quicksilver Draught",
+                "hidden": false,
+                "typeId": "1a11-8f1f-e1da-5177",
+                "typeName": "Ability (Activated)",
+                "characteristics": [
+                  {
+                    "name": "Timing",
+                    "typeId": "301d-8711-7d64-a555",
+                    "$text": "Once Per Battle, Any Combat Phase"
+                  },
+                  {
+                    "name": "Declare",
+                    "typeId": "e0c8-881c-1dbe-1cd6",
+                    "$text": "Pick this Hero."
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "2a8f-2fd7-eec2-1d75",
+                    "$text": "This Hero has Strike-first for the rest of the phase."
+                  },
+                  {
+                    "name": "Keywords",
+                    "typeId": "e318-eb66-07a6-2b0c",
+                    "$text": "-"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "2b5f-cce8-a4c4-5b8d",
+        "name": "Battle Traits: Stormcast Eternals",
+        "hidden": false,
+        "import": true,
+        "targetId": "cf3c-4178-f1f4-b030",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "aa51-eddf-b871-2550",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "2b70-89bc-a89b-8639",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e05-6b75-fa2f-c0bb",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "ca71-e7de-5ae6-e8f2",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "307c-11f7-1f94-a687",
+        "name": "Iridan the Witness",
+        "hidden": false,
+        "import": true,
+        "targetId": "c2f8-2e79-133b-808d",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "c943-b4b0-ab90-10df",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "bd93-9df4-cd9f-64a5",
+        "name": "Lord-Vigilant on Gryph-stalker",
+        "hidden": false,
+        "import": true,
+        "targetId": "7ace-8ae1-4d7b-8513",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "09be-c435-252a-e032",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "bb2d-50d6-da21-d667",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "0280-777f-bd1a-181b",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "9b70-478f-df14-1273",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "d0d9-67fc-4ffd-3897",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "c77f-d13e-4cd5-a9e4",
+        "name": "Lord-Terminos",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8a7-d018-2235-d68a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "051b-2239-2d00-21f9",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "b49d-2fe6-53cf-7bb1",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "0280-777f-bd1a-181b",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "6b97-14cc-d887-f899",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "d0d9-67fc-4ffd-3897",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "8355-9cd0-a506-a944",
+        "name": "Lord-Celestant",
+        "hidden": false,
+        "import": true,
+        "targetId": "8741-f6f9-0475-9151",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "93d2-39c4-4f51-d4cd",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "primary": true
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "e091-4b8b-df4b-ec28",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "0280-777f-bd1a-181b",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "17d1-e93e-95a7-4d52",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "d0d9-67fc-4ffd-3897",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "838c-ab90-053d-affb",
+        "name": "Lord-Terminos [Sub-Hero]",
+        "hidden": false,
+        "import": true,
+        "targetId": "b8a7-d018-2235-d68a",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "debe-ef87-ea75-9717",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          },
+          {
+            "id": "fd45-2215-a00b-5b15",
+            "name": "Regimental Option (Sub-Hero)",
+            "hidden": false,
+            "targetId": "4e85-ff7e-a832-726a",
+            "primary": false
+          }
+        ],
+        "entryLinks": [
+          {
+            "id": "2eb2-b0fc-50f7-7167",
+            "name": "Heroic Trait",
+            "hidden": false,
+            "import": true,
+            "targetId": "0280-777f-bd1a-181b",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "id": "07f3-3c24-d487-5e7f",
+            "name": "Artefact of Power",
+            "hidden": false,
+            "import": true,
+            "targetId": "d0d9-67fc-4ffd-3897",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "id": "cd7b-069b-40a4-6df1",
+        "name": "Reclusians",
+        "hidden": false,
+        "import": true,
+        "targetId": "19cc-69a6-0912-0d89",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "ae69-ce58-123f-60e5",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "b272-357d-3458-7618",
+        "name": "Prosecutors",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a4f-c1f0-6718-7c99",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "b958-df40-382d-d7ea",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "6444-c158-e400-d1ce",
+        "name": "Liberators",
+        "hidden": false,
+        "import": true,
+        "targetId": "b50e-a5b0-5af9-7aa6",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "c2f4-40d4-6336-1f86",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}

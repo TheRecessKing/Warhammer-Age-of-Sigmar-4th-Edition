@@ -1,0 +1,532 @@
+{
+  "gameSystem": {
+    "name": "Warhammer AoS 4th Edition",
+    "id": "sys-d02e-06f1-7615-b586",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "type": "gameSystem",
+    "categoryEntries": [
+      {
+        "id": "1e79-e99a-a7eb-9519",
+        "name": "Configuration",
+        "hidden": false
+      },
+      {
+        "id": "02d8-e80a-f6c3-f41c",
+        "name": "Regiment Leader",
+        "hidden": false
+      },
+      {
+        "id": "4c2f-b865-eed3-531c",
+        "name": "Regiment Unit",
+        "hidden": false
+      },
+      {
+        "id": "4e85-ff7e-a832-726a",
+        "name": "Regimental Option (Sub-Hero)",
+        "hidden": false
+      },
+      {
+        "id": "03ea-e40c-7b7e-7d39",
+        "name": "Battle Traits",
+        "hidden": false
+      },
+      {
+        "id": "8aba-7618-997b-bb72",
+        "name": "Battle Formation",
+        "hidden": false
+      },
+      {
+        "id": "9f32-ca50-50b8-a268",
+        "name": "Heroic Trait",
+        "hidden": false
+      },
+      {
+        "id": "4c0a-45b6-97e8-6068",
+        "name": "Artefact of Power",
+        "hidden": false
+      },
+      {
+        "id": "c90e-52a1-9025-f326",
+        "name": "Manifestation Lore",
+        "hidden": false
+      },
+      {
+        "id": "d9ad-d515-5dd6-ca90",
+        "name": "ORDER",
+        "hidden": false
+      },
+      {
+        "id": "6357-05f3-8ffb-e675",
+        "name": "STORMCAST ETERNALS",
+        "hidden": false
+      },
+      {
+        "id": "5403-49f2-b199-3255",
+        "name": "RUINATION CHAMBER",
+        "hidden": false
+      },
+      {
+        "id": "29ee-0913-ca85-91e8",
+        "name": "WARRIOR CHAMBER",
+        "hidden": false
+      },
+      {
+        "id": "a6f9-b31c-f3f8-15be",
+        "name": "HERO",
+        "hidden": false
+      },
+      {
+        "id": "b7f1-4f3b-c3e9-d661",
+        "name": "WARMASTER",
+        "hidden": false
+      },
+      {
+        "id": "125d-c652-da07-23c6",
+        "name": "UNIQUE",
+        "hidden": false
+      },
+      {
+        "id": "40a9-d1d0-e3b9-509d",
+        "name": "INFANTRY",
+        "hidden": false
+      },
+      {
+        "id": "e92b-1985-d6a8-f4ee",
+        "name": "CAVALRY",
+        "hidden": false
+      },
+      {
+        "id": "cdb6-30a5-5bcc-2026",
+        "name": "MONSTER",
+        "hidden": false
+      },
+      {
+        "id": "7769-b10b-89ec-ecbf",
+        "name": "FLY",
+        "hidden": false
+      },
+      {
+        "id": "d438-c2d1-2066-ed6d",
+        "name": "PRIEST (1)",
+        "hidden": false
+      },
+      {
+        "id": "ad97-5bca-5953-2b6c",
+        "name": "WARD (5+)",
+        "hidden": false
+      },
+      {
+        "id": "539a-5072-a1fe-4fa3",
+        "name": "WARD (6+)",
+        "hidden": false
+      }
+    ],
+    "forceEntries": [
+      {
+        "id": "4fb5-780c-72d8-fc8f",
+        "name": "General's Regiment",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "1f23-cef1-4a97-09c4",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "9abf-eca4-d88a-409e",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "categoryLinks": [
+          {
+            "id": "7636-91de-4488-d637",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519"
+          },
+          {
+            "id": "b1a4-bf12-39a4-5701",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "constraints": [
+              {
+                "id": "7aab-4212-9021-83d7",
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              },
+              {
+                "id": "4e02-7c61-e64a-622e",
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "id": "3ee9-f2a8-85ff-97fd",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "constraints": [
+              {
+                "id": "8c5e-fed3-06c5-883c",
+                "type": "max",
+                "value": 4,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "id": "b4e8-21f2-2587-a61b",
+            "name": "Regimental Option (Sub-Hero)",
+            "hidden": false,
+            "targetId": "4e85-ff7e-a832-726a",
+            "constraints": [
+              {
+                "id": "6c17-b72d-48bf-1f89",
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "9606-5c03-f18b-772f",
+        "name": "Regiment",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "d088-d5f5-7359-bbbc",
+            "type": "max",
+            "value": 4,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "categoryLinks": [
+          {
+            "id": "c2d7-90a0-e655-a33a",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c",
+            "constraints": [
+              {
+                "id": "437f-c37b-7d2e-7ce6",
+                "type": "min",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              },
+              {
+                "id": "8f0e-95bf-4469-9b6a",
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "id": "7d13-2ec8-03b1-7215",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c",
+            "constraints": [
+              {
+                "id": "ee0a-a185-cd81-e0c1",
+                "type": "max",
+                "value": 3,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          },
+          {
+            "id": "ba43-6856-93db-b1aa",
+            "name": "Regimental Option (Sub-Hero)",
+            "hidden": false,
+            "targetId": "4e85-ff7e-a832-726a",
+            "constraints": [
+              {
+                "id": "e4c8-e3d5-9f2b-4866",
+                "type": "max",
+                "value": 1,
+                "field": "selections",
+                "scope": "force",
+                "shared": true,
+                "includeChildForces": false,
+                "includeChildSelections": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "b965-0c58-2a43-6724",
+        "name": "Auxiliary Units",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "f0e1-fe43-6c4c-7c78",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "categoryLinks": [
+          {
+            "id": "cf75-3776-ca98-0a87",
+            "name": "Regiment Leader",
+            "hidden": false,
+            "targetId": "02d8-e80a-f6c3-f41c"
+          },
+          {
+            "id": "6d87-8b0d-9369-0198",
+            "name": "Regiment Unit",
+            "hidden": false,
+            "targetId": "4c2f-b865-eed3-531c"
+          }
+        ]
+      }
+    ],
+    "costTypes": [
+      {
+        "id": "df1c-9cfa-2ada-6b99",
+        "name": "pts",
+        "defaultCostLimit": 2000,
+        "hidden": false
+      }
+    ],
+    "profileTypes": [
+      {
+        "id": "b25b-4b84-ca43-bd58",
+        "name": "Unit",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "c69a-de32-7a66-b8ae",
+            "name": "Move"
+          },
+          {
+            "id": "bdbe-417e-2808-c3a6",
+            "name": "Health"
+          },
+          {
+            "id": "1ff7-41ac-1c05-3dee",
+            "name": "Control"
+          },
+          {
+            "id": "6e78-0031-6187-88a3",
+            "name": "Save"
+          }
+        ]
+      },
+      {
+        "id": "d6e3-c330-54cd-1315",
+        "name": "Ranged Weapon",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "c8e2-81fa-be55-95ad",
+            "name": "Range"
+          },
+          {
+            "id": "a768-8563-5056-92ed",
+            "name": "Attacks"
+          },
+          {
+            "id": "e6ec-d615-6794-743b",
+            "name": "Hit"
+          },
+          {
+            "id": "9ed4-c4af-2bb8-3035",
+            "name": "Wound"
+          },
+          {
+            "id": "9e02-41f2-6e2d-ab49",
+            "name": "Rend"
+          },
+          {
+            "id": "ec32-6bcb-45ae-a06d",
+            "name": "Damage"
+          },
+          {
+            "id": "14dd-b281-bb59-3f99",
+            "name": "Ability"
+          }
+        ]
+      },
+      {
+        "id": "efc5-2391-d26b-1c01",
+        "name": "Melee Weapon",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "6282-e2cf-c958-8053",
+            "name": "Attacks"
+          },
+          {
+            "id": "6e7c-7a78-e44f-b582",
+            "name": "Hit"
+          },
+          {
+            "id": "1e47-3c03-fed2-8b66",
+            "name": "Wound"
+          },
+          {
+            "id": "79f4-26a3-384c-c854",
+            "name": "Rend"
+          },
+          {
+            "id": "1a5b-ecbf-21de-90b9",
+            "name": "Damage"
+          },
+          {
+            "id": "a38b-9f6b-2067-a4bd",
+            "name": "Ability"
+          }
+        ]
+      },
+      {
+        "id": "0f83-b827-0d7c-0997",
+        "name": "Ability (Passive)",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "7d47-42fb-682d-b9a3",
+            "name": "Keywords"
+          },
+          {
+            "id": "6966-e542-1f6d-1e32",
+            "name": "Effect"
+          }
+        ]
+      },
+      {
+        "id": "1a11-8f1f-e1da-5177",
+        "name": "Ability (Activated)",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "301d-8711-7d64-a555",
+            "name": "Timing"
+          },
+          {
+            "id": "e0c8-881c-1dbe-1cd6",
+            "name": "Declare"
+          },
+          {
+            "id": "2a8f-2fd7-eec2-1d75",
+            "name": "Effect"
+          },
+          {
+            "id": "e318-eb66-07a6-2b0c",
+            "name": "Keywords"
+          }
+        ]
+      },
+      {
+        "id": "ba40-25c1-9ba2-5b8f",
+        "name": "Ability (Spell)",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "9010-a26d-394a-7944",
+            "name": "Timing"
+          },
+          {
+            "id": "7c3a-c1ec-23a5-7ad3",
+            "name": "Casting Value"
+          },
+          {
+            "id": "2cec-272a-3f3b-8090",
+            "name": "Declare"
+          },
+          {
+            "id": "bdf4-d96d-2474-ebf6",
+            "name": "Effect"
+          },
+          {
+            "id": "1296-6f2d-1b50-b550",
+            "name": "Keywords"
+          }
+        ]
+      },
+      {
+        "id": "b719-8f83-f455-9479",
+        "name": "Ability (Prayer)",
+        "hidden": false,
+        "characteristicTypes": [
+          {
+            "id": "102e-64de-ea57-e889",
+            "name": "Timing"
+          },
+          {
+            "id": "a9aa-7e09-a5ed-c284",
+            "name": "Chanting Value"
+          },
+          {
+            "id": "58e3-fa3d-daae-4574",
+            "name": "Declare"
+          },
+          {
+            "id": "ff66-127a-d002-21e4",
+            "name": "Effect"
+          },
+          {
+            "id": "7089-05f9-08f2-a69e",
+            "name": "Keywords"
+          }
+        ]
+      }
+    ]
+  }
+}
