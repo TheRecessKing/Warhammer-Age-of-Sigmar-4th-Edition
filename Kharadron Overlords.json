@@ -1,0 +1,231 @@
+{
+  "catalogue": {
+    "name": "Kharadron Overlords",
+    "id": "714d-e507-314b-91ac",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "ace7-8814-f873-883f",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "6d4e-c2df-0437-b4c1",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "2fc3-af10-6c24-01a9",
+        "name": "Kharadron Overlords - Library",
+        "targetId": "0782-ad46-8649-8ca7",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "0a83-d62b-74f6-4c6c",
+        "name": "۞ Regiments of Renown",
+        "targetId": "8918-bd44-e80c-b168",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "7856-2bab-b2ee-1dfa",
+        "name": "✦ Path to Glory - Ascension",
+        "targetId": "d1b3-d1b4-0a83-0f2c",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "23dd-9650-0931-f2fe",
+        "name": "✦ Path to Glory - Blighted Wilds",
+        "targetId": "04c7-c4c0-86ff-0e76",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "75b9-3884-1003-f653",
+        "name": "✦ Path to Glory - Ravaged Coast",
+        "targetId": "9449-158c-1315-ceb9",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "86ea-0e93-d2d4-d87b",
+        "name": "Battle Traits: Kharadron Overlords",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "a11b-a54e-4168-5aaf",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "b466-4b9b-86ad-78a3",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "a9d4-fd92-d491-2593",
+            "name": "Kharadron Overlords Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Kharadron Overlords."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "689b-5c70-3c1a-1418",
+        "name": "Battle Traits: Kharadron Overlords",
+        "hidden": false,
+        "import": true,
+        "targetId": "86ea-0e93-d2d4-d87b",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "492c-a4a5-3557-cbe8",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "cb05-5c7d-0f0d-9c99",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "2fe8-7c14-a3de-c602",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "7c38-0d7c-0515-6b1c",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "2fe8-7c14-a3de-c602",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "7dfd-56bf-5b31-e4cd",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "7c67-c5f2-0f3f-4449",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "431a-ff54-f055-979d",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "dff2-b8de-f34d-8734",
+            "name": "Kharadron Overlords Battle Formation (Placeholder)",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "bf82-5a31-d7bf-c338",
+                "name": "Kharadron Overlords Battle Formation (Placeholder)",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Replace with Kharadron Overlords Battle Formations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

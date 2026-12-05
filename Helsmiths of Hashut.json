@@ -1,0 +1,231 @@
+{
+  "catalogue": {
+    "name": "Helsmiths of Hashut",
+    "id": "1888-97a0-f932-af13",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "be7b-d9a8-74b1-64c8",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "153b-8dc3-6d1f-6ac6",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "71cb-9eb8-5fb9-9b41",
+        "name": "Helsmiths of Hashut - Library",
+        "targetId": "4dbd-181b-aa41-95a8",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "2e87-4f3a-3af0-1dc9",
+        "name": "۞ Regiments of Renown",
+        "targetId": "8918-bd44-e80c-b168",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "9ada-d311-71ed-2dfe",
+        "name": "✦ Path to Glory - Ascension",
+        "targetId": "d1b3-d1b4-0a83-0f2c",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "24db-eca4-138d-5c5b",
+        "name": "✦ Path to Glory - Blighted Wilds",
+        "targetId": "04c7-c4c0-86ff-0e76",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "e07a-114d-99ac-2c51",
+        "name": "✦ Path to Glory - Ravaged Coast",
+        "targetId": "9449-158c-1315-ceb9",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "e6da-e613-ecbb-3884",
+        "name": "Battle Traits: Helsmiths of Hashut",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "20f4-da00-e96c-5344",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "4650-4ea3-4cf1-129e",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "56b4-0d3b-5682-5d58",
+            "name": "Helsmiths of Hashut Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Helsmiths of Hashut."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "8b87-275f-b76e-08ba",
+        "name": "Battle Traits: Helsmiths of Hashut",
+        "hidden": false,
+        "import": true,
+        "targetId": "e6da-e613-ecbb-3884",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "0114-2623-67c2-312c",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "4739-848a-39cd-e1e4",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "5ecf-92a4-5afc-cd2b",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "f041-7be9-08c3-b7be",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "5ecf-92a4-5afc-cd2b",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "5c75-1a31-448a-a517",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "c683-c2f5-3455-bbc7",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "81a2-713f-fd1b-6f90",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "7362-14aa-73e9-ab01",
+            "name": "Helsmiths of Hashut Battle Formation (Placeholder)",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "7b90-9983-0099-5b84",
+                "name": "Helsmiths of Hashut Battle Formation (Placeholder)",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Replace with Helsmiths of Hashut Battle Formations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

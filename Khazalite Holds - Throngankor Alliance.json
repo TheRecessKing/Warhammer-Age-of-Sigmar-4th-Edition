@@ -1,0 +1,107 @@
+{
+  "catalogue": {
+    "name": "Khazalite Holds - Throngankor Alliance",
+    "id": "1c74-f02d-3e4c-bd1b",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "bdaa-edea-362d-bdd4",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "6c96-665f-6034-18e2",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "964e-1490-85ae-4535",
+        "name": "Khazalite Holds - Library",
+        "targetId": "4ea6-3951-b0b7-ec8d",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "585d-1a3c-f64f-cf60",
+        "name": "Battle Traits: Khazalite Holds - Throngankor Alliance",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "fdb9-b290-5128-c607",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "0f4f-2e45-01f1-a982",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "c4fa-566c-f5b7-9e3b",
+            "name": "Khazalite Holds - Throngankor Alliance Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Khazalite Holds - Throngankor Alliance."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "a852-e52b-a01a-1294",
+        "name": "Battle Traits: Khazalite Holds - Throngankor Alliance",
+        "hidden": false,
+        "import": true,
+        "targetId": "585d-1a3c-f64f-cf60",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "f34b-7ab4-71ce-6ee3",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}
