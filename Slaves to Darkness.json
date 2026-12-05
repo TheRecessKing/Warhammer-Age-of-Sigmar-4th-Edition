@@ -1,0 +1,231 @@
+{
+  "catalogue": {
+    "name": "Slaves to Darkness",
+    "id": "9527-75bc-350e-0834",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "7d7c-600a-1608-7243",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "0d34-c6fb-4daf-f4a0",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "de32-7380-6558-bbc7",
+        "name": "Slaves to Darkness - Library",
+        "targetId": "789f-45ad-8759-6b9b",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "2c3d-a44e-649c-da8d",
+        "name": "۞ Regiments of Renown",
+        "targetId": "8918-bd44-e80c-b168",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "b49b-43e3-6e88-0f0f",
+        "name": "✦ Path to Glory - Ascension",
+        "targetId": "d1b3-d1b4-0a83-0f2c",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "d1ee-2729-dc3c-403f",
+        "name": "✦ Path to Glory - Blighted Wilds",
+        "targetId": "04c7-c4c0-86ff-0e76",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "2a78-1e2b-4a77-7aaa",
+        "name": "✦ Path to Glory - Ravaged Coast",
+        "targetId": "9449-158c-1315-ceb9",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "695d-bf12-41f4-c075",
+        "name": "Battle Traits: Slaves to Darkness",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "3f2a-09f9-b98a-d7d5",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "470f-5ad8-f44d-0b0a",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "9d74-9b67-dcac-1165",
+            "name": "Slaves to Darkness Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Slaves to Darkness."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "b78f-a931-ef5c-37d1",
+        "name": "Battle Traits: Slaves to Darkness",
+        "hidden": false,
+        "import": true,
+        "targetId": "695d-bf12-41f4-c075",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "d438-73a9-630e-5f7e",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "67f0-47a3-17ef-3b39",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "ec98-c2ca-47c4-003a",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "2049-bf0e-1b79-04a9",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "ec98-c2ca-47c4-003a",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "5d34-0a55-797f-798b",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "312f-b21a-1ae4-1b37",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "4b37-1b72-1c8c-7fd3",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "4ecb-caf7-deb0-4b8b",
+            "name": "Slaves to Darkness Battle Formation (Placeholder)",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "c177-5578-5165-bd35",
+                "name": "Slaves to Darkness Battle Formation (Placeholder)",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Replace with Slaves to Darkness Battle Formations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

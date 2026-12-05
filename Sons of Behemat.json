@@ -1,0 +1,231 @@
+{
+  "catalogue": {
+    "name": "Sons of Behemat",
+    "id": "d185-6e97-51e0-0780",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "9dd1-6f85-923c-2ffa",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "7684-b52a-5956-bda5",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "ac92-4a5c-9d13-a030",
+        "name": "Sons of Behemat - Library",
+        "targetId": "76f8-9a1d-a6be-343e",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "c8ab-6ebb-9a06-ad57",
+        "name": "۞ Regiments of Renown",
+        "targetId": "8918-bd44-e80c-b168",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "c553-7719-9e26-abc6",
+        "name": "✦ Path to Glory - Ascension",
+        "targetId": "d1b3-d1b4-0a83-0f2c",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "c187-58a3-f7da-8459",
+        "name": "✦ Path to Glory - Blighted Wilds",
+        "targetId": "04c7-c4c0-86ff-0e76",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "d4b9-9808-6a0c-8695",
+        "name": "✦ Path to Glory - Ravaged Coast",
+        "targetId": "9449-158c-1315-ceb9",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "531f-9ca0-0464-df06",
+        "name": "Battle Traits: Sons of Behemat",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "7eaa-dc55-1a21-8039",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "1019-7140-b420-77ee",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "57b3-ba26-b366-339e",
+            "name": "Sons of Behemat Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Sons of Behemat."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "2bce-96e3-9111-b43f",
+        "name": "Battle Traits: Sons of Behemat",
+        "hidden": false,
+        "import": true,
+        "targetId": "531f-9ca0-0464-df06",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "504a-f5c9-80c7-5ef4",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "18e9-f055-1855-81c7",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "7fc4-f84f-015b-f4bf",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "1b0f-3c41-c267-4d5d",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "7fc4-f84f-015b-f4bf",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1681-4e2a-413f-1aeb",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "c440-384c-6834-696d",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "3d12-3305-252f-81c1",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "0e45-4d6c-fc95-4dae",
+            "name": "Sons of Behemat Battle Formation (Placeholder)",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "8cf3-51c1-6912-5b51",
+                "name": "Sons of Behemat Battle Formation (Placeholder)",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Replace with Sons of Behemat Battle Formations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

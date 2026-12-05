@@ -1,0 +1,231 @@
+{
+  "catalogue": {
+    "name": "Ogor Mawtribes",
+    "id": "faf3-dc40-2bfe-f97c",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "edc1-10c0-050d-3f79",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "4d12-a610-cbfe-99de",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "5470-bcca-3fd4-d086",
+        "name": "Ogor Mawtribes - Library",
+        "targetId": "a20f-1950-a595-9bd5",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "eec3-c079-01bc-3e66",
+        "name": "۞ Regiments of Renown",
+        "targetId": "8918-bd44-e80c-b168",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "60ec-f01e-9306-3f55",
+        "name": "✦ Path to Glory - Ascension",
+        "targetId": "d1b3-d1b4-0a83-0f2c",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "ffed-56f2-dadc-67de",
+        "name": "✦ Path to Glory - Blighted Wilds",
+        "targetId": "04c7-c4c0-86ff-0e76",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "27b9-a5dc-1e66-74bf",
+        "name": "✦ Path to Glory - Ravaged Coast",
+        "targetId": "9449-158c-1315-ceb9",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "2c78-395d-c7d1-a2bf",
+        "name": "Battle Traits: Ogor Mawtribes",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "1811-c4e2-70df-3e24",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "d0b8-9430-8802-d812",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "07a8-eec2-2e2d-3a0e",
+            "name": "Ogor Mawtribes Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Ogor Mawtribes."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "beb3-8b54-7e14-a626",
+        "name": "Battle Traits: Ogor Mawtribes",
+        "hidden": false,
+        "import": true,
+        "targetId": "2c78-395d-c7d1-a2bf",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "5c58-6192-dc70-185d",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "44a7-f5d0-f234-6cec",
+        "name": "Battle Formation",
+        "hidden": false,
+        "import": true,
+        "targetId": "035f-0a0d-79f3-b97d",
+        "type": "selectionEntryGroup",
+        "categoryLinks": [
+          {
+            "id": "60ee-693f-f623-aff8",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "id": "035f-0a0d-79f3-b97d",
+        "name": "Battle Formation",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "d9db-4e0b-0d83-8494",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "68b8-8424-5bd3-a2d4",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "parent",
+            "shared": true,
+            "includeChildForces": false,
+            "includeChildSelections": false
+          },
+          {
+            "id": "65b4-fab9-b93c-9c77",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "selectionEntries": [
+          {
+            "id": "21af-69a3-11aa-6be0",
+            "name": "Ogor Mawtribes Battle Formation (Placeholder)",
+            "type": "upgrade",
+            "hidden": false,
+            "collective": false,
+            "import": true,
+            "costs": [
+              {
+                "name": "pts",
+                "typeId": "df1c-9cfa-2ada-6b99",
+                "value": 0
+              }
+            ],
+            "profiles": [
+              {
+                "id": "c087-5317-cd24-fb16",
+                "name": "Ogor Mawtribes Battle Formation (Placeholder)",
+                "hidden": false,
+                "typeId": "0f83-b827-0d7c-0997",
+                "typeName": "Ability (Passive)",
+                "characteristics": [
+                  {
+                    "name": "Keywords",
+                    "typeId": "7d47-42fb-682d-b9a3",
+                    "$text": "-"
+                  },
+                  {
+                    "name": "Effect",
+                    "typeId": "6966-e542-1f6d-1e32",
+                    "$text": "Replace with Ogor Mawtribes Battle Formations."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

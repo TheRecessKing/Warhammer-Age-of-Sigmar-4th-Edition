@@ -1,7 +1,7 @@
 {
   "catalogue": {
     "name": "Rules",
-    "id": "f1c4-2a3c-fb13-ef57",
+    "id": "ef88-047a-3f40-5af2",
     "battleScribeVersion": "2.03",
     "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
@@ -20,6 +20,12 @@
         "name": "Crit (2 Hits)",
         "hidden": false,
         "description": "Unmodified hit rolls of 6 score 2 hits instead of 1."
+      },
+      {
+        "id": "d97e-248f-ef0b-de35",
+        "name": "Crit (Auto-wound)",
+        "hidden": false,
+        "description": "Unmodified hit rolls of 6 automatically wound the target."
       },
       {
         "id": "1528-9899-b4d0-2aee",
@@ -44,6 +50,24 @@
         "name": "Anti-Infantry (+1 Rend)",
         "hidden": false,
         "description": "Add 1 to this weapon's Rend characteristic if the target has the INFANTRY keyword."
+      },
+      {
+        "id": "19b5-f943-1e12-4459",
+        "name": "Anti-Cavalry (+1 Rend)",
+        "hidden": false,
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the CAVALRY keyword."
+      },
+      {
+        "id": "708c-5bfb-d4a3-2319",
+        "name": "Anti-Monster (+1 Rend)",
+        "hidden": false,
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the MONSTER keyword."
+      },
+      {
+        "id": "fd5f-e05d-31a4-b474",
+        "name": "Anti-Hero (+1 Rend)",
+        "hidden": false,
+        "description": "Add 1 to this weapon's Rend characteristic if the target has the HERO keyword."
       }
     ],
     "sharedSelectionEntries": [
@@ -124,11 +148,51 @@
             ]
           }
         ]
+      },
+      {
+        "id": "c64e-3cc9-4058-b309",
+        "name": "Allow Legends",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "3747-2573-5f98-3ab6",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ]
+      },
+      {
+        "id": "d571-72bb-0f85-1695",
+        "name": "Hide Core Abilities",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "364b-ae58-71be-ba40",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ]
       }
     ],
     "entryLinks": [
       {
-        "id": "849f-3cea-2cec-cf27",
+        "id": "0b48-de86-0041-659d",
         "name": "Battle Size",
         "hidden": false,
         "import": true,
@@ -137,6 +201,40 @@
         "categoryLinks": [
           {
             "id": "2055-777b-5008-ca89",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "89a7-ec59-88ef-c115",
+        "name": "Allow Legends",
+        "hidden": false,
+        "import": true,
+        "targetId": "c64e-3cc9-4058-b309",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "fd93-73e9-36e4-cbdb",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      },
+      {
+        "id": "a719-4835-52ee-ecb0",
+        "name": "Hide Core Abilities",
+        "hidden": false,
+        "import": true,
+        "targetId": "d571-72bb-0f85-1695",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "25c0-4a3c-4d19-36ba",
             "name": "Configuration",
             "hidden": false,
             "targetId": "1e79-e99a-a7eb-9519",

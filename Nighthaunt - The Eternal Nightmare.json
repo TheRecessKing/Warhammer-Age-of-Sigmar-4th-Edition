@@ -1,0 +1,107 @@
+{
+  "catalogue": {
+    "name": "Nighthaunt - The Eternal Nightmare",
+    "id": "ef6e-d5d3-4838-508f",
+    "battleScribeVersion": "2.03",
+    "revision": 1,
+    "gameSystemId": "sys-d02e-06f1-7615-b586",
+    "gameSystemRevision": 1,
+    "library": false,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {
+        "id": "9e21-5a30-6a64-079b",
+        "name": "Rules",
+        "targetId": "ef88-047a-3f40-5af2",
+        "type": "catalogue",
+        "importRootEntries": true
+      },
+      {
+        "id": "aa5c-ac26-c28a-e0b5",
+        "name": "❖ Lores",
+        "targetId": "e318-c8db-ac91-40fb",
+        "type": "catalogue",
+        "importRootEntries": false
+      },
+      {
+        "id": "ea71-adb9-2c1a-7b0c",
+        "name": "Nighthaunt - Library",
+        "targetId": "1a00-0c68-0e2d-d776",
+        "type": "catalogue",
+        "importRootEntries": false
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "id": "bd81-d762-ecf5-598c",
+        "name": "Battle Traits: Nighthaunt - The Eternal Nightmare",
+        "type": "upgrade",
+        "hidden": false,
+        "collective": false,
+        "import": true,
+        "constraints": [
+          {
+            "id": "e4d3-7bf2-b76b-9e2f",
+            "type": "min",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          },
+          {
+            "id": "ab5e-1adc-6629-c72c",
+            "type": "max",
+            "value": 1,
+            "field": "selections",
+            "scope": "roster",
+            "shared": true,
+            "includeChildForces": true,
+            "includeChildSelections": true
+          }
+        ],
+        "profiles": [
+          {
+            "id": "9f82-9a53-d818-baa9",
+            "name": "Nighthaunt - The Eternal Nightmare Battle Traits",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {
+                "name": "Keywords",
+                "typeId": "7d47-42fb-682d-b9a3",
+                "$text": "-"
+              },
+              {
+                "name": "Effect",
+                "typeId": "6966-e542-1f6d-1e32",
+                "$text": "Populate Battle Traits for Nighthaunt - The Eternal Nightmare."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entryLinks": [
+      {
+        "id": "e200-e2e8-4c40-1d83",
+        "name": "Battle Traits: Nighthaunt - The Eternal Nightmare",
+        "hidden": false,
+        "import": true,
+        "targetId": "bd81-d762-ecf5-598c",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "id": "cb01-6c6e-41ea-7a02",
+            "name": "Configuration",
+            "hidden": false,
+            "targetId": "1e79-e99a-a7eb-9519",
+            "primary": true
+          }
+        ]
+      }
+    ]
+  }
+}
