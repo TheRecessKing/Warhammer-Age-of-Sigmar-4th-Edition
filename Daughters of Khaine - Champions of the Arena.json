@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "c0cc-3c3c-8718-c8c5", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
@@ -22,54 +22,6 @@
         "targetId": "1db4-7dd4-af54-d468",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Reference", "id": "35ed-558f-661e-56ae", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
-      },
-      {
-        "name": "Avatar of Khaine",
-        "id": "2dd8-5dcb-131b-b610",
-        "hidden": false,
-        "import": true,
-        "targetId": "39ac-846a-c487-2136",
-        "type": "selectionEntry",
-        "categoryLinks": [
-          {"name": "Reference", "id": "9d80-2578-5f09-f7c2", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
-          {"name": "MANIFESTATION", "id": "a35b-76d4-ac64-5789", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
-        ]
-      },
-      {
-        "name": "Bladewind",
-        "id": "67c9-dc89-3805-a9a0",
-        "hidden": false,
-        "import": true,
-        "targetId": "3615-c991-ac26-b6f5",
-        "type": "selectionEntry",
-        "categoryLinks": [
-          {"name": "Reference", "id": "9316-45e5-1858-8486", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
-          {"name": "MANIFESTATION", "id": "606a-ff88-94e3-6855", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
-        ]
-      },
-      {
-        "name": "Bloodwrack Viper",
-        "id": "e725-8ba3-5d78-1358",
-        "hidden": false,
-        "import": true,
-        "targetId": "e694-5e06-1011-0569",
-        "type": "selectionEntry",
-        "categoryLinks": [
-          {"name": "Reference", "id": "358a-1c3a-fd87-fdcb", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
-          {"name": "MANIFESTATION", "id": "1763-9483-2fbc-6745", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
-        ]
-      },
-      {
-        "name": "Heart of Fury",
-        "id": "817c-2724-ae32-a51e",
-        "hidden": false,
-        "import": true,
-        "targetId": "8e16-639b-ed4d-a9b4",
-        "type": "selectionEntry",
-        "categoryLinks": [
-          {"name": "Reference", "id": "eaa5-90f8-40ab-4636", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"},
-          {"name": "MANIFESTATION", "id": "fa6d-3e90-e6e1-75dd", "hidden": false, "primary": false, "targetId": "41d9-5311-2d33-0b64"}
-        ]
       },
       {
         "name": "Manifestation Lore",
@@ -91,313 +43,3417 @@
       },
       {
         "name": "Blood Hags",
-        "id": "1415-bcbd-acc5-b542",
+        "id": "8ee9-5693-306f-5de7",
         "hidden": false,
         "import": true,
         "targetId": "4ddb-b8e1-bad1-449c",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "206b-ad2f-8143-24d3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "f82c-60fa-fb16-9e5b", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Blood Sisters",
-        "id": "b11f-9a2b-a75b-59cb",
+        "id": "ad65-c854-d8bd-3931",
         "hidden": false,
         "import": true,
         "targetId": "9da5-a9ec-f929-8831",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "43e6-8b6d-d288-3c36", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "118e-7ae7-e76d-0531", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Blood Stalkers",
-        "id": "15af-3b08-9fa0-810a",
+        "id": "9f25-1318-6e22-d3b9",
         "hidden": false,
         "import": true,
         "targetId": "6d81-35e4-a459-024c",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "e176-d5af-1224-ae8f", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "c30c-1c1d-c62b-772f", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Bloodwrack Medusa",
-        "id": "2668-e603-0366-6bb4",
+        "id": "6be0-e5d9-5bd6-6e29",
         "hidden": false,
         "import": true,
         "targetId": "8698-8238-9340-b401",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "ba45-0a39-d55e-72a6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "da98-e932-ea12-5248", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "41c9-5307-0bd1-910f", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "7b78-1ea3-328b-1180", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "b2f2-3fae-e7fd-7783", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7fd6-753e-0d6c-9793", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Medusa",
+        "id": "480c-56d6-13e1-b258",
+        "hidden": false,
+        "import": true,
+        "targetId": "8698-8238-9340-b401",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "da19-1b15-c710-23f1", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "76f3-f8af-0705-0ecf", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "0073-8597-6a60-3de2", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Bloodwrack Shrine",
-        "id": "a2ea-8e91-f59a-f9e5",
+        "id": "cf24-a087-de39-f718",
         "hidden": false,
         "import": true,
         "targetId": "9218-75d8-f6f9-eafa",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "4037-0118-7df3-2fd3", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "6792-4e78-1eb8-d130", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "8c89-23f7-5399-b448", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "de62-e1d7-bcb1-837b", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "5b86-0ab2-1387-bcdb", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "ceb9-d078-cc2f-41ea", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Bloodwrack Shrine",
+        "id": "ca04-4ccf-4fae-d16e",
+        "hidden": false,
+        "import": true,
+        "targetId": "9218-75d8-f6f9-eafa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "0ee3-c73a-36b6-807e", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "77e3-94b3-78da-bf6d", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8a16-eaa7-d728-3cdc", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Doomfire Warlocks",
-        "id": "3c99-b1fd-2a0f-adb2",
+        "id": "727f-0b05-6a94-2b6f",
         "hidden": false,
         "import": true,
         "targetId": "30e9-768f-763f-c79b",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "cf27-aef3-9786-52f8", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Cavalry", "id": "f00f-6eee-f697-289e", "hidden": false, "primary": true, "targetId": "e92b-1985-d6a8-f4ee"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Gryselle's Arenai",
-        "id": "dc16-a89b-930b-8617",
+        "id": "91bf-b977-8760-f4f4",
         "hidden": false,
         "import": true,
         "targetId": "46cf-448b-8c58-e3b4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "49af-e424-14bb-59d1", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "16f8-e12a-4fec-af95", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Hag Queen",
-        "id": "0de9-8feb-d345-641e",
+        "id": "0fb9-aa00-835c-a039",
         "hidden": false,
         "import": true,
         "targetId": "0187-97fb-49c9-7508",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "01a9-a525-78df-2027", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "a285-23bd-c824-2b63", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "87b4-9c79-6cc9-8a2f", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "b9ae-e1b4-c1ae-97e3", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "c8cb-b107-a14e-fc9a", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "8dc0-a794-8b39-2883", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hag Queen",
+        "id": "19bd-9294-1db1-06b0",
+        "hidden": false,
+        "import": true,
+        "targetId": "0187-97fb-49c9-7508",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "5b3d-c7e5-8dbe-d727", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "cd37-2cca-6bd8-7b80", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "26aa-b3d6-19ca-641f", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Hag Queen on Cauldron of Blood",
-        "id": "8351-fa8f-2f2c-5e8f",
+        "id": "7bba-1e47-df5d-d702",
         "hidden": false,
         "import": true,
         "targetId": "8a74-848e-c9dd-17da",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "063a-3213-86ce-d4b5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "8a15-2510-88f7-0040", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "ace0-deb2-0981-6592", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "887e-c2ea-1ebb-a42f", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "cc41-e2d9-d430-65ed", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "691b-7872-ea63-24d9", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Hag Queen on Cauldron of Blood",
+        "id": "b8c2-d857-509a-644c",
+        "hidden": false,
+        "import": true,
+        "targetId": "8a74-848e-c9dd-17da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "e410-0dc3-0f85-bb5f", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "902b-627d-afec-8fa1", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "dd1c-1d06-ff16-f228", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "High Gladiatrix",
-        "id": "0044-058d-58a7-dc55",
+        "id": "687f-f7aa-d050-5ea0",
         "hidden": false,
         "import": true,
         "targetId": "80c4-59eb-24a1-2074",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "7755-9af9-99be-10a1", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "bc15-8e2a-fb2a-1c1f", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "46c2-a6e4-c720-ab85", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "80d5-d575-5a68-8b15", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "5788-e5d6-044b-9164", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "d5a5-d681-5d7e-0254", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "High Gladiatrix",
+        "id": "56c3-b1f9-d8a6-b805",
+        "hidden": false,
+        "import": true,
+        "targetId": "80c4-59eb-24a1-2074",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "7f1f-91b6-197b-834a", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "82c9-e19b-7a7b-99b0", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "7e81-9028-4977-7506", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Khainite Shadowstalkers",
-        "id": "888b-451c-c5b2-c25b",
+        "id": "e1a7-7194-19b5-85a3",
         "hidden": false,
         "import": true,
         "targetId": "083d-7b10-9e58-3da7",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "6958-67f8-0aae-2882", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "54aa-06d3-28c1-694c", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Khinerai Heartrenders",
-        "id": "315d-e1f0-8263-2379",
+        "id": "c72e-8f21-6197-30ec",
         "hidden": false,
         "import": true,
         "targetId": "ddcb-ecf4-0c6d-21a5",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "c59f-a393-afc0-5b4b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "1d24-b786-5a83-9318", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Khinerai Lifetakers",
-        "id": "795a-911b-1494-3321",
+        "id": "30eb-2f4f-d4ec-b754",
         "hidden": false,
         "import": true,
         "targetId": "a7f7-9d1b-0ece-667a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "1d67-adaf-aed6-e777", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "1a3f-d80b-3310-6690", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Knives of the Crone",
-        "id": "30cc-c1ec-8deb-761d",
+        "id": "1093-386e-38a5-428e",
         "hidden": false,
         "import": true,
         "targetId": "479d-5146-4149-faf0",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "95bc-bc39-daf5-c1a5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "0f6d-d3c2-4303-b935", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Krethusa the Croneseer",
-        "id": "210a-96bb-1d88-4c6f",
+        "id": "6fc5-fdeb-60f8-3c80",
         "hidden": false,
         "import": true,
         "targetId": "ebc6-9091-fbd5-620f",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "79d1-6437-e6ea-57fd", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "2c33-6c3f-a7e0-91fe", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "Krethusa the Croneseer",
+        "id": "d1d8-bb00-3da9-1318",
+        "hidden": false,
+        "import": true,
+        "targetId": "ebc6-9091-fbd5-620f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "c2e9-2b2b-d95f-d920", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Maleneth Witchblade",
-        "id": "068a-90fb-2de3-e135",
+        "id": "7958-a275-e070-3ef3",
         "hidden": false,
         "import": true,
         "targetId": "7b77-2f0d-1944-57d4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "bd62-b739-bc31-b56d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "9419-d556-1e8d-6fff", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "Maleneth Witchblade",
+        "id": "fe3e-9f3a-d472-500c",
+        "hidden": false,
+        "import": true,
+        "targetId": "7b77-2f0d-1944-57d4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "36f9-a329-5e0d-282c", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Melusai Ironscale",
-        "id": "db7e-b471-6925-89e8",
+        "id": "c800-0a98-37cf-b4de",
         "hidden": false,
         "import": true,
         "targetId": "8845-c65a-e355-f07a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "6cc6-f0d0-e10b-3173", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "f83e-4d9b-5b43-3666", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "ad13-1f03-c779-e6a7", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "33db-38b6-8633-b46d", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "545b-12db-5fd7-6eae", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "4a3a-cb5a-8e56-d059", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Melusai Ironscale",
+        "id": "40fe-c35f-d0d5-2adf",
+        "hidden": false,
+        "import": true,
+        "targetId": "8845-c65a-e355-f07a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "4921-4914-7b7f-4ac5", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "634f-64be-1239-22d8", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "83a6-9dea-0df6-f24c", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Morathi-Khaine",
-        "id": "096d-d190-e22a-ef00",
+        "id": "7017-d2b4-8841-d571",
         "hidden": false,
         "import": true,
         "targetId": "33c3-1d31-e6f8-6bc6",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "07ec-c619-0f75-cdc5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "2a8c-836e-2585-714a", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "Morathi-Khaine",
+        "id": "38fe-b739-be55-90df",
+        "hidden": false,
+        "import": true,
+        "targetId": "33c3-1d31-e6f8-6bc6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "654b-b644-d8b7-2af6", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Morgwaeth's Blade-coven",
-        "id": "61d6-9461-787a-4f03",
+        "id": "f329-a30f-4e04-f442",
         "hidden": false,
         "import": true,
         "targetId": "a22c-46ac-59d4-0939",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "c30d-6481-1f78-cea2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "1161-ef69-f440-448d", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Scourge of Aqshy Khainite Shadowstalkers",
-        "id": "8d60-c897-5700-8103",
+        "id": "6728-7ac7-2fee-32ae",
         "hidden": false,
         "import": true,
         "targetId": "24ff-054a-de4a-3a64",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "3419-5d1f-01e7-3be5", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "adfe-7d6d-cd94-4c51", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Scourge of Aqshy Melusai Ironscale",
-        "id": "2f9b-f83c-3189-4615",
+        "id": "44e4-3846-3b4d-f5de",
         "hidden": false,
         "import": true,
         "targetId": "5e82-0958-5e17-126d",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "53ca-0933-31f8-41a6", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "abd4-e9d6-06cf-790d", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "bb24-04eb-8fe2-4988", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "fc94-d3a7-3abc-edaa", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "d42d-78cc-1433-20a1", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "e74e-5fc1-a8d6-d176", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Melusai Ironscale",
+        "id": "2d76-a7a3-5e93-5fa8",
+        "hidden": false,
+        "import": true,
+        "targetId": "5e82-0958-5e17-126d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "3ba4-43d9-efd1-e5dc", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "b3fd-c8a7-9246-66d3", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "bfc6-0eb3-c3b8-44fa", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Scourge of Ghyran Bloodwrack Shrine",
-        "id": "8349-bf2b-6c16-32d7",
+        "id": "4f1b-e702-3319-5db0",
         "hidden": false,
         "import": true,
         "targetId": "9e85-5486-e1d1-93da",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "5bdc-4037-cafd-af0c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "86dd-7a1e-8ce0-d072", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "45a6-58c5-3d1c-0ef5", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "e61b-d07f-7fd6-16ab", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "ae5e-c56b-d5d3-7a0f", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "b0a4-ac3c-6bd8-4f57", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Bloodwrack Shrine",
+        "id": "4e1b-fe2f-2b88-568e",
+        "hidden": false,
+        "import": true,
+        "targetId": "9e85-5486-e1d1-93da",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "3643-905d-60fe-8c40", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "07d9-0e06-338f-acd9", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "e311-266d-3079-1b89", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Scourge of Ghyran Krethusa the Croneseer",
-        "id": "804a-601b-fa54-ac58",
+        "id": "71f0-3c61-4d3a-3d27",
         "hidden": false,
         "import": true,
         "targetId": "7a01-1877-0ece-1d9f",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "3f9d-60cf-d6bd-f4f7", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "cd1f-80f7-6197-027f", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "Scourge of Ghyran Krethusa the Croneseer",
+        "id": "90d1-cb5f-4c31-6f8a",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a01-1877-0ece-1d9f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "8cba-be88-7a14-b613", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Shrine of Dark Tribute",
-        "id": "4faa-00a1-cfce-1064",
+        "id": "deb4-87ce-913b-b939",
         "hidden": false,
         "import": true,
         "targetId": "9fdb-c234-2550-e6c4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Faction Terrain", "id": "c824-7e44-5eeb-9d2a", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
+        "categoryLinks": [{"name": "Faction Terrain", "id": "4863-3a3a-f5c7-38e3", "hidden": false, "primary": true, "targetId": "73f1-dd31-f3d3-99f6"}]
       },
       {
         "name": "Sisters of Slaughter",
-        "id": "2f38-238c-869a-4b56",
+        "id": "3c99-3a5a-ea10-9a75",
         "hidden": false,
         "import": true,
         "targetId": "b834-cb65-237c-d3c8",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "c95f-7134-7a98-dcc6", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "05fe-ad4a-c6de-30d1", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Slaughter Queen",
-        "id": "f56f-bb72-ba9b-e3e9",
+        "id": "1de5-ceca-f13b-b0cb",
         "hidden": false,
         "import": true,
         "targetId": "17c8-ff80-8dcb-b2a4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "891a-12d5-cde9-8b8e", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "fd89-e2cb-dd7b-fed7", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "7539-edd8-dbb7-8efd", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "0ffa-1cbb-74de-b6ce", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "6d7d-6f71-462a-f11b", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "79b3-1f0c-6cad-e1fa", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Slaughter Queen",
+        "id": "6b78-990e-8462-6d29",
+        "hidden": false,
+        "import": true,
+        "targetId": "17c8-ff80-8dcb-b2a4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "e2c3-8c58-176b-9fd3", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "d868-9a13-ef7f-538e", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "3a26-e328-2003-7000", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Slaughter Queen on Cauldron of Blood",
-        "id": "fb37-9f15-bdaa-e9f6",
+        "id": "54bf-fa56-a82b-c7e4",
         "hidden": false,
         "import": true,
         "targetId": "68a0-087b-efdb-29c1",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "297b-8d61-0288-bde4", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "c709-6373-5e28-beac", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Heroic Traits", "id": "b5c0-fff0-0c16-27ac", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "c492-5714-479d-c4df", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+          {"name": "Heroic Traits", "id": "c4d6-ff7b-27db-fd5c", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "811d-c735-1f7f-3b5c", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Slaughter Queen on Cauldron of Blood",
+        "id": "9865-be38-6f0f-8a8d",
+        "hidden": false,
+        "import": true,
+        "targetId": "68a0-087b-efdb-29c1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "cf8d-8d1b-84c6-193f", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Heroic Traits", "id": "d4ff-e119-8a70-4563", "hidden": false, "import": true, "targetId": "7ee3-35a2-2063-f8c0", "type": "selectionEntryGroup"},
+          {"name": "Artefacts of Power", "id": "a7e4-0904-0b72-fcc2", "hidden": false, "import": true, "targetId": "3df4-4452-a35b-d3a2", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "The Shadeborn",
-        "id": "1d32-ae90-cc11-30b9",
+        "id": "a787-b4e8-60f2-8a75",
         "hidden": false,
         "import": true,
         "targetId": "2e70-d141-89a1-abae",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "d588-734d-fdff-3be2", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "5b09-959c-a17b-3193", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "The Shadow Queen",
-        "id": "9987-4c31-5d7c-dc40",
+        "id": "4008-68e7-c417-f6ff",
         "hidden": false,
         "import": true,
         "targetId": "2d52-de1f-b2be-a956",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "acb5-1919-6b75-f59a", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "a99e-8982-4598-bdc1", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "The Shadow Queen",
+        "id": "f959-1e27-d140-4e5b",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d52-de1f-b2be-a956",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "8c3f-c6c2-259d-e0ef", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Witch Aelves",
-        "id": "5f91-02a5-3049-a6e2",
+        "id": "e0a0-d414-29ee-43f2",
         "hidden": false,
         "import": true,
         "targetId": "178e-2dea-0c30-053a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "c9e5-a0e9-83d2-7499", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "0717-3a93-fad2-8f6a", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntries": [
@@ -496,6 +3552,112 @@
         ]
       },
       {
+        "name": "Manifestation Lore (Champions of the Arena)",
+        "id": "8e36-c1bb-e5c4-4ae1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "VIOLENT CONSECRATION",
+            "id": "4b75-22fb-3206-0c7c",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a chanting roll of D6.\nBloodwrack Viper\nBladewind\nHeart of Fury",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {"name": "Effect", "$text": "If you picked a Bloodwrack Viper or Bladewind, set it up</", "typeId": "ff66-127a-d002-21e4"},
+              {"name": "Keywords", "$text": "Prayer, Summon", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore (Champions of the Arena)",
+        "id": "7826-b418-59ad-4eab",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "DIVINE RUSH",
+            "id": "49dd-d6b5-9510-a5ce",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. For each target:\nIf the target is not in combat, it can move D6\". It cannot end that move in combat.\nIf the target is in combat, it can make a <a href=\"/aos4/the",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "CALL OF THE ARENA",
+            "id": "4cc6-f043-788d-ce03",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to run rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of the chanter. In addition, if the chanting roll was 6+, for the rest of the turn, add 1 to charge rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "SHIELD OF BLOOD",
+            "id": "6316-dc53-a421-cf98",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 10+, you can pick up to 2 other eligible units to be additional targets. Each target has WARD (5+) until the start of your next tu",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Manifestation Lore",
         "id": "wrap-5838-728b-fbcd-49e5",
         "collective": false,
@@ -504,7 +3666,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "fd63-c817-251d-3e15",
+            "id": "6ad3-bbcc-8529-8619",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -514,7 +3676,7 @@
             "value": 1
           },
           {
-            "id": "56d5-cca3-a3c5-a981",
+            "id": "d6eb-b67f-702c-7226",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -524,7 +3686,37 @@
             "value": 1
           }
         ],
-        "entryLinks": [{"name": "Manifestation Lore", "id": "03cf-ffb0-d3a7-2f1f", "hidden": false, "import": true, "targetId": "4f47-3953-5e67-b488", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Manifestation Lore",
+            "id": "ed15-55b3-460d-da6f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "35c8-8cb4-73d8-2e97",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Manifestation Lore (Champions of the Arena)",
+                "id": "c515-bbe3-9c86-5551",
+                "hidden": false,
+                "import": true,
+                "targetId": "8e36-c1bb-e5c4-4ae1",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Prayer Lore",
@@ -535,7 +3727,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "9aa7-305d-800d-3648",
+            "id": "5ada-2b4d-4bbe-2c2e",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -545,7 +3737,7 @@
             "value": 1
           },
           {
-            "id": "2575-2ade-0db5-12d5",
+            "id": "28e7-7bf6-aff5-597e",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -555,7 +3747,38 @@
             "value": 1
           }
         ],
-        "entryLinks": [{"name": "Prayer Lore", "id": "c632-9d3c-9341-4e2b", "hidden": false, "import": true, "targetId": "71dd-06cf-f1b6-ca35", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Prayer Lore",
+            "id": "6ca3-91bf-03c7-f0c2",
+            "collective": false,
+            "defaultSelectionEntryId": "7826-b418-59ad-4eab",
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "97b0-411d-702f-27cb",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Prayer Lore (Champions of the Arena)",
+                "id": "803d-bd0e-46cd-2a22",
+                "hidden": false,
+                "import": true,
+                "targetId": "7826-b418-59ad-4eab",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -671,175 +3894,6 @@
                     "typeId": "2a8f-2fd7-eec2-1d75"
                   },
                   {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "4f47-3953-5e67-b488",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "f56b-55d7-7bfc-d2b8",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "f228-213f-3f3d-850a",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Manifestation Lore (Champions of the Arena)",
-            "id": "8e36-c1bb-e5c4-4ae1",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "VIOLENT CONSECRATION",
-                "id": "4b75-22fb-3206-0c7c",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick 1 of the friendly MANIFESTATIONS below that is not on the battlefield, then make a chanting roll of D6.\nBloodwrack Viper\nBladewind\nHeart of Fury",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {"name": "Effect", "$text": "If you picked a Bloodwrack Viper or Bladewind, set it up</", "typeId": "ff66-127a-d002-21e4"},
-                  {"name": "Keywords", "$text": "Prayer, Summon", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore",
-        "id": "71dd-06cf-f1b6-ca35",
-        "collective": false,
-        "defaultSelectionEntryId": "7826-b418-59ad-4eab",
-        "hidden": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "471d-1462-20f7-90d0",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "5e73-0748-2db2-ec53",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Prayer Lore (Champions of the Arena)",
-            "id": "7826-b418-59ad-4eab",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "DIVINE RUSH",
-                "id": "49dd-d6b5-9510-a5ce",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. For each target:\nIf the target is not in combat, it can move D6\". It cannot end that move in combat.\nIf the target is in combat, it can make a <a href=\"/aos4/the",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              },
-              {
-                "name": "CALL OF THE ARENA",
-                "id": "4cc6-f043-788d-ce03",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, then make a chanting roll of D6.",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "For the rest of the turn, add 1 to run rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of the chanter. In addition, if the chanting roll was 6+, for the rest of the turn, add 1 to charge rolls for friendly CHAMPIONS OF THE ARENA units while they are wholly within 12\" of",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              },
-              {
-                "name": "SHIELD OF BLOOD",
-                "id": "6316-dc53-a421-cf98",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly CHAMPIONS OF THE ARENA PRIEST to chant this prayer, pick a visible friendly CHAMPIONS OF THE ARENA unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "If the chanting roll was 10+, you can pick up to 2 other eligible units to be additional targets. Each target has WARD (5+) until the start of your next tu",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
                 ]
               }
             ]

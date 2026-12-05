@@ -6,13 +6,12 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Rules", "id": "46fd-cb9f-4e32-38f8", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
-      {"name": "❖ Lores", "id": "86b9-a72e-dc22-a1cb", "importRootEntries": true, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "86b9-a72e-dc22-a1cb", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
       {"name": "Bonesplitterz - Library", "id": "c3d7-4999-f8ca-d876", "importRootEntries": false, "targetId": "ce70-20cb-ebb7-6064", "type": "catalogue"},
-      {"name": "۞ Regiments of Renown", "id": "8323-ad63-6314-cfb1", "importRootEntries": false, "targetId": "8918-bd44-e80c-b168", "type": "catalogue"},
       {"name": "✦ Path to Glory - Ascension", "id": "7f4f-bf8f-c5df-55f7", "importRootEntries": false, "targetId": "d1b3-d1b4-0a83-0f2c", "type": "catalogue"},
       {"name": "✦ Path to Glory - Blighted Wilds", "id": "9d2b-0599-dbee-28c6", "importRootEntries": false, "targetId": "04c7-c4c0-86ff-0e76", "type": "catalogue"},
       {"name": "✦ Path to Glory - Ravaged Coast", "id": "9ce5-bafe-c029-9c17", "importRootEntries": false, "targetId": "9449-158c-1315-ceb9", "type": "catalogue"}
@@ -65,126 +64,1399 @@
       },
       {
         "name": "Hedkrakka's Madmob",
-        "id": "fbec-a6b2-f79e-4a39",
+        "id": "3c42-1e94-ee83-291c",
         "hidden": false,
         "import": true,
         "targetId": "52ef-9b76-a008-be48",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "43d1-4361-b2d7-e06e", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "7539-284e-eee9-a5e4", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Kragnos, the End of Empires",
-        "id": "4d84-67d0-91f1-94f1",
+        "id": "4c39-71f6-7a68-ac5b",
         "hidden": false,
         "import": true,
         "targetId": "49ca-ee70-a8c5-8b3f",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "d3a7-7a8b-ce13-da0d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}]
+        "categoryLinks": [{"name": "Regimental Leader", "id": "2fc8-7f9e-2a95-f20e", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}]
+      },
+      {
+        "name": "Kragnos, the End of Empires",
+        "id": "84ed-f3f2-de49-4ef1",
+        "hidden": false,
+        "import": true,
+        "targetId": "49ca-ee70-a8c5-8b3f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "0d89-7605-4e01-eabe", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Maniak Weirdnob",
-        "id": "0682-9dfe-745f-0171",
+        "id": "c8ae-be36-04d7-37ca",
         "hidden": false,
         "import": true,
         "targetId": "0c91-aae2-a532-ec7a",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "4087-7fe4-b0c9-d7c5", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "1bfa-dd93-d652-1e6c", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Artefacts of Power", "id": "a6a5-cbb4-128c-208e", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
-          {"name": "Heroic Traits", "id": "1545-1c12-4ed7-2848", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+          {"name": "Artefacts of Power", "id": "f51d-b18e-4602-48ba", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "e240-f7fb-0c9d-fc8e", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Maniak Weirdnob",
+        "id": "2564-0aa9-505b-0ea7",
+        "hidden": false,
+        "import": true,
+        "targetId": "0c91-aae2-a532-ec7a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "88ee-e724-38e7-ee50", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "8e11-ee97-1790-b300", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "102a-9b16-5dbc-1e31", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Savage Big Boss",
-        "id": "34af-da66-7973-75c3",
+        "id": "7e23-b026-c070-9cb1",
         "hidden": false,
         "import": true,
         "targetId": "307c-9cb0-509e-a813",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "d908-a43b-8fc9-919c", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "f8a8-e38c-7fe9-932c", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Artefacts of Power", "id": "5557-4159-1867-e9d1", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
-          {"name": "Heroic Traits", "id": "8eb6-5ab7-7139-a878", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+          {"name": "Artefacts of Power", "id": "febc-a8a3-d9cd-ae9b", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "566e-71b0-ab5c-449b", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Savage Big Boss",
+        "id": "9f2e-2eeb-a7d6-59e8",
+        "hidden": false,
+        "import": true,
+        "targetId": "307c-9cb0-509e-a813",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "8c27-4f6c-2200-16c1", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "d424-b5d0-1c64-5ce2", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "2399-9950-205f-0d43", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Savage Big Stabbas",
-        "id": "ddf7-635c-9e71-58be",
+        "id": "ac10-b0ed-7667-8011",
         "hidden": false,
         "import": true,
         "targetId": "738d-41ef-7ad2-0752",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "7fe9-305d-7cfd-4ad3", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "f284-da56-94af-39d2", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Savage Boarboy Maniaks",
-        "id": "6f68-78ad-d532-6df4",
+        "id": "845d-1108-76b6-0c93",
         "hidden": false,
         "import": true,
         "targetId": "5e6d-0122-70a2-7dae",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "8829-d423-f3f1-d16b", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Cavalry", "id": "87d4-1282-0ab4-6fd4", "hidden": false, "primary": true, "targetId": "e92b-1985-d6a8-f4ee"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Savage Boarboys",
-        "id": "fa50-fe55-4dae-eab1",
+        "id": "6652-affc-b094-b424",
         "hidden": false,
         "import": true,
         "targetId": "b539-aa26-2ff7-c67e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "c33f-3dbe-c173-58db", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Cavalry", "id": "6944-4845-24b3-b3af", "hidden": false, "primary": true, "targetId": "e92b-1985-d6a8-f4ee"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Savage Orruk Arrowboys",
-        "id": "382f-b9d9-0f11-c8f1",
+        "id": "b33f-2fb0-ae4a-faa6",
         "hidden": false,
         "import": true,
         "targetId": "7d6f-9a5b-2f64-7ee1",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "340e-3ae0-279f-0392", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "5d87-025f-5345-3c8c", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Savage Orruk Morboys",
-        "id": "4d90-84a0-e134-03ca",
+        "id": "1b5f-d66c-2987-4c0c",
         "hidden": false,
         "import": true,
         "targetId": "d790-0a35-cb09-0e98",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "fe8c-ee73-e481-7208", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "2d9d-65ad-3d08-cef9", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Savage Orruks",
-        "id": "d440-f04f-95d1-8f73",
+        "id": "4497-abc2-1e71-a72d",
         "hidden": false,
         "import": true,
         "targetId": "f250-1324-3df5-d2f7",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Unit", "id": "ceff-567e-235f-2022", "hidden": false, "primary": true, "targetId": "4c2f-b865-eed3-531c"}]
+        "categoryLinks": [{"name": "Infantry", "id": "7c46-b04f-c8a4-cd5c", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Wardokk",
-        "id": "986a-4edb-3db0-6712",
+        "id": "5f02-bd44-482b-cca9",
         "hidden": false,
         "import": true,
         "targetId": "899c-a167-342e-3994",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "cd17-e0e7-e66f-ef09", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "c12b-ef8a-f02e-0ccc", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Artefacts of Power", "id": "6c27-5346-4646-78f6", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
-          {"name": "Heroic Traits", "id": "7039-c224-0960-8963", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+          {"name": "Artefacts of Power", "id": "2cf3-95b4-9b83-cdc4", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "2b5e-8d38-1bb8-d11b", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Wardokk",
+        "id": "c1d2-8282-003f-c87c",
+        "hidden": false,
+        "import": true,
+        "targetId": "899c-a167-342e-3994",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "ee67-f2cf-d476-bd1d", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "7d9e-51dd-7d95-ae22", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "de39-5489-e5dc-045d", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
         "name": "Wurrgog Prophet",
-        "id": "9ef2-2797-22a1-082e",
+        "id": "400c-9d31-8db0-9440",
         "hidden": false,
         "import": true,
         "targetId": "6b16-0fb3-6eed-1b89",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regiment Leader", "id": "c962-e13e-73d4-a11d", "hidden": false, "primary": true, "targetId": "02d8-e80a-f6c3-f41c"}],
+        "categoryLinks": [{"name": "Regimental Leader", "id": "8461-144a-b1b8-0de1", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
         "entryLinks": [
-          {"name": "Artefacts of Power", "id": "a3fa-e7fd-27a3-ec0d", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
-          {"name": "Heroic Traits", "id": "5d3d-aa97-eac6-9d7d", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+          {"name": "Artefacts of Power", "id": "663b-7cd0-f261-2ffb", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "19a4-8ec1-f32b-f126", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Wurrgog Prophet",
+        "id": "de2e-dfe8-43cd-5054",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b16-0fb3-6eed-1b89",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Hero", "id": "6a84-beb5-bc33-ea37", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [
+          {"name": "Artefacts of Power", "id": "eea8-dcfa-c625-5543", "hidden": false, "import": true, "targetId": "12c8-c696-c347-523a", "type": "selectionEntryGroup"},
+          {"name": "Heroic Traits", "id": "8421-e828-690f-f5bd", "hidden": false, "import": true, "targetId": "fbc3-b43a-6ff2-e173", "type": "selectionEntryGroup"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "f497-dfa8-fe5f-2668",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8298-14e0-2c56-2789",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "867f-2b0c-923d-b774",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b3cc-73c2-51ca-0478",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a748-634f-aa9f-95ea",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "1960-27cf-1d2b-77e3",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "02dc-4428-3a7c-3f3a",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "9506-9a6e-5c52-bec8",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "equalTo",
+                    "value": 0
+                  }
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -276,6 +1548,264 @@
         ]
       },
       {
+        "name": "Brutal Rukk",
+        "id": "6a09-295c-8897-a66a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "TIRELESS TRACKERS",
+            "id": "3dad-964b-1405-d498",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Half the friendly non-HERO BONESPLITTERZ INFANTRY units on the battlefield (rounding up) can immediately use the 'Normal Move' ability as if it were your movement phase.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kunnin' Rukk",
+        "id": "5d36-0fd9-701a-2da5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "SQUINT-EYE TAKTIKS",
+            "id": "886c-2253-227e-366c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit on the battlefield to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, hit rolls for shooting attacks made by friendly Savage Orruk Arrowboys units that target the target unit score critical hits on unmodified hit rolls of 5+.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Snaga Rukk",
+        "id": "05b5-c256-ca0e-abb2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "WE'Z DA BEASTIEST",
+            "id": "d488-3015-cf01-b6fd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Friendly BONESPLITTERZ CAVALRY units have Anti-charge (+1 Rend).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kop Rukk",
+        "id": "33a5-d452-ff4c-335a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "REALM-CHOMPERS",
+            "id": "636e-ba9d-b3de-2875",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Ward rolls cannot be made for enemy units while they are within the combat range of any friendly BONESPLITTERZ HEROES.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lore of the Savage Beast",
+        "id": "565b-60bf-23e7-fb82",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "GLOWY GREEN FRENZY",
+            "id": "2c3f-fad3-254f-d5b2",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Add 1 to the Rend characteristic of the target's melee weapons until the start of your next turn, including Companion weapons.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "FISTS OF GORK",
+            "id": "bc2b-d547-f619-afb6",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "GORKAMORKA'S WAR CRY",
+            "id": "3d6d-d4a9-f855-2e16",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayers of the Living Wilds",
+        "id": "bef5-503d-65cb-2f22",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "BASHDOKK DANCE",
+            "id": "240a-070a-0390-5bce",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Add 1 to charge rolls and run rolls for the target for the rest of the turn. If the chanting roll was 7+, in addition, for the rest of the turn, the target can use CHARGE abilities even if it used a RUN or RETREAT ability in the same turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "GRIMDOKK DANCE",
+            "id": "806b-68bf-5f8d-f4ff",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Heal (3) the target unit or return a number of slain models to it with a combined Health characteristic of up to 3. If the chanting roll for this prayer was 9+, instead, Heal (6) the target unit or return a number of slain models to it with a combined Health characteristic of up to 6.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "WEIRDOKK DANCE",
+            "id": "23a8-a335-5da5-3210",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
+              {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer. Then make a chanting roll of D6.", "typeId": "58e3-fa3d-daae-4574"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from chanting rolls and casting rolls for enemy PRIESTS and WIZARDS while they are within 18\" of the chanter until the start of your next turn.\n\nIn addition, if the chanting roll was 11+, enemy Priests within 18\" of the chanter each lose D6 ritual points and enemy WIZARDS cannot use UNBIND abilities while they are within 18\" of the chanter until the start of your next turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Battle Formation",
         "id": "wrap-aad4-f3a9-2c9c-e9e6",
         "collective": false,
@@ -284,7 +1814,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "74ee-f7bc-21f8-39d5",
+            "id": "c236-b569-dbab-e6bd",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -294,7 +1824,7 @@
             "value": 1
           },
           {
-            "id": "4495-03bb-c2ae-eb9c",
+            "id": "1b84-ca14-88ba-2c76",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -304,7 +1834,43 @@
             "value": 1
           }
         ],
-        "entryLinks": [{"name": "Battle Formations", "id": "b993-ec19-2bc1-e6b7", "hidden": false, "import": true, "targetId": "be1d-7ab2-d139-b015", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Battle Formation",
+            "id": "5398-01c8-9205-51d2",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "25b1-37d3-5cab-0d6a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              },
+              {
+                "id": "6f99-e2bc-472f-427d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Brutal Rukk", "id": "3f0b-df7c-39f9-d989", "hidden": false, "import": true, "targetId": "6a09-295c-8897-a66a", "type": "selectionEntry"},
+              {"name": "Kunnin' Rukk", "id": "0e04-57a5-96c9-fe97", "hidden": false, "import": true, "targetId": "5d36-0fd9-701a-2da5", "type": "selectionEntry"},
+              {"name": "Snaga Rukk", "id": "e22a-921d-a5ef-f802", "hidden": false, "import": true, "targetId": "05b5-c256-ca0e-abb2", "type": "selectionEntry"},
+              {"name": "Kop Rukk", "id": "4da9-1014-2c5f-4ee6", "hidden": false, "import": true, "targetId": "33a5-d452-ff4c-335a", "type": "selectionEntry"}
+            ]
+          }
+        ]
       },
       {
         "name": "Manifestation Lore",
@@ -315,7 +1881,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "2943-31c3-7233-09ce",
+            "id": "24a0-e248-7535-0d9f",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -325,7 +1891,7 @@
             "value": 1
           },
           {
-            "id": "b952-1784-4f0e-2fff",
+            "id": "77d6-1c54-5904-bb8a",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -335,14 +1901,33 @@
             "value": 1
           }
         ],
-        "entryLinks": [
+        "selectionEntryGroups": [
           {
-            "name": "Universal Manifestation Lore",
-            "id": "a785-a137-fc00-c5df",
+            "name": "Manifestation Lore",
+            "id": "46b7-a08d-20ec-41ad",
+            "collective": false,
             "hidden": false,
             "import": true,
-            "targetId": "ac81-e308-73b1-3875",
-            "type": "selectionEntryGroup"
+            "constraints": [
+              {
+                "id": "f863-0486-28be-485b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Aetherwrought Machineries", "id": "24e9-565b-2731-ccae", "hidden": false, "import": true, "targetId": "4fb4-a281-90c1-96ea", "type": "selectionEntry"},
+              {"name": "Forbidden Power", "id": "5026-bb0a-fe2f-c9c2", "hidden": false, "import": true, "targetId": "db18-963e-7e35-a11b", "type": "selectionEntry"},
+              {"name": "Krondspine Incarnate", "id": "15c2-5e4d-82eb-e957", "hidden": false, "import": true, "targetId": "97eb-33bd-caad-c7a5", "type": "selectionEntry"},
+              {"name": "Morbid Conjuration", "id": "c4ec-9360-183f-3a48", "hidden": false, "import": true, "targetId": "5797-fa57-83c2-f064", "type": "selectionEntry"},
+              {"name": "Primal Energy", "id": "d707-9cd9-7a7e-418a", "hidden": false, "import": true, "targetId": "2961-c83f-beed-4132", "type": "selectionEntry"},
+              {"name": "Twilit Sorceries", "id": "ce2d-282e-6cf0-6e68", "hidden": false, "import": true, "targetId": "9a2f-7476-f5b3-6ee4", "type": "selectionEntry"}
+            ]
           }
         ]
       },
@@ -355,7 +1940,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "9f0c-80c5-9789-b9c0",
+            "id": "ea6f-6650-610b-00e0",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -365,7 +1950,7 @@
             "value": 1
           },
           {
-            "id": "366b-d1b1-966b-0c0d",
+            "id": "066d-e97d-7ebc-a8b7",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -375,7 +1960,31 @@
             "value": 1
           }
         ],
-        "entryLinks": [{"name": "Spell Lore", "id": "dc0c-e2dc-38a9-034b", "hidden": false, "import": true, "targetId": "0ef9-233e-d1ef-d751", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "b1c4-c32b-7ceb-8e0a",
+            "collective": false,
+            "defaultSelectionEntryId": "565b-60bf-23e7-fb82",
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "653b-e3a5-3bb7-082d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Lore of the Savage Beast", "id": "b6b0-3f37-89f2-b5c1", "hidden": false, "import": true, "targetId": "565b-60bf-23e7-fb82", "type": "selectionEntry"}
+            ]
+          }
+        ]
       },
       {
         "name": "Prayer Lore",
@@ -386,7 +1995,7 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "0e6e-a73f-b6d4-483e",
+            "id": "71c5-dd64-dbed-8dcd",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -396,7 +2005,7 @@
             "value": 1
           },
           {
-            "id": "1f75-a3a5-189a-f165",
+            "id": "3d6d-36db-28cb-65c3",
             "field": "selections",
             "includeChildForces": false,
             "includeChildSelections": true,
@@ -406,7 +2015,38 @@
             "value": 1
           }
         ],
-        "entryLinks": [{"name": "Prayer Lore", "id": "ce23-0267-8d13-48b9", "hidden": false, "import": true, "targetId": "adc1-f3b0-fc55-9f62", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Prayer Lore",
+            "id": "296c-d28d-92ef-39dd",
+            "collective": false,
+            "defaultSelectionEntryId": "bef5-503d-65cb-2f22",
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "857d-2c89-be63-e970",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Prayers of the Living Wilds",
+                "id": "6864-72df-c223-72dc",
+                "hidden": false,
+                "import": true,
+                "targetId": "bef5-503d-65cb-2f22",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -618,369 +2258,6 @@
                     "typeId": "2a8f-2fd7-eec2-1d75"
                   },
                   {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore",
-        "id": "adc1-f3b0-fc55-9f62",
-        "collective": false,
-        "defaultSelectionEntryId": "bef5-503d-65cb-2f22",
-        "hidden": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "8f03-af1e-d7b4-17ad",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "370f-5b9a-6646-beae",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Prayers of the Living Wilds",
-            "id": "bef5-503d-65cb-2f22",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "BASHDOKK DANCE",
-                "id": "240a-070a-0390-5bce",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "Add 1 to charge rolls and run rolls for the target for the rest of the turn. If the chanting roll was 7+, in addition, for the rest of the turn, the target can use CHARGE abilities even if it used a RUN or RETREAT ability in the same turn.",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              },
-              {
-                "name": "GRIMDOKK DANCE",
-                "id": "806b-68bf-5f8d-f4ff",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                    "typeId": "58e3-fa3d-daae-4574"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "Heal (3) the target unit or return a number of slain models to it with a combined Health characteristic of up to 3. If the chanting roll for this prayer was 9+, instead, Heal (6) the target unit or return a number of slain models to it with a combined Health characteristic of up to 6.",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              },
-              {
-                "name": "WEIRDOKK DANCE",
-                "id": "23a8-a335-5da5-3210",
-                "hidden": false,
-                "typeId": "b719-8f83-f455-9479",
-                "typeName": "Ability (Prayer)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-                  {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
-                  {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer. Then make a chanting roll of D6.", "typeId": "58e3-fa3d-daae-4574"},
-                  {
-                    "name": "Effect",
-                    "$text": "Subtract 1 from chanting rolls and casting rolls for enemy PRIESTS and WIZARDS while they are within 18\" of the chanter until the start of your next turn.\n\nIn addition, if the chanting roll was 11+, enemy Priests within 18\" of the chanter each lose D6 ritual points and enemy WIZARDS cannot use UNBIND abilities while they are within 18\" of the chanter until the start of your next turn.",
-                    "typeId": "ff66-127a-d002-21e4"
-                  },
-                  {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Battle Formations",
-        "id": "be1d-7ab2-d139-b015",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "12f9-5d66-d464-e8fa",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "344b-e60a-d4ab-d062",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "5627-e299-7115-e420",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Brutal Rukk",
-            "id": "6a09-295c-8897-a66a",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "TIRELESS TRACKERS",
-                "id": "3dad-964b-1405-d498",
-                "hidden": false,
-                "typeId": "1a11-8f1f-e1da-5177",
-                "typeName": "Ability (Activated)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-                  {
-                    "name": "Effect",
-                    "$text": "Half the friendly non-HERO BONESPLITTERZ INFANTRY units on the battlefield (rounding up) can immediately use the 'Normal Move' ability as if it were your movement phase.",
-                    "typeId": "2a8f-2fd7-eec2-1d75"
-                  },
-                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Kunnin' Rukk",
-            "id": "5d36-0fd9-701a-2da5",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "SQUINT-EYE TAKTIKS",
-                "id": "886c-2253-227e-366c",
-                "hidden": false,
-                "typeId": "1a11-8f1f-e1da-5177",
-                "typeName": "Ability (Activated)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-                  {"name": "Declare", "$text": "Pick an enemy unit on the battlefield to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
-                  {
-                    "name": "Effect",
-                    "$text": "For the rest of the turn, hit rolls for shooting attacks made by friendly Savage Orruk Arrowboys units that target the target unit score critical hits on unmodified hit rolls of 5+.",
-                    "typeId": "2a8f-2fd7-eec2-1d75"
-                  },
-                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Snaga Rukk",
-            "id": "05b5-c256-ca0e-abb2",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "WE'Z DA BEASTIEST",
-                "id": "d488-3015-cf01-b6fd",
-                "hidden": false,
-                "typeId": "1a11-8f1f-e1da-5177",
-                "typeName": "Ability (Activated)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-                  {"name": "Effect", "$text": "Friendly BONESPLITTERZ CAVALRY units have Anti-charge (+1 Rend).", "typeId": "2a8f-2fd7-eec2-1d75"},
-                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Kop Rukk",
-            "id": "33a5-d452-ff4c-335a",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "REALM-CHOMPERS",
-                "id": "636e-ba9d-b3de-2875",
-                "hidden": false,
-                "typeId": "1a11-8f1f-e1da-5177",
-                "typeName": "Ability (Activated)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-                  {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-                  {
-                    "name": "Effect",
-                    "$text": "Ward rolls cannot be made for enemy units while they are within the combat range of any friendly BONESPLITTERZ HEROES.",
-                    "typeId": "2a8f-2fd7-eec2-1d75"
-                  },
-                  {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "0ef9-233e-d1ef-d751",
-        "collective": false,
-        "defaultSelectionEntryId": "565b-60bf-23e7-fb82",
-        "hidden": false,
-        "import": true,
-        "constraints": [
-          {
-            "id": "1e7b-ad38-47ed-6033",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          },
-          {
-            "id": "c071-dc29-70ea-4cb7",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Lore of the Savage Beast",
-            "id": "565b-60bf-23e7-fb82",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-            "profiles": [
-              {
-                "name": "GLOWY GREEN FRENZY",
-                "id": "2c3f-fad3-254f-d5b2",
-                "hidden": false,
-                "typeId": "ba40-25c1-9ba2-5b8f",
-                "typeName": "Ability (Spell)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                    "typeId": "2cec-272a-3f3b-8090"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "Add 1 to the Rend characteristic of the target's melee weapons until the start of your next turn, including Companion weapons.",
-                    "typeId": "bdf4-d96d-2474-ebf6"
-                  },
-                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-                ]
-              },
-              {
-                "name": "FISTS OF GORK",
-                "id": "bc2b-d547-f619-afb6",
-                "hidden": false,
-                "typeId": "ba40-25c1-9ba2-5b8f",
-                "typeName": "Ability (Spell)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                    "typeId": "2cec-272a-3f3b-8090"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
-                    "typeId": "bdf4-d96d-2474-ebf6"
-                  },
-                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-                ]
-              },
-              {
-                "name": "GORKAMORKA'S WAR CRY",
-                "id": "3d6d-d4a9-f855-2e16",
-                "hidden": false,
-                "typeId": "ba40-25c1-9ba2-5b8f",
-                "typeName": "Ability (Spell)",
-                "characteristics": [
-                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-                  {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-                  {
-                    "name": "Declare",
-                    "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                    "typeId": "2cec-272a-3f3b-8090"
-                  },
-                  {
-                    "name": "Effect",
-                    "$text": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
-                    "typeId": "bdf4-d96d-2474-ebf6"
-                  },
-                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
                 ]
               }
             ]
